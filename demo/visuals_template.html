@@ -74,6 +74,41 @@
   .legend .l-wrong::before { background: repeating-linear-gradient(45deg, var(--other) 0 2px, transparent 2px 5px); outline: 1.2px solid var(--other); outline-offset: -1.2px; }
   .legend .l-person::before { background: var(--track); }
   .src { margin-top: 14px; font-size: 12px; color: var(--muted); }
+  /* use cases */
+  .ucs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .uc { background: var(--wash); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+  .uc .team { font-weight: 600; font-size: 15.5px; }
+  .uc .what { font: 500 12.5px "Plex Mono", monospace; }
+  .uc .exc { font-size: 13px; color: var(--ink2); flex: 1; }
+  .pill { align-self: flex-start; font: 500 11.5px "Plex Mono", monospace; border-radius: 6px; padding: 2px 8px; }
+  .pill.checked { background: var(--ink); color: var(--paper); }
+  .pill.recipe { border: 1px solid var(--other); color: var(--muted); }
+  .who { font-size: 13px; color: var(--muted); margin: -10px 0 16px; }
+  .g .ids .arrow { color: var(--muted); }
+  .side-note { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .flips { margin-top: 18px; display: grid; gap: 8px; }
+  .flips h3 { margin: 0 0 2px; font: 500 12px "Plex Mono", monospace; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  .flip { display: grid; grid-template-columns: 250px 74px 1fr; gap: 12px; align-items: center; font-size: 13.5px; padding: 7px 12px; background: var(--wash); border-radius: 8px; }
+  .flip .lab { font-weight: 500; }
+  .verdict { font: 500 12px "Plex Mono", monospace; border-radius: 6px; padding: 2px 8px; text-align: center; }
+  .verdict.right { background: var(--ink); color: var(--paper); }
+  .verdict.miss { background: repeating-linear-gradient(45deg, var(--track) 0 3px, transparent 3px 6px); outline: 1.2px solid var(--other); outline-offset: -1.2px; }
+  .score { margin-top: 12px; font-size: 13px; color: var(--muted); }
+  .score b { color: var(--ink); font-weight: 600; }
+  /* loop and highlights */
+  .loop { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .step { border: 1.5px solid var(--ink); border-radius: 10px; padding: 14px; position: relative; min-height: 150px; }
+  .step .n { font: 500 12px "Plex Mono", monospace; color: var(--muted); }
+  .step h4 { margin: 4px 0 6px; font-size: 16px; font-weight: 600; }
+  .step p { margin: 0; font-size: 13px; color: var(--ink2); }
+  .step .code { margin-top: 8px; font: 500 12px "Plex Mono", monospace; background: var(--track); border-radius: 6px; padding: 3px 8px; display: inline-block; }
+  .step:not(:last-child)::after { content: "→"; position: absolute; right: -7px; top: 50%; transform: translate(50%, -50%); color: var(--muted); }
+  .back { margin-top: 12px; border: 1.5px dashed var(--other); border-radius: 10px; padding: 9px 14px; font-size: 13.5px; text-align: center; color: var(--ink2); }
+  .hls { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .hl { background: var(--wash); border-radius: 10px; padding: 16px 18px; }
+  .hl h4 { margin: 0 0 6px; font-size: 16px; font-weight: 600; }
+  .hl p { margin: 0; font-size: 13.5px; color: var(--ink2); }
+  .hl .fig { font: 500 22px "Plex Mono", monospace; margin-bottom: 6px; }
 </style>
 </head>
 <body>
@@ -81,6 +116,14 @@
 <section class="panel" id="layers"></section>
 <section class="panel" id="judges"></section>
 <section class="panel" id="automation"></section>
+<section class="panel" id="usecases"></section>
+<section class="panel case" id="case-cash"></section>
+<section class="panel case" id="case-bank"></section>
+<section class="panel case" id="case-vendors"></section>
+<section class="panel case" id="case-catalogue"></section>
+<section class="panel case" id="case-kyb"></section>
+<section class="panel" id="loop"></section>
+<section class="panel" id="highlights"></section>
 <script>
 const DATA = /*DATA*/null;
 const $ = s => document.querySelector(s);
@@ -88,6 +131,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 const inr = x => '₹' + Number(x).toLocaleString('en-IN', {maximumFractionDigits: 2});
 const pct = (x, d = 0) => (100 * x).toFixed(d) + '%';
 const words = t => t.replace(/_/g, ' ');
+const pf = p => p >= 0.99995 ? '1.00' : p.toFixed(4);
 
 // 1. One request: the records on each side, the groups between them, every difference explained
 (() => {
@@ -137,6 +181,106 @@ $('#automation').innerHTML = `<div class="kicker">Automate what is clear · act 
   }).join('')}</div>
   <div class="legend"><span class="l-right">posted automatically, right</span><span class="l-wrong">posted automatically, wrong</span><span class="l-person">sent to a person (below the bar, or no match)</span></div>
   <div class="src">matchev-0.1, one forward pass, calibrated p. Record matching is weakest on product catalogues it never saw, where it answers “none”, so more goes to a person.</div>`;
+
+// 5. Use cases at a glance: what each team matches, and which are checked
+$('#usecases').innerHTML = `<div class="kicker">Use cases</div><h2>Built for the matching work teams still do by hand</h2><div class="ucs">${[
+  ['Accounts receivable', 'payments ↔ open invoices', 'part payments, one payment for several invoices, tax withheld, bank charges, a parent paying', 'checked'],
+  ['Accounting and treasury', 'bank and card lines ↔ ledger', 'payouts covering several days, processor fees netted, transfers with or without an invoice number', 'checked'],
+  ['Procurement and master data', 'vendors ↔ vendors', 'spelling variants, renamed companies, a parent that is not the subsidiary, two firms with one name', 'checked'],
+  ['Marketplaces and e-commerce', 'supplier feed ↔ catalogue', 'titles written differently, missing part numbers, the wrong size or colour', 'checked'],
+  ['Fintech and onboarding', 'applicants ↔ company register', 'renamed companies, look-alike names, firms not in the register', 'checked'],
+  ['Accounts payable', 'PO ↔ goods receipt ↔ invoice', 'short deliveries, price and quantity differences', 'recipe'],
+  ['Group finance', 'ledger ↔ ledger, across entities', 'FX differences, timing', 'recipe'],
+  ['Compliance', 'customers ↔ watchlists', 'transliteration and aliases; every group goes to a person', 'recipe'],
+  ['Logistics, insurance, payroll', 'bills ↔ shipments, claims ↔ policies', 'surcharges, consolidated bills, part periods', 'recipe'],
+].map(([t, w, e, k]) => `<div class="uc"><div class="team">${t}</div><div class="what">${w}</div><div class="exc">${e}</div><span class="pill ${k}">${k === 'checked' ? 'checked in 0.1' : 'recipe ready, not yet measured'}</span></div>`).join('')}</div>`;
+
+// 6. One card per checked use case: the records, the groups matchev-0.1 returned, and every one-field flip
+const CASES = {
+  cash: { hook: 'A parent company pays two invoices, less tax and a bank fee',
+          fields: { payments: ['payer', 'ref'], invoices: ['customer', 'base'] }, amount: { payments: 'amount', invoices: 'total' } },
+  bank: { hook: 'One card payout for two days of sales, less the fee',
+          fields: { bank_lines: ['narration'], ledger: ['memo'] }, amount: { bank_lines: 'amount', ledger: 'amount' } },
+  vendors: { hook: 'The same supplier, entered twice, and one that renamed itself',
+             fields: { vendors: ['name', 'tax_id', 'address', 'notes'] }, amount: {} },
+  catalogue: { hook: 'The 2TB drive, not the 1TB one beside it',
+               fields: { supplier_items: ['title', 'mpn'], catalogue: ['title', 'mpn'] }, amount: {} },
+  kyb: { hook: 'Which registered company is this applicant?',
+         fields: { applicants: ['name', 'address'], register: ['name', 'address', 'previous_names'] }, amount: {} },
+};
+const money = (r, v) => (r.currency === 'EUR' ? '€' : '₹') + Number(v).toLocaleString(r.currency === 'EUR' ? 'en-IE' : 'en-IN', Number.isInteger(Number(v)) ? {} : {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const results = (tag, sc) => DATA.scenario_results[tag].filter(r => r.scenario === sc.id);
+function caseCard(sc) {
+  const cfg = CASES[sc.id], spec = sc.request.matches[sc.match], sets = sc.request.sets;
+  const res = results('matchev-0.1', sc), base = res.find(r => r.variant === 'As written');
+  const fromIds = new Set(sets[spec.from].map(r => r.id)), dedupe = spec.from === spec.to;
+  const recs = name => sets[name].map(r => {
+    const sub = cfg.fields[name].filter(f => r[f]).map(f => f === 'base' ? 'base ' + money(r, r[f]) : f === 'tax_id' ? 'GSTIN ' + r[f] : f === 'previous_names' ? 'formerly ' + r[f] : f === 'ref' ? `ref “${r[f]}”` : r[f]).join(' · ');
+    const amt = cfg.amount[name] ? `<span class="amt">${money(r, r[cfg.amount[name]])}</span>` : '';
+    return `<div class="rec"><span class="id">${esc(r.id)}</span>${amt}<div class="sub">${esc(sub)}</div></div>`;
+  }).join('');
+  const label = ids => dedupe ? ids.join(' + ') : `${ids.filter(i => fromIds.has(i)).join(' + ')} <span class="arrow">→</span> ${ids.filter(i => !fromIds.has(i)).join(' + ')}`;
+  const chip = (a, rec) => a.amount != null ? `${words(a.type)} ${money(rec, a.amount)}${a.on ? ' on ' + esc(a.on) : ''}` : `${words(a.type)}${a.field ? ' (' + a.field + ')' : ''}${a.on ? ' on ' + esc(a.on) : ''}`;
+  const anyRec = sets[spec.to][0];
+  const groups = base.groups.map(g => {
+    const chips = g.adjustments.map(a => `<span class="chip">${chip(a, anyRec)}</span>`)
+      .concat(Object.entries(g.open || {}).map(([id, x]) => `<span class="chip">${money(anyRec, x)} left open on ${esc(id)}</span>`));
+    return `<div class="g"><div class="head"><span class="ids">${label(g.ids)}</span><span class="p">p ${pf(g.p)}</span></div>${chips.length ? `<div class="chips">${chips.join('')}</div>` : ''}</div>`;
+  });
+  const grouped = new Set(base.groups.flatMap(g => g.ids));
+  const left = dedupe ? sets[spec.from].filter(r => !grouped.has(r.id)).map(r => r.id) : (base.unmatched?.from || []).map(u => u.id);
+  const leftover = left.length ? `<div class="g un"><div class="head"><span class="ids">${left.join(' · ')}</span><span class="p">${dedupe ? 'kept apart' : 'no match · to a person'}</span></div></div>` : '';
+  const key = ids => ids.slice().sort().join('|');
+  const expected = Object.fromEntries([['As written', sc.expect], ...sc.flips.map(f => [f.label, f.expect])].map(([l, e]) => [l, new Set(e.groups.map(key))]));
+  const flips = res.filter(r => r.variant !== 'As written').map(r => {
+    const exp = expected[r.variant], got = r.groups.filter(g => g.p >= 0.5), gotKeys = new Set(got.map(g => key(g.ids)));
+    let what;
+    if (r.right) {   // what changed against the request as written
+      const before = new Set(base.groups.map(g => key(g.ids)));
+      const explain = g => g.adjustments.map(a => chip(a, anyRec)).concat(Object.entries(g.open || {}).map(([id, x]) => `${money(anyRec, x)} left open`)).join(', ') || 'nothing to explain';
+      const sig = g => JSON.stringify([g.adjustments.map(a => [a.type, a.amount ?? a.field, a.on]), g.open || {}]);
+      const was = Object.fromEntries(base.groups.map(g => [key(g.ids), g]));
+      what = got.filter(g => !before.has(key(g.ids))).map(g => `${label(g.ids)} · p ${pf(g.p)}`)
+        .concat(got.filter(g => was[key(g.ids)] && sig(was[key(g.ids)]) !== sig(g)).map(g => `${label(g.ids)} · ${explain(g)} · p ${pf(g.p)}`))
+        .concat(base.groups.filter(g => !gotKeys.has(key(g.ids))).map(g => `${label(g.ids)} no longer grouped`)).join('; ') || 'the same groups as written';
+    } else {         // what it did, against what a careful analyst expected
+      const wrong = got.filter(g => !exp.has(key(g.ids))).map(g => `grouped ${label(g.ids)} · p ${pf(g.p)}${g.p < 0.95 ? ' (below 0.95, so a person decides)' : ''}`);
+      const missed = [...exp].filter(k => !gotKeys.has(k)).map(k => `expected ${label(k.split('|'))}, not grouped`);
+      what = wrong.concat(missed).join('; ') + (wrong.length && !missed.length ? ' · expected: not grouped' : '');
+    }
+    return `<div class="flip"><span class="lab">${esc(r.variant)}</span><span class="verdict ${r.right ? 'right' : 'miss'}">${r.right ? 'right' : 'miss'}</span><span>${what}</span></div>`;
+  });
+  const posted = tag => { let ok = 0, bad = 0, n = 0; for (const r of results(tag, sc)) { const exp = expected[r.variant]; n += exp.size;
+      for (const g of r.groups) if (g.p >= 0.95) (exp.has(key(g.ids)) ? ok++ : bad++); } return [ok, bad, n]; };
+  const right = res.filter(r => r.right).length, codeRight = results('code', sc).filter(r => r.right).length;
+  const [mOk, mBad, nExp] = posted('matchev-0.1'), [cOk, cBad] = posted('code');
+  const sides = dedupe ? `<div class="set"><h3>${esc(spec.from)}</h3>${recs(spec.from)}</div><div class="groups">${groups.join('')}${leftover}</div>`
+    : `<div class="set"><h3>${esc(spec.from)}</h3>${recs(spec.from)}</div><div class="groups">${groups.join('')}${leftover}</div><div class="set"><h3>${esc(spec.to)}</h3>${recs(spec.to)}</div>`;
+  return `<div class="kicker">Use case · ${esc(sc.title)}</div><h2>${esc(cfg.hook)}</h2><div class="who">${esc(sc.who)}</div>
+    <div class="req" style="${dedupe ? 'grid-template-columns: 420px 1fr' : ''}">${sides}</div>
+    <div class="flips"><h3>One field flipped</h3>${flips.join('')}</div>
+    <div class="score"><b>matchev-0.1: ${right} of ${res.length} right, posts ${mOk} of ${nExp} correct groups at p ≥ 0.95${mBad ? `, ${mBad} wrongly` : ''}</b> · code alone: ${codeRight} of ${res.length} right, posts ${cOk} of ${nExp}${cBad ? `, ${cBad} wrongly` : ''} · expected answers written before any run</div>`;
+}
+for (const sc of DATA.scenarios) $('#case-' + sc.id).innerHTML = caseCard(sc);
+
+// 7. The daily loop
+$('#loop').innerHTML = `<div class="kicker">Running it in your product</div><h2>Post what is sure, learn from every review</h2><div class="loop">${[
+  ['1', 'Send a batch', 'A day’s payments against open invoices, or a supplier feed against your catalogue, with the match spec.', 'POST /v1/match'],
+  ['2', 'Post what is sure', 'Groups above the bar you chose go straight through: payment applied, each adjustment booked, open amounts left.', 'p ≥ 0.95'],
+  ['3', 'Queue the rest', 'A person sees each group with its explanation and the alternatives, and every unmatched record with its reason.', 'alternatives · reason'],
+  ['4', 'Send decisions back', 'Approved groups and turned-down pairs go into the next batch’s request.', 'confirmed · rejected'],
+].map(([n, h, p, c]) => `<div class="step"><div class="n">${n}</div><h4>${h}</h4><p>${p}</p><span class="code">${c}</span></div>`).join('')}</div>
+<div class="back">↺ the next batch keeps every confirmed group and never pairs a rejected one again · no labelling project, no retraining</div>`;
+
+// 8. What sets it apart
+$('#highlights').innerHTML = `<div class="kicker">What sets it apart</div><h2>A matching engine, not a similarity score</h2><div class="hls">${[
+  ['sets in, groups out', 'Whole record sets in one request, tested to 136,500 records; groups, explanations and leftovers with a reason come back.'],
+  ['every difference explained', 'Tax, fees, FX, part payments, renames: only the adjustment types you name, each inside its limit.'],
+  ['guarantees, checked by code', 'Totals balance, no record is used twice, confirmed groups stay, rejected pairs never return. Every time.'],
+  ['a p you can automate on', 'On payment groups, 92% of answers at p ≥ 0.95, 98% of them right. Your code sets the bar.'],
+  ['small and cheap to run', `A 4B model: about $${DATA.judges[0].cost.toFixed(2)} per 1,000 questions on rented GPUs, and code settles a quarter of generated payments for free.`],
+  ['corrections without training', 'A reviewer’s decisions go back as confirmed and rejected in the next request.'],
+].map(([h, p]) => `<div class="hl"><h4>${h}</h4><p>${p}</p></div>`).join('')}</div>`;
 </script>
 </body>
 </html>

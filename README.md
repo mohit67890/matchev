@@ -27,6 +27,8 @@ Send the record sets once, say what should match in plain words, and name the di
 invoices less 10% tax deducted at source and a ₹25 bank charge; another customer pays part of an invoice; a third payment has no
 invoice at all.
 
+<details><summary>The request</summary>
+
 ```json
 {
   "model": "matchev-latest",
@@ -58,6 +60,8 @@ invoice at all.
   }
 }
 ```
+
+</details>
 
 <details><summary>What <code>matchev-0.1</code> returned for exactly this request (<code>p</code> rounded to four places; 1.0 s on a Mac, three model questions)</summary>
 
@@ -92,9 +96,9 @@ balances exactly, checked by code before the response leaves; a response that br
 
 ## Built for the matching work teams still do by hand
 
-The easy matches (same amount, same reference, same name) are solved. What still lands in someone's queue are the exceptions: a
-payment that covers two invoices less tax, a supplier that renamed itself, a feed that lists the wrong size. Matchev is built for
-those, inside the software that does this work.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/usecases-dark.png"><img alt="Nine teams and what they match: accounts receivable, accounting and treasury, procurement, marketplaces, fintech onboarding (checked in 0.1); accounts payable, group finance, compliance, logistics, insurance and payroll (recipe ready, not yet measured)." src="docs/assets/readme/usecases-light.png"></picture></p>
+
+<details><summary>The same as a table, with links to the recipes</summary>
 
 | Team | What gets matched | The exceptions it reads | In 0.1 |
 |---|---|---|---|
@@ -108,77 +112,34 @@ those, inside the software that does this work.
 | **Compliance** | customers ↔ watchlists | transliteration, aliases | [recipe](docs/recipes.md#kyc-or-watchlist-screening); not yet measured, and every group should go to a person |
 | **Logistics, insurance, payroll** | freight bills ↔ shipments, claims ↔ policies, payroll ↔ timesheets | surcharges, consolidated bills, part periods | the request format supports them; not yet measured |
 
-Not matching: ranking or recommendation (jobs to candidates, products to shoppers), which have no single right answer to check.
+</details>
 
-Below, the five checked use cases with what `matchev-0.1` actually returned. Each was also run with one field flipped; the expected
-answers were written before any model ran. Records and companies are invented; product names are real catalogue items.
+Below, the five checked use cases: the records, what `matchev-0.1` returned, and the same request with one field flipped. The
+expected answers were written before any model ran. Records and companies are invented; product names are real catalogue items.
 
 ### Cash application
 
-*Accounting and ERP software, B2B payment platforms.* Customers pay late, in part, for several invoices at once, from a parent
-company's account, with tax deducted at source and a bank charge taken out.
-
-- **PAY-9**, ₹1,61,975 from ACME HOLDINGS LTD → **INV-101 + INV-102**, invoiced to its subsidiary: withholding tax ₹10,000 and ₹5,000,
-  bank fee ₹25. p 0.9996.
-- **PAY-14**, ₹50,000, reference "INV-103 part" → **INV-103**, with ₹9,000 left open. p 0.9998.
-- **PAY-15** from GAMMA LLP has no invoice: it goes to a person.
-
-Your app posts both groups, books the tax and the fee, and leaves ₹9,000 open on INV-103. Flipped: paid in full, no open amount
-(right); reference left blank, PAY-9 goes to a person (safe; code alone found the group, at p 0.78); unknown payer, **it still applies
-the payment because the sums fit (p 0.999)**, so keep a payer check in your code. **2 of 4.**
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/case-cash-dark.png"><img alt="Cash application: PAY-9 settles INV-101 and INV-102 less withholding tax and a bank fee; PAY-14 pays part of INV-103; PAY-15 goes to a person. Flips: 2 of 4 right; it applies a payment from an unknown payer because the sums fit." src="docs/assets/readme/case-cash-light.png"></picture></p>
 
 ### Bank and card reconciliation
 
-*Accounting software, payment processors, treasury tools.* The card processor pays out two days of sales in one deposit, less its
-fee. Transfers name an invoice, sometimes, and two invoices for the same customer and amount differ only in their number.
-
-- **B-1**, €1,940.50 "CARD SETTLEMENT ACME SHOP" → **L-1 + L-2**, two days of card sales: bank fee €59.50 (2.98%, inside the 3% you
-  allowed). p 0.9974.
-- **B-2**, €300 "TRF FROM ORION LTD INV 77" → **L-3**, invoice 77, not the identical €300 invoice 78. p 0.9999.
-
-Flipped: the transfer names 78, so L-4 (right); no fee, so no fee adjustment (right); the invoice number gone, it leans to 78 at
-p 0.78, below a 0.95 bar, so a person picks (code alone posted it to the wrong invoice at p 0.97). **3 of 4.**
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/case-bank-dark.png"><img alt="Bank reconciliation: a card payout matched to two days of sales less a 2.98% fee; a transfer matched to invoice 77, not the identical invoice 78. Flips: 3 of 4 right." src="docs/assets/readme/case-bank-light.png"></picture></p>
 
 ### Vendor and customer clean-up
 
-*ERP and procurement software, spend analytics, data quality tools.* The same supplier is entered twice and gets paid twice.
-
-- **V-1 + V-2**: Acme Pvt Ltd and ACME PRIVATE LIMITED, one GSTIN, each difference named: *renamed* (name) and *moved* (address).
-  p 1.00.
-- **V-4 + V-5**: Zenith Logistics ("formerly Orbit Freight") and Orbit Freight Pvt Ltd, one GSTIN. p 1.00.
-- Kept apart: Acme Holdings, the parent with its own GSTIN, and two "Orion Traders" in different cities.
-
-Flipped: the renamed vendor loses its GSTIN, still joined from the note and the address; the two Orion Traders at one address with
-no GSTIN, joined. **3 of 3.**
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/case-vendors-dark.png"><img alt="Vendor master clean-up: duplicates joined with their differences named (renamed, moved); a renamed supplier joined; the parent and two look-alikes kept apart. Flips: 3 of 3 right." src="docs/assets/readme/case-vendors-light.png"></picture></p>
 
 ### Product catalogue mapping
 
-*Marketplaces, e-commerce platforms, price-intelligence tools.* A supplier's feed has to land on your catalogue, where the wrong
-size or colour is a different product.
-
-- The mouse and the charger, by part number. p 0.999.
-- "Samsung 980 PRO 2TB", no part number → the **2TB** listing, not the 1TB one beside it. p 0.97.
-- "Apple USB-C to Lightning Cable (1 m)" → no match: the catalogue only has the 2 m cable.
-
-Flipped: the supplier lists 1TB, so the 1TB item; the cable is 2 m, so matched; no part number and "pale grey", so the pale grey
-mouse, which only the colour tells apart (code alone finds nothing). **4 of 4.**
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/case-catalogue-dark.png"><img alt="Product catalogue mapping: matches by part number, the 2TB drive not the 1TB, the 1 m cable not in the catalogue. Flips: 4 of 4 right." src="docs/assets/readme/case-catalogue-light.png"></picture></p>
 
 ### Business onboarding (KYB)
 
-*Fintechs, B2B marketplaces, lenders, onboarding providers.* Before onboarding a business, confirm which registered company it is.
-
-- Lumen Analytics Ltd → LUMEN ANALYTICS LIMITED at the same address, not the dissolved look-alike LUMEN ANALYTICA in Leeds.
-  p 0.9998.
-- Bluefin Data Ltd → SEAGULL DATA LIMITED, whose previous name was Bluefin Data. p 0.9999.
-- Heron Bikes Ltd in York → not in the register; Heron Bicycle Imports in Cardiff is another company.
-
-Flipped: the applicant gives the look-alike's Leeds address, it hesitates (p 0.57) and a person decides; the register has no
-previous name, **it onboards on the address alone (p 0.999)**. **1 of 3**: keep a person on onboarding decisions.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/case-kyb-dark.png"><img alt="Business onboarding: an applicant matched to its registered company and a renamed company through its previous name; one not in the register. Flips: 1 of 3 right; it onboards on the address alone when the previous name is missing." src="docs/assets/readme/case-kyb-light.png"></picture></p>
 
 ## Running it in your product
 
-Send each batch (a day's payments against open invoices, a supplier feed against the catalogue), post what is sure, queue the rest
-for a person, and send their decisions back with the next batch. Nothing is retrained.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/loop-dark.png"><img alt="Send a batch with POST /v1/match; post groups above your bar (p ≥ 0.95); queue the rest with their explanation, alternatives and reasons; send confirmed groups and rejected pairs back in the next request. No labelling project, no retraining." src="docs/assets/readme/loop-light.png"></picture></p>
 
 ```python
 import json, urllib.request
@@ -231,16 +192,7 @@ only, where it is right 99.91% of the time.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/judges-dark.png"><img alt="Cost per 1,000 questions on the same payment-group questions: Matchev 0.1 $0.09 (accuracy 0.950, 92% answered at p ≥ 0.95, 98% of those right), Jev 1.14 $0.12 (0.905, 23%), Haiku 5.5 $0.41 (0.947, 12%), Sonnet 5.5 $11.18 (0.948, 19%)." src="docs/assets/readme/judges-light.png"></picture></p>
 
-- **Sets in, groups out.** One request carries whole record sets (tested to 136,500 records) and returns groups, typed explanations
-  of every difference, and leftovers with a reason, not a similarity score per pair.
-- **Every difference explained, inside your limits.** Only adjustment types you name appear, each inside its sign and limit; an
-  adjustment without a limit is a request error, so no gap is ever explained away.
-- **Guarantees, checked by code.** Totals balance within your tolerance, no record is in two groups, `confirmed` groups stay, and
-  `rejected` pairs never return. Cardinality and rules always hold.
-- **A `p` you can automate on.** Policy stays in your code: post above a threshold you choose, send the rest to a person.
-- **Small and cheap to run.** A 4B model, about 27 questions a second on two H100s before any batching, about $0.09 per 1,000
-  questions; code settles about a quarter of generated payments for nothing.
-- **Corrections without training.** A reviewer's decisions go back as `confirmed` and `rejected` in the next request.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/highlights-dark.png"><img alt="Sets in, groups out; every difference explained; guarantees checked by code; a p you can automate on; small and cheap to run; corrections without training." src="docs/assets/readme/highlights-light.png"></picture></p>
 
 | | **Matchev** | Rules engine | Splink | Jev (TypeSafe) | Frontier LLM as judge |
 |---|---|---|---|---|---|

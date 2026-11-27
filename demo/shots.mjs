@@ -29,7 +29,7 @@ for (const theme of ['light', 'dark']) {
   await p.goto(`${base}/visuals.html`, { waitUntil: 'networkidle0' });
   await p.evaluate(t => { document.documentElement.dataset.theme = t; }, theme);
   await p.evaluate(() => document.fonts.ready);
-  for (const id of ['request', 'layers', 'judges', 'automation']) await shot(p, `#${id}`, `${id}-${theme}.png`);
+  for (const id of ['request', 'layers', 'judges', 'automation', 'usecases', 'case-cash', 'case-bank', 'case-vendors', 'case-catalogue', 'case-kyb', 'loop', 'highlights']) await shot(p, `#${id}`, `${id}-${theme}.png`);
   await p.close();
 }
 for (const theme of ['light', 'dark']) {   // the scenarios page follows the system theme

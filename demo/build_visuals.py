@@ -7,6 +7,8 @@ import json
 import statistics
 from pathlib import Path
 
+from matchev.scenarios import SCENARIOS
+
 ROOT = Path(__file__).resolve().parents[1]
 R = ROOT / "reports"
 GROUPS = ["settlement-test-seed0-size300-messy-groups", "settlement-test-seed0-size300-varied-groups"]
@@ -59,6 +61,8 @@ def main():
         "automation": {"Payment groups": summary(questions("fast/qwen4b-ft2-r1-", GROUPS)),
                        "Record matching": summary(questions("fast/qwen4b-ft2-r1-", records))},
         "counts": {"groups": len(questions("fast/qwen4b-ft2-r1-", GROUPS)), "records": len(questions("fast/qwen4b-ft2-r1-", records))},
+        "scenarios": SCENARIOS,   # the business use cases, with matchev-0.1's and code's stored answers for every flip
+        "scenario_results": {tag: json.load(open(R / "scenarios" / f"{tag}.json"))["results"] for tag in ("matchev-0.1", "code")},
     }
     html = (ROOT / "demo" / "visuals_template.html").read_text()
     (ROOT / "demo" / "visuals.html").write_text(html.replace("/*DATA*/null", json.dumps(data, ensure_ascii=False)))
