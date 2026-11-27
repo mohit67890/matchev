@@ -1,0 +1,924 @@
+{
+ "tag": "matchev-0.1",
+ "model": "matchev-0.1.0",
+ "created_ist": "2026-11-27 13:17 IST",
+ "scenarios_sha256": "627086d96132e3b7ae8613a2a66f00772e1c0befaf1401ae7c1a199b9367bf90",
+ "right": 13,
+ "total": 18,
+ "results": [
+  {
+   "scenario": "cash",
+   "variant": "As written",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "PAY-9",
+      "INV-101",
+      "INV-102"
+     ],
+     "p": 0.9996,
+     "adjustments": [
+      {
+       "type": "withholding_tax",
+       "on": "INV-101",
+       "amount": 10000.0
+      },
+      {
+       "type": "withholding_tax",
+       "on": "INV-102",
+       "amount": 5000.0
+      },
+      {
+       "type": "bank_fee",
+       "amount": 25.0
+      }
+     ],
+     "open": {},
+     "residual": 0.0
+    },
+    {
+     "ids": [
+      "PAY-14",
+      "INV-103"
+     ],
+     "p": 0.9998,
+     "adjustments": [],
+     "open": {
+      "INV-103": 9000.0
+     },
+     "residual": 0.0
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "PAY-15",
+      "reason": "no_match"
+     }
+    ],
+    "to": []
+   },
+   "seconds": 1.14
+  },
+  {
+   "scenario": "cash",
+   "variant": "Reference left blank",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "PAY-14",
+      "INV-103"
+     ],
+     "p": 0.9998,
+     "adjustments": [],
+     "open": {
+      "INV-103": 9000.0
+     },
+     "residual": 0.0
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "PAY-9",
+      "reason": "no_match"
+     },
+     {
+      "id": "PAY-15",
+      "reason": "no_match"
+     }
+    ],
+    "to": [
+     {
+      "id": "INV-101",
+      "reason": "no_match"
+     },
+     {
+      "id": "INV-102",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 1.08
+  },
+  {
+   "scenario": "cash",
+   "variant": "Unknown payer",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "PAY-9",
+      "INV-101",
+      "INV-102"
+     ],
+     "p": 0.9993,
+     "adjustments": [
+      {
+       "type": "withholding_tax",
+       "on": "INV-101",
+       "amount": 10000.0
+      },
+      {
+       "type": "withholding_tax",
+       "on": "INV-102",
+       "amount": 5000.0
+      },
+      {
+       "type": "bank_fee",
+       "amount": 25.0
+      }
+     ],
+     "open": {},
+     "residual": 0.0
+    },
+    {
+     "ids": [
+      "PAY-14",
+      "INV-103"
+     ],
+     "p": 0.9998,
+     "adjustments": [],
+     "open": {
+      "INV-103": 9000.0
+     },
+     "residual": 0.0
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "PAY-15",
+      "reason": "no_match"
+     }
+    ],
+    "to": []
+   },
+   "seconds": 1.08
+  },
+  {
+   "scenario": "cash",
+   "variant": "Paid in full",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "PAY-9",
+      "INV-101",
+      "INV-102"
+     ],
+     "p": 0.9996,
+     "adjustments": [
+      {
+       "type": "withholding_tax",
+       "on": "INV-101",
+       "amount": 10000.0
+      },
+      {
+       "type": "withholding_tax",
+       "on": "INV-102",
+       "amount": 5000.0
+      },
+      {
+       "type": "bank_fee",
+       "amount": 25.0
+      }
+     ],
+     "open": {},
+     "residual": 0.0
+    },
+    {
+     "ids": [
+      "PAY-14",
+      "INV-103"
+     ],
+     "p": 0.99,
+     "adjustments": [],
+     "open": {},
+     "residual": 0.0
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "PAY-15",
+      "reason": "no_match"
+     }
+    ],
+    "to": []
+   },
+   "seconds": 0.71
+  },
+  {
+   "scenario": "bank",
+   "variant": "As written",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "B-1",
+      "L-1",
+      "L-2"
+     ],
+     "p": 0.9974,
+     "adjustments": [
+      {
+       "type": "bank_fee",
+       "amount": 59.5
+      }
+     ],
+     "open": {},
+     "residual": 0.0
+    },
+    {
+     "ids": [
+      "B-2",
+      "L-3"
+     ],
+     "p": 0.9999,
+     "adjustments": [],
+     "open": {},
+     "residual": 0.0
+    }
+   ],
+   "unmatched": {
+    "from": [],
+    "to": [
+     {
+      "id": "L-4",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.47
+  },
+  {
+   "scenario": "bank",
+   "variant": "Invoice number missing",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "B-1",
+      "L-1",
+      "L-2"
+     ],
+     "p": 0.9974,
+     "adjustments": [
+      {
+       "type": "bank_fee",
+       "amount": 59.5
+      }
+     ],
+     "open": {},
+     "residual": 0.0
+    },
+    {
+     "ids": [
+      "B-2",
+      "L-4"
+     ],
+     "p": 0.7795,
+     "adjustments": [],
+     "open": {},
+     "residual": 0.0
+    }
+   ],
+   "unmatched": {
+    "from": [],
+    "to": [
+     {
+      "id": "L-3",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.47
+  },
+  {
+   "scenario": "bank",
+   "variant": "Narration names 78",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "B-1",
+      "L-1",
+      "L-2"
+     ],
+     "p": 0.9974,
+     "adjustments": [
+      {
+       "type": "bank_fee",
+       "amount": 59.5
+      }
+     ],
+     "open": {},
+     "residual": 0.0
+    },
+    {
+     "ids": [
+      "B-2",
+      "L-4"
+     ],
+     "p": 0.9999,
+     "adjustments": [],
+     "open": {},
+     "residual": 0.0
+    }
+   ],
+   "unmatched": {
+    "from": [],
+    "to": [
+     {
+      "id": "L-3",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.47
+  },
+  {
+   "scenario": "bank",
+   "variant": "No card fee",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "B-1",
+      "L-1",
+      "L-2"
+     ],
+     "p": 0.9921,
+     "adjustments": [],
+     "open": {},
+     "residual": 0.0
+    },
+    {
+     "ids": [
+      "B-2",
+      "L-3"
+     ],
+     "p": 0.9999,
+     "adjustments": [],
+     "open": {},
+     "residual": 0.0
+    }
+   ],
+   "unmatched": {
+    "from": [],
+    "to": [
+     {
+      "id": "L-4",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.47
+  },
+  {
+   "scenario": "vendors",
+   "variant": "As written",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "V-1",
+      "V-2"
+     ],
+     "p": 1.0,
+     "adjustments": [
+      {
+       "type": "renamed",
+       "on": "V-2",
+       "field": "name"
+      },
+      {
+       "type": "moved",
+       "on": "V-2",
+       "field": "address"
+      }
+     ],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "V-4",
+      "V-5"
+     ],
+     "p": 1.0,
+     "adjustments": [
+      {
+       "type": "renamed",
+       "on": "V-5",
+       "field": "name"
+      },
+      {
+       "type": "moved",
+       "on": "V-5",
+       "field": "address"
+      }
+     ],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": null,
+   "seconds": 1.94
+  },
+  {
+   "scenario": "vendors",
+   "variant": "Renamed vendor has no GSTIN",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "V-1",
+      "V-2"
+     ],
+     "p": 1.0,
+     "adjustments": [
+      {
+       "type": "renamed",
+       "on": "V-2",
+       "field": "name"
+      },
+      {
+       "type": "moved",
+       "on": "V-2",
+       "field": "address"
+      }
+     ],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "V-4",
+      "V-5"
+     ],
+     "p": 0.9999,
+     "adjustments": [
+      {
+       "type": "renamed",
+       "on": "V-5",
+       "field": "name"
+      },
+      {
+       "type": "moved",
+       "on": "V-5",
+       "field": "address"
+      }
+     ],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": null,
+   "seconds": 1.94
+  },
+  {
+   "scenario": "vendors",
+   "variant": "Same name, same address",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "V-1",
+      "V-2"
+     ],
+     "p": 1.0,
+     "adjustments": [
+      {
+       "type": "renamed",
+       "on": "V-2",
+       "field": "name"
+      },
+      {
+       "type": "moved",
+       "on": "V-2",
+       "field": "address"
+      }
+     ],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "V-4",
+      "V-5"
+     ],
+     "p": 1.0,
+     "adjustments": [
+      {
+       "type": "renamed",
+       "on": "V-5",
+       "field": "name"
+      },
+      {
+       "type": "moved",
+       "on": "V-5",
+       "field": "address"
+      }
+     ],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "V-6",
+      "V-7"
+     ],
+     "p": 1.0,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": null,
+   "seconds": 1.86
+  },
+  {
+   "scenario": "catalogue",
+   "variant": "As written",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "S-1",
+      "C-1"
+     ],
+     "p": 0.9994,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-2",
+      "C-3"
+     ],
+     "p": 0.9996,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-3",
+      "C-5"
+     ],
+     "p": 0.9723,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "S-4",
+      "reason": "no_match"
+     }
+    ],
+    "to": [
+     {
+      "id": "C-2",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-4",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-6",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.74
+  },
+  {
+   "scenario": "catalogue",
+   "variant": "Supplier lists 1TB",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "S-1",
+      "C-1"
+     ],
+     "p": 0.9994,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-2",
+      "C-3"
+     ],
+     "p": 0.9996,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-3",
+      "C-4"
+     ],
+     "p": 0.9701,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "S-4",
+      "reason": "no_match"
+     }
+    ],
+    "to": [
+     {
+      "id": "C-2",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-5",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-6",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.73
+  },
+  {
+   "scenario": "catalogue",
+   "variant": "Cable is 2 m",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "S-1",
+      "C-1"
+     ],
+     "p": 0.9994,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-2",
+      "C-3"
+     ],
+     "p": 0.9996,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-3",
+      "C-5"
+     ],
+     "p": 0.9723,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-4",
+      "C-6"
+     ],
+     "p": 0.9984,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [],
+    "to": [
+     {
+      "id": "C-2",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-4",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.73
+  },
+  {
+   "scenario": "catalogue",
+   "variant": "No part number, pale grey",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "S-1",
+      "C-2"
+     ],
+     "p": 0.9979,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-2",
+      "C-3"
+     ],
+     "p": 0.9996,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-3",
+      "C-5"
+     ],
+     "p": 0.9729,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "S-4",
+      "reason": "no_match"
+     }
+    ],
+    "to": [
+     {
+      "id": "C-1",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-4",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-6",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.7
+  },
+  {
+   "scenario": "kyb",
+   "variant": "As written",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "A-1",
+      "R-1"
+     ],
+     "p": 0.9998,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "A-2",
+      "R-3"
+     ],
+     "p": 0.9999,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "A-3",
+      "reason": "no_match"
+     }
+    ],
+    "to": [
+     {
+      "id": "R-2",
+      "reason": "no_match"
+     },
+     {
+      "id": "R-4",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.7
+  },
+  {
+   "scenario": "kyb",
+   "variant": "Applicant gives a Leeds address",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "A-1",
+      "R-1"
+     ],
+     "p": 0.5675,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "A-2",
+      "R-3"
+     ],
+     "p": 0.9999,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "A-3",
+      "reason": "no_match"
+     }
+    ],
+    "to": [
+     {
+      "id": "R-2",
+      "reason": "no_match"
+     },
+     {
+      "id": "R-4",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.66
+  },
+  {
+   "scenario": "kyb",
+   "variant": "Register has no previous name",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "A-1",
+      "R-1"
+     ],
+     "p": 0.9998,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "A-2",
+      "R-3"
+     ],
+     "p": 0.9988,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "A-3",
+      "reason": "no_match"
+     }
+    ],
+    "to": [
+     {
+      "id": "R-2",
+      "reason": "no_match"
+     },
+     {
+      "id": "R-4",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.63
+  }
+ ]
+}

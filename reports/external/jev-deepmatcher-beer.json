@@ -1,0 +1,2477 @@
+{
+ "config": {
+  "chooser": "jev",
+  "model": "jev-1.14.0",
+  "effort": null,
+  "eval_set": "deepmatcher-beer",
+  "file": "data/fast/eval.jsonl.gz",
+  "questions": 300,
+  "usd_so_far": 0.1713
+ },
+ "metrics": {
+  "questions": 300,
+  "with_match": 8,
+  "shortlist_recall": 1.0,
+  "accuracy": 0.4867,
+  "accuracy_with_match": 1.0,
+  "accuracy_no_match": 0.4726,
+  "auto_accept_at_99_precision": {
+   "threshold": null,
+   "share_of_matched_records": 0.0
+  },
+  "at_fixed_p": {
+   "0.95": {
+    "coverage": 15.75,
+    "precision": 0.0476
+   },
+   "0.99": {
+    "coverage": 10.0,
+    "precision": 0.05
+   }
+  },
+  "ece": 0.4529,
+  "unreadable_or_failed": 1
+ },
+ "questions": [
+  {
+   "id": "L-e",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-crc"
+   ],
+   "p": 0.57
+  },
+  {
+   "id": "L-k",
+   "case": "deepmatcher-beer",
+   "true": [
+    "R-cyl"
+   ],
+   "pick": [
+    "R-cyl"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-r",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.78
+  },
+  {
+   "id": "L-s",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.87
+  },
+  {
+   "id": "L-t",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-buz"
+   ],
+   "p": 0.51
+  },
+  {
+   "id": "L-bz",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.94
+  },
+  {
+   "id": "L-ck",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.84
+  },
+  {
+   "id": "L-cq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-egp"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cs",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-cv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-eb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-em",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.86
+  },
+  {
+   "id": "L-eu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.96
+  },
+  {
+   "id": "L-fb",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dpu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fe",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.77
+  },
+  {
+   "id": "L-fu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.87
+  },
+  {
+   "id": "L-gi",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cxh"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-hf",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.91
+  },
+  {
+   "id": "L-hk",
+   "case": "deepmatcher-beer",
+   "true": [
+    "R-dnl"
+   ],
+   "pick": [
+    "R-dnl"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-ho",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.89
+  },
+  {
+   "id": "L-hx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.87
+  },
+  {
+   "id": "L-ir",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.84
+  },
+  {
+   "id": "L-jf",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-hx"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-jy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dyh"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ks",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-lr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-byn"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-ly",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.76
+  },
+  {
+   "id": "L-nc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "L-nk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dp"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-od",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-pr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bik"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-rw",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bqg"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-sg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ece"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-sh",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-btt"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-so",
+   "case": "deepmatcher-beer",
+   "true": [
+    "R-pi"
+   ],
+   "pick": [
+    "R-pi"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-sv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bfg"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-tk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-vq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dox"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-vy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cgq"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-xc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-mn"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-xd",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bel"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-xq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bcp"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-ya",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cmr"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-ze",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.79
+  },
+  {
+   "id": "L-zi",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bdn"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-zy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-zz",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.55
+  },
+  {
+   "id": "L-bae",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bos"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-bag",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.94
+  },
+  {
+   "id": "L-baj",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-eag"
+   ],
+   "p": 0.49
+  },
+  {
+   "id": "L-bbi",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.81
+  },
+  {
+   "id": "L-bbm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ds"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-bbt",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-czz"
+   ],
+   "p": 0.56
+  },
+  {
+   "id": "L-bcg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dyf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bcv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.82
+  },
+  {
+   "id": "L-bdc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-mt"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-bem",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.86
+  },
+  {
+   "id": "L-bfi",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bev"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-bft",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dvm"
+   ],
+   "p": 0.89
+  },
+  {
+   "id": "L-bhv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.78
+  },
+  {
+   "id": "L-bhy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.91
+  },
+  {
+   "id": "L-bif",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.91
+  },
+  {
+   "id": "L-big",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "L-bih",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.77
+  },
+  {
+   "id": "L-bjc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.75
+  },
+  {
+   "id": "L-bkd",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.99
+  },
+  {
+   "id": "L-bkj",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-drf"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-bkr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dsg"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-bkv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cyo"
+   ],
+   "p": 0.83
+  },
+  {
+   "id": "L-bky",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-eht"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-bli",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cxe"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-blq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bvf"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-bly",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dfn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bmm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.71
+  },
+  {
+   "id": "L-bmz",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.92
+  },
+  {
+   "id": "L-bns",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.61
+  },
+  {
+   "id": "L-bnt",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-drn"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-bpq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.74
+  },
+  {
+   "id": "L-bqa",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.74
+  },
+  {
+   "id": "L-bqc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-vq"
+   ],
+   "p": 0.72
+  },
+  {
+   "id": "L-bql",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.96
+  },
+  {
+   "id": "L-bqn",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.68
+  },
+  {
+   "id": "L-bqq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-mq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bqr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bdg"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-brq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-daj"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-bte",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dwf"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-btf",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.64
+  },
+  {
+   "id": "L-bto",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.92
+  },
+  {
+   "id": "L-btq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bho"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-buv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.87
+  },
+  {
+   "id": "L-buz",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.63
+  },
+  {
+   "id": "L-bve",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dpb"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-bvv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.67
+  },
+  {
+   "id": "L-bvw",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.72
+  },
+  {
+   "id": "L-bwx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.89
+  },
+  {
+   "id": "L-bxu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cza"
+   ],
+   "p": 0.91
+  },
+  {
+   "id": "L-byj",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-kv"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-bzt",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-cav",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bnu"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-cbm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.96
+  },
+  {
+   "id": "L-cdu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-csa"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-cep",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.97
+  },
+  {
+   "id": "L-cfm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-edv"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-cfy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bwv"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-cgv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-chd",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bqs"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-ckr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bcl"
+   ],
+   "p": 0.87
+  },
+  {
+   "id": "L-ckt",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-zl"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-cma",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-cmx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-gl"
+   ],
+   "p": 0.68
+  },
+  {
+   "id": "L-cob",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cmt"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-cor",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dnr"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-cpm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-j"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ctg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-ctk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dhm"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ctq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-tf"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-ctt",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bc"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-ctu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.74
+  },
+  {
+   "id": "L-cuo",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dvg"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-cuz",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cxn"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cvb",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bao"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cwl",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.96
+  },
+  {
+   "id": "L-cwn",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cig"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-cwr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.92
+  },
+  {
+   "id": "L-cxk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-czc"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-cxw",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.71
+  },
+  {
+   "id": "L-cxy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-diz"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-cyg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cml"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-czn",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.83
+  },
+  {
+   "id": "L-dab",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.89
+  },
+  {
+   "id": "L-dbg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ckb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dbk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-mo"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dbw",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-dca",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cpy"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dcl",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.68
+  },
+  {
+   "id": "L-dcv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bai"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dfk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-eo"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-dgb",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bpn"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-dhj",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.87
+  },
+  {
+   "id": "L-dhr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.64
+  },
+  {
+   "id": "L-did",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-dip",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dep"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dix",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cxu"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-djj",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ele"
+   ],
+   "p": 0.81
+  },
+  {
+   "id": "L-djy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-eai"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dkb",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-dkj",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-oc"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dku",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dof"
+   ],
+   "p": 0.94
+  },
+  {
+   "id": "L-dly",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.81
+  },
+  {
+   "id": "L-dmm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-o"
+   ],
+   "p": 0.73
+  },
+  {
+   "id": "L-dnn",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cwk"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-dor",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.86
+  },
+  {
+   "id": "L-dot",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.62
+  },
+  {
+   "id": "L-dox",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-hw"
+   ],
+   "p": 0.81
+  },
+  {
+   "id": "L-dpq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-of"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-dqc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bef"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dqh",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-mr"
+   ],
+   "p": 0.77
+  },
+  {
+   "id": "L-dqk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.83
+  },
+  {
+   "id": "L-dqx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bst"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-dqz",
+   "case": "deepmatcher-beer",
+   "true": [
+    "R-chq"
+   ],
+   "pick": [
+    "R-chq"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-drc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ebb"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-drg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dwu"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-drm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.82
+  },
+  {
+   "id": "L-dsg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-dsk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.98
+  },
+  {
+   "id": "L-dsl",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dko"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dsp",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.67
+  },
+  {
+   "id": "L-dta",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.75
+  },
+  {
+   "id": "L-dtx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-sw"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-dux",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": null
+  },
+  {
+   "id": "L-dvf",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ccf"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dvx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-diq"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-dvz",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-qp"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dwh",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ep"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-dxw",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-zp"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-dyu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.97
+  },
+  {
+   "id": "L-dzt",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cwv"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-dzu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bdl"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-eac",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "L-ebb",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.99
+  },
+  {
+   "id": "L-ebf",
+   "case": "deepmatcher-beer",
+   "true": [
+    "R-dqv"
+   ],
+   "pick": [
+    "R-dqv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ebs",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-ecd",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.75
+  },
+  {
+   "id": "L-eck",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dff"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-ecn",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-rp"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-ecs",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.73
+  },
+  {
+   "id": "L-edb",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.99
+  },
+  {
+   "id": "L-edi",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bhl"
+   ],
+   "p": 0.81
+  },
+  {
+   "id": "L-eee",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-zq"
+   ],
+   "p": 0.63
+  },
+  {
+   "id": "L-eff",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dbr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-efg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bqi"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-efn",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.97
+  },
+  {
+   "id": "L-efx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-byh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ega",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dgn"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-ehq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-chc"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-eio",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.72
+  },
+  {
+   "id": "L-eiw",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "L-eiy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-ejr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-ejv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.89
+  },
+  {
+   "id": "L-eki",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.87
+  },
+  {
+   "id": "L-ekr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.96
+  },
+  {
+   "id": "L-elq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.65
+  },
+  {
+   "id": "L-elv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.89
+  },
+  {
+   "id": "L-emp",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ebl"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-enh",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bkx"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ens",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-eoh",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cke"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-eon",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "L-eor",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.99
+  },
+  {
+   "id": "L-epe",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dpi"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-epo",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-epx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-eik"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-epy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.77
+  },
+  {
+   "id": "L-eqv",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bua"
+   ],
+   "p": 0.64
+  },
+  {
+   "id": "L-eqy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cxf"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-erb",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bmt"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-erj",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-erk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-ese",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ehy"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-esf",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bfe"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-esj",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-sp"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-esl",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dvy"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-etg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dxn"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-eti",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.75
+  },
+  {
+   "id": "L-eva",
+   "case": "deepmatcher-beer",
+   "true": [
+    "R-cwa"
+   ],
+   "pick": [
+    "R-cwa"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-evr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-qt"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-ewf",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dtb"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-ewg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.87
+  },
+  {
+   "id": "L-ewy",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.92
+  },
+  {
+   "id": "L-exh",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.89
+  },
+  {
+   "id": "L-exp",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-exs",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.76
+  },
+  {
+   "id": "L-ext",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-eyi",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-ezr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-fbr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-fbu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bvg"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-fcd",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-duc"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-fcm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-fcx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.75
+  },
+  {
+   "id": "L-fdc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cqb"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-fdi",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dpp"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-fdx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.84
+  },
+  {
+   "id": "L-fea",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bys"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-ffd",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bsc"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-ffj",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-btr"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-ffz",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.91
+  },
+  {
+   "id": "L-fge",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cju"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-fgh",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.73
+  },
+  {
+   "id": "L-fgq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cba"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-fhf",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.82
+  },
+  {
+   "id": "L-fin",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.83
+  },
+  {
+   "id": "L-fji",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.96
+  },
+  {
+   "id": "L-fkc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ddg"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-fkh",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-yl"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-fmm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bfk"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-fmx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cqh"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-fnc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.96
+  },
+  {
+   "id": "L-fnt",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.59
+  },
+  {
+   "id": "L-for",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-fpb",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-bto"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-fpw",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ja"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-fqm",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.81
+  },
+  {
+   "id": "L-fqr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dee"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-frg",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-fro",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.89
+  },
+  {
+   "id": "L-frr",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cpy"
+   ],
+   "p": 0.64
+  },
+  {
+   "id": "L-fsd",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-efm"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-fsi",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.79
+  },
+  {
+   "id": "L-fsw",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-un"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-fth",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-fti",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dzx"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-ftk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-ftu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-chz"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-fus",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.73
+  },
+  {
+   "id": "L-fvx",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.81
+  },
+  {
+   "id": "L-fwa",
+   "case": "deepmatcher-beer",
+   "true": [
+    "R-cjl"
+   ],
+   "pick": [
+    "R-cjl"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-fwi",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cw"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-fxe",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-cad"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-fxs",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-fyz",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-eew"
+   ],
+   "p": 0.91
+  },
+  {
+   "id": "L-fzb",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dfy"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "L-fzc",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.47
+  },
+  {
+   "id": "L-gag",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.73
+  },
+  {
+   "id": "L-gax",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-dtt"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-gbq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-nl"
+   ],
+   "p": 0.94
+  },
+  {
+   "id": "L-gby",
+   "case": "deepmatcher-beer",
+   "true": [
+    "R-dme"
+   ],
+   "pick": [
+    "R-dme"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-gcq",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-tz"
+   ],
+   "p": 0.81
+  },
+  {
+   "id": "L-gcz",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.74
+  },
+  {
+   "id": "L-gda",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.89
+  },
+  {
+   "id": "L-gdk",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.82
+  },
+  {
+   "id": "L-gek",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-diw"
+   ],
+   "p": 0.94
+  },
+  {
+   "id": "L-get",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.86
+  },
+  {
+   "id": "L-gfl",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-efc"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-gfu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ebo"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-ggu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-ghw",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.91
+  },
+  {
+   "id": "L-gim",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.52
+  },
+  {
+   "id": "L-giu",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [
+    "R-ta"
+   ],
+   "p": 0.99
+  },
+  {
+   "id": "L-gje",
+   "case": "deepmatcher-beer",
+   "true": [],
+   "pick": [],
+   "p": 0.86
+  }
+ ]
+}

@@ -1,0 +1,423 @@
+{
+ "tag": "splink",
+ "model": "matchev-0.1.0",
+ "created_ist": "2026-11-27 10:42 IST",
+ "scenarios_sha256": "4b57690a5ded08b895e0202ef1e48ebc6a60158f29b1e0a5526aef072724827a",
+ "right": 1,
+ "total": 6,
+ "results": [
+  {
+   "scenario": "cash",
+   "variant": "As written",
+   "right": null,
+   "not_applicable": "the splink baseline links records; it cannot reconcile amounts"
+  },
+  {
+   "scenario": "cash",
+   "variant": "Reference left blank",
+   "right": null,
+   "not_applicable": "the splink baseline links records; it cannot reconcile amounts"
+  },
+  {
+   "scenario": "cash",
+   "variant": "Unknown payer",
+   "right": null,
+   "not_applicable": "the splink baseline links records; it cannot reconcile amounts"
+  },
+  {
+   "scenario": "cash",
+   "variant": "Paid in full",
+   "right": null,
+   "not_applicable": "the splink baseline links records; it cannot reconcile amounts"
+  },
+  {
+   "scenario": "bank",
+   "variant": "As written",
+   "right": null,
+   "not_applicable": "the splink baseline links records; it cannot reconcile amounts"
+  },
+  {
+   "scenario": "bank",
+   "variant": "Invoice number missing",
+   "right": null,
+   "not_applicable": "the splink baseline links records; it cannot reconcile amounts"
+  },
+  {
+   "scenario": "bank",
+   "variant": "Narration names 78",
+   "right": null,
+   "not_applicable": "the splink baseline links records; it cannot reconcile amounts"
+  },
+  {
+   "scenario": "bank",
+   "variant": "No card fee",
+   "right": null,
+   "not_applicable": "the splink baseline links records; it cannot reconcile amounts"
+  },
+  {
+   "scenario": "vendors",
+   "variant": "As written",
+   "right": true,
+   "groups": [
+    {
+     "ids": [
+      "V-1",
+      "V-2"
+     ],
+     "p": 0.9941,
+     "adjustments": [
+      {
+       "type": "renamed",
+       "on": "V-2",
+       "field": "name"
+      },
+      {
+       "type": "moved",
+       "on": "V-2",
+       "field": "address"
+      }
+     ],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "V-4",
+      "V-5"
+     ],
+     "p": 0.8764,
+     "adjustments": [
+      {
+       "type": "renamed",
+       "on": "V-5",
+       "field": "name"
+      },
+      {
+       "type": "moved",
+       "on": "V-5",
+       "field": "address"
+      }
+     ],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": null,
+   "seconds": 0.54
+  },
+  {
+   "scenario": "vendors",
+   "variant": "Renamed vendor has no GSTIN",
+   "right": null,
+   "not_applicable": "m_probability value 1.1780897502415935e-305 is below the minimum allowed value of 1e-300. Values this small cannot be represented accurately as float64 and will underflow to 0.0. Please use a value >= 1e-300."
+  },
+  {
+   "scenario": "vendors",
+   "variant": "Same name, same address",
+   "right": null,
+   "not_applicable": "m_probability value 0.0 is below the minimum allowed value of 1e-300. Values this small cannot be represented accurately as float64 and will underflow to 0.0. Please use a value >= 1e-300."
+  },
+  {
+   "scenario": "catalogue",
+   "variant": "As written",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "S-1",
+      "C-2"
+     ],
+     "p": 0.8784,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-2",
+      "C-3"
+     ],
+     "p": 0.8763,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-3",
+      "C-4"
+     ],
+     "p": 0.5152,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-4",
+      "C-6"
+     ],
+     "p": 0.5152,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [],
+    "to": [
+     {
+      "id": "C-1",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-5",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.44
+  },
+  {
+   "scenario": "catalogue",
+   "variant": "Supplier lists 1TB",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "S-1",
+      "C-2"
+     ],
+     "p": 0.8784,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-2",
+      "C-3"
+     ],
+     "p": 0.8763,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-3",
+      "C-4"
+     ],
+     "p": 0.5152,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-4",
+      "C-6"
+     ],
+     "p": 0.5152,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [],
+    "to": [
+     {
+      "id": "C-1",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-5",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.4
+  },
+  {
+   "scenario": "catalogue",
+   "variant": "Cable is 2 m",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "S-1",
+      "C-2"
+     ],
+     "p": 0.8784,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-2",
+      "C-3"
+     ],
+     "p": 0.8763,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-3",
+      "C-4"
+     ],
+     "p": 0.5152,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-4",
+      "C-6"
+     ],
+     "p": 0.5152,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [],
+    "to": [
+     {
+      "id": "C-1",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-5",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.44
+  },
+  {
+   "scenario": "catalogue",
+   "variant": "No part number, pale grey",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "S-1",
+      "C-1"
+     ],
+     "p": 0.6264,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-2",
+      "C-3"
+     ],
+     "p": 0.8918,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-3",
+      "C-5"
+     ],
+     "p": 0.5658,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "S-4",
+      "C-6"
+     ],
+     "p": 0.5658,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [],
+    "to": [
+     {
+      "id": "C-2",
+      "reason": "no_match"
+     },
+     {
+      "id": "C-4",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.49
+  },
+  {
+   "scenario": "kyb",
+   "variant": "As written",
+   "right": null,
+   "not_applicable": "m_probability value 5.825849121996129e-305 is below the minimum allowed value of 1e-300. Values this small cannot be represented accurately as float64 and will underflow to 0.0. Please use a value >= 1e-300."
+  },
+  {
+   "scenario": "kyb",
+   "variant": "Applicant gives a Leeds address",
+   "right": false,
+   "groups": [
+    {
+     "ids": [
+      "A-1",
+      "R-2"
+     ],
+     "p": 0.9174,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    },
+    {
+     "ids": [
+      "A-2",
+      "R-3"
+     ],
+     "p": 0.8489,
+     "adjustments": [],
+     "open": {},
+     "residual": null
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "A-3",
+      "reason": "no_match"
+     }
+    ],
+    "to": [
+     {
+      "id": "R-1",
+      "reason": "no_match"
+     },
+     {
+      "id": "R-4",
+      "reason": "no_match"
+     }
+    ]
+   },
+   "seconds": 0.54
+  },
+  {
+   "scenario": "kyb",
+   "variant": "Register has no previous name",
+   "right": null,
+   "not_applicable": "m_probability value 0.0 is below the minimum allowed value of 1e-300. Values this small cannot be represented accurately as float64 and will underflow to 0.0. Please use a value >= 1e-300."
+  }
+ ]
+}

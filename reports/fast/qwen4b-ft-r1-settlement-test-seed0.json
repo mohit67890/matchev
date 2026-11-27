@@ -1,0 +1,3226 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": null,
+    "kind": "settlement",
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "0d82f3e-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "mlx",
+    "adapter": "reports/fast/pod-4b-ft/out/train/best",
+    "temperature": 1.379,
+    "rotations": 1,
+    "tokens_per_question": 1581
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 267,
+    "shortlist_recall": 1.0,
+    "accuracy": 0.9867,
+    "accuracy_with_match": 0.985,
+    "accuracy_no_match": 1.0,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.3570813432975805,
+      "share_of_matched_records": 0.9813
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.9363,
+        "precision": 1.0
+      },
+      "0.99": {
+        "coverage": 0.8914,
+        "precision": 1.0
+      }
+    },
+    "ece": 0.0135,
+    "seconds_per_question": 1.021
+  },
+  "questions": [
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-824",
+      "true": [],
+      "pick": [],
+      "p": 0.9967041240493388
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-831",
+      "true": [],
+      "pick": [],
+      "p": 0.9962992757031144
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-827",
+      "true": [
+        "INV-1557"
+      ],
+      "pick": [
+        "INV-1557"
+      ],
+      "p": 0.999389049685637
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-825",
+      "true": [
+        "INV-1555"
+      ],
+      "pick": [
+        "INV-1555"
+      ],
+      "p": 0.9985403364560493
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-828",
+      "true": [],
+      "pick": [],
+      "p": 0.9967440899995241
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-826",
+      "true": [
+        "INV-1556"
+      ],
+      "pick": [
+        "INV-1556"
+      ],
+      "p": 0.997778077467026
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-829",
+      "true": [
+        "INV-1558"
+      ],
+      "pick": [
+        "INV-1558"
+      ],
+      "p": 0.9991250419730108
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-823",
+      "true": [],
+      "pick": [],
+      "p": 0.9968044727292409
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-892",
+      "true": [
+        "INV-7073"
+      ],
+      "pick": [
+        "INV-7073"
+      ],
+      "p": 0.9978686916782009
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-893",
+      "true": [
+        "INV-7074"
+      ],
+      "pick": [
+        "INV-7074"
+      ],
+      "p": 0.9935371318046418
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-891",
+      "true": [
+        "INV-7072"
+      ],
+      "pick": [
+        "INV-7072"
+      ],
+      "p": 0.998897181116731
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-886",
+      "true": [
+        "INV-7063"
+      ],
+      "pick": [
+        "INV-7063"
+      ],
+      "p": 0.9992660599835615
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-888",
+      "true": [
+        "INV-7065"
+      ],
+      "pick": [
+        "INV-7065"
+      ],
+      "p": 0.994018090391803
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-887",
+      "true": [
+        "INV-7064"
+      ],
+      "pick": [
+        "INV-7064"
+      ],
+      "p": 0.9988289239372936
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-635",
+      "true": [
+        "INV-1139"
+      ],
+      "pick": [
+        "INV-1139"
+      ],
+      "p": 0.9873377239222451
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-626",
+      "true": [
+        "INV-1128"
+      ],
+      "pick": [
+        "INV-1128"
+      ],
+      "p": 0.9994329002132195
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-630",
+      "true": [
+        "INV-1133"
+      ],
+      "pick": [
+        "INV-1133"
+      ],
+      "p": 0.967725336702979
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-627",
+      "true": [
+        "INV-1129"
+      ],
+      "pick": [
+        "INV-1129"
+      ],
+      "p": 0.998749202052759
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-634",
+      "true": [
+        "INV-1138"
+      ],
+      "pick": [
+        "INV-1138"
+      ],
+      "p": 0.9994565564794824
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-625",
+      "true": [
+        "INV-1127"
+      ],
+      "pick": [
+        "INV-1127"
+      ],
+      "p": 0.9981160943342751
+    },
+    {
+      "case": "settlement-test-0-3",
+      "id": "PAY-118",
+      "true": [
+        "INV-2368"
+      ],
+      "pick": [
+        "INV-2368"
+      ],
+      "p": 0.9990354036062422
+    },
+    {
+      "case": "settlement-test-0-3",
+      "id": "PAY-111",
+      "true": [],
+      "pick": [],
+      "p": 0.9953109562015786
+    },
+    {
+      "case": "settlement-test-0-3",
+      "id": "PAY-115",
+      "true": [],
+      "pick": [],
+      "p": 0.9773268496670114
+    },
+    {
+      "case": "settlement-test-0-3",
+      "id": "PAY-117",
+      "true": [
+        "INV-2367"
+      ],
+      "pick": [
+        "INV-2367"
+      ],
+      "p": 0.9988677315371419
+    },
+    {
+      "case": "settlement-test-0-4",
+      "id": "PAY-658",
+      "true": [
+        "INV-1976"
+      ],
+      "pick": [
+        "INV-1976"
+      ],
+      "p": 0.9981065258636078
+    },
+    {
+      "case": "settlement-test-0-4",
+      "id": "PAY-666",
+      "true": [
+        "INV-1987"
+      ],
+      "pick": [
+        "INV-1987"
+      ],
+      "p": 0.9977435080493856
+    },
+    {
+      "case": "settlement-test-0-4",
+      "id": "PAY-665",
+      "true": [
+        "INV-1986"
+      ],
+      "pick": [
+        "INV-1986"
+      ],
+      "p": 0.9984512708181882
+    },
+    {
+      "case": "settlement-test-0-4",
+      "id": "PAY-660",
+      "true": [
+        "INV-1978"
+      ],
+      "pick": [
+        "INV-1978"
+      ],
+      "p": 0.9995936419384912
+    },
+    {
+      "case": "settlement-test-0-4",
+      "id": "PAY-661",
+      "true": [
+        "INV-1979"
+      ],
+      "pick": [
+        "INV-1979"
+      ],
+      "p": 0.9995117701893482
+    },
+    {
+      "case": "settlement-test-0-4",
+      "id": "PAY-662",
+      "true": [
+        "INV-1980"
+      ],
+      "pick": [
+        "INV-1980"
+      ],
+      "p": 0.9990698111710024
+    },
+    {
+      "case": "settlement-test-0-5",
+      "id": "PAY-451",
+      "true": [],
+      "pick": [],
+      "p": 0.9911179801004698
+    },
+    {
+      "case": "settlement-test-0-5",
+      "id": "PAY-450",
+      "true": [
+        "INV-2967"
+      ],
+      "pick": [
+        "INV-2967"
+      ],
+      "p": 0.9975211660816722
+    },
+    {
+      "case": "settlement-test-0-5",
+      "id": "PAY-448",
+      "true": [
+        "INV-2965"
+      ],
+      "pick": [
+        "INV-2965"
+      ],
+      "p": 0.9971595812413434
+    },
+    {
+      "case": "settlement-test-0-5",
+      "id": "PAY-449",
+      "true": [
+        "INV-2966"
+      ],
+      "pick": [
+        "INV-2966"
+      ],
+      "p": 0.9991979863932021
+    },
+    {
+      "case": "settlement-test-0-5",
+      "id": "PAY-452",
+      "true": [
+        "INV-2968"
+      ],
+      "pick": [
+        "INV-2968"
+      ],
+      "p": 0.8283945466203257
+    },
+    {
+      "case": "settlement-test-0-6",
+      "id": "PAY-445",
+      "true": [
+        "INV-2332"
+      ],
+      "pick": [
+        "INV-2332"
+      ],
+      "p": 0.9965549527460899
+    },
+    {
+      "case": "settlement-test-0-6",
+      "id": "PAY-442",
+      "true": [
+        "INV-2328"
+      ],
+      "pick": [
+        "INV-2328"
+      ],
+      "p": 0.9995158898395654
+    },
+    {
+      "case": "settlement-test-0-6",
+      "id": "PAY-439",
+      "true": [
+        "INV-2325"
+      ],
+      "pick": [
+        "INV-2325"
+      ],
+      "p": 0.9989708851049298
+    },
+    {
+      "case": "settlement-test-0-6",
+      "id": "PAY-444",
+      "true": [
+        "INV-2330"
+      ],
+      "pick": [
+        "INV-2330"
+      ],
+      "p": 0.9996034587792016
+    },
+    {
+      "case": "settlement-test-0-6",
+      "id": "PAY-438",
+      "true": [
+        "INV-2324"
+      ],
+      "pick": [
+        "INV-2324"
+      ],
+      "p": 0.9994641926923933
+    },
+    {
+      "case": "settlement-test-0-6",
+      "id": "PAY-441",
+      "true": [
+        "INV-2327"
+      ],
+      "pick": [
+        "INV-2327"
+      ],
+      "p": 0.9995045668034782
+    },
+    {
+      "case": "settlement-test-0-7",
+      "id": "PAY-566",
+      "true": [
+        "INV-3249"
+      ],
+      "pick": [
+        "INV-3249"
+      ],
+      "p": 0.9988424135515553
+    },
+    {
+      "case": "settlement-test-0-7",
+      "id": "PAY-564",
+      "true": [
+        "INV-3247"
+      ],
+      "pick": [
+        "INV-3247"
+      ],
+      "p": 0.9980756514741292
+    },
+    {
+      "case": "settlement-test-0-7",
+      "id": "PAY-563",
+      "true": [
+        "INV-3246"
+      ],
+      "pick": [
+        "INV-3246"
+      ],
+      "p": 0.933254240420168
+    },
+    {
+      "case": "settlement-test-0-7",
+      "id": "PAY-562",
+      "true": [
+        "INV-3245"
+      ],
+      "pick": [
+        "INV-3245"
+      ],
+      "p": 0.9991542332987242
+    },
+    {
+      "case": "settlement-test-0-7",
+      "id": "PAY-567",
+      "true": [
+        "INV-3250"
+      ],
+      "pick": [
+        "INV-3250"
+      ],
+      "p": 0.9987391157833531
+    },
+    {
+      "case": "settlement-test-0-7",
+      "id": "PAY-565",
+      "true": [
+        "INV-3248"
+      ],
+      "pick": [
+        "INV-3248"
+      ],
+      "p": 0.9978210596990702
+    },
+    {
+      "case": "settlement-test-0-8",
+      "id": "PAY-119",
+      "true": [
+        "INV-4245"
+      ],
+      "pick": [
+        "INV-4245"
+      ],
+      "p": 0.9996561264161173
+    },
+    {
+      "case": "settlement-test-0-8",
+      "id": "PAY-116",
+      "true": [
+        "INV-4241"
+      ],
+      "pick": [
+        "INV-4241"
+      ],
+      "p": 0.9992292870739027
+    },
+    {
+      "case": "settlement-test-0-8",
+      "id": "PAY-123",
+      "true": [
+        "INV-4252"
+      ],
+      "pick": [
+        "INV-4252"
+      ],
+      "p": 0.9997169390843783
+    },
+    {
+      "case": "settlement-test-0-8",
+      "id": "PAY-124",
+      "true": [
+        "INV-4253"
+      ],
+      "pick": [
+        "INV-4253"
+      ],
+      "p": 0.9994381599341988
+    },
+    {
+      "case": "settlement-test-0-8",
+      "id": "PAY-122",
+      "true": [
+        "INV-4251"
+      ],
+      "pick": [
+        "INV-4251"
+      ],
+      "p": 0.999670011443741
+    },
+    {
+      "case": "settlement-test-0-9",
+      "id": "PAY-537",
+      "true": [
+        "INV-5043"
+      ],
+      "pick": [
+        "INV-5043"
+      ],
+      "p": 0.9985863982703701
+    },
+    {
+      "case": "settlement-test-0-9",
+      "id": "PAY-538",
+      "true": [
+        "INV-5044"
+      ],
+      "pick": [
+        "INV-5044"
+      ],
+      "p": 0.9984381063864974
+    },
+    {
+      "case": "settlement-test-0-9",
+      "id": "PAY-539",
+      "true": [
+        "INV-5045"
+      ],
+      "pick": [
+        "INV-5045"
+      ],
+      "p": 0.999327829244918
+    },
+    {
+      "case": "settlement-test-0-9",
+      "id": "PAY-535",
+      "true": [
+        "INV-5040"
+      ],
+      "pick": [
+        "INV-5040"
+      ],
+      "p": 0.9992603559509488
+    },
+    {
+      "case": "settlement-test-0-9",
+      "id": "PAY-536",
+      "true": [
+        "INV-5041"
+      ],
+      "pick": [
+        "INV-5041"
+      ],
+      "p": 0.999263312398698
+    },
+    {
+      "case": "settlement-test-0-9",
+      "id": "PAY-534",
+      "true": [
+        "INV-5039"
+      ],
+      "pick": [
+        "INV-5039"
+      ],
+      "p": 0.9995067019267853
+    },
+    {
+      "case": "settlement-test-0-10",
+      "id": "PAY-624",
+      "true": [
+        "INV-5772"
+      ],
+      "pick": [
+        "INV-5772"
+      ],
+      "p": 0.9978083086535727
+    },
+    {
+      "case": "settlement-test-0-10",
+      "id": "PAY-628",
+      "true": [
+        "INV-5779"
+      ],
+      "pick": [
+        "INV-5779"
+      ],
+      "p": 0.9962468182313052
+    },
+    {
+      "case": "settlement-test-0-10",
+      "id": "PAY-619",
+      "true": [
+        "INV-5767"
+      ],
+      "pick": [
+        "INV-5767"
+      ],
+      "p": 0.9981988341654094
+    },
+    {
+      "case": "settlement-test-0-10",
+      "id": "PAY-623",
+      "true": [
+        "INV-5771"
+      ],
+      "pick": [
+        "INV-5771"
+      ],
+      "p": 0.9993691407254742
+    },
+    {
+      "case": "settlement-test-0-10",
+      "id": "PAY-626",
+      "true": [
+        "INV-5774"
+      ],
+      "pick": [
+        "INV-5774"
+      ],
+      "p": 0.9994706937014358
+    },
+    {
+      "case": "settlement-test-0-10",
+      "id": "PAY-622",
+      "true": [
+        "INV-5770"
+      ],
+      "pick": [
+        "INV-5770"
+      ],
+      "p": 0.9973053426199121
+    },
+    {
+      "case": "settlement-test-0-10",
+      "id": "PAY-621",
+      "true": [
+        "INV-5769"
+      ],
+      "pick": [
+        "INV-5769"
+      ],
+      "p": 0.5693664133505776
+    },
+    {
+      "case": "settlement-test-0-10",
+      "id": "PAY-625",
+      "true": [
+        "INV-5773"
+      ],
+      "pick": [
+        "INV-5773"
+      ],
+      "p": 0.9990434579354919
+    },
+    {
+      "case": "settlement-test-0-11",
+      "id": "PAY-367",
+      "true": [
+        "INV-3860"
+      ],
+      "pick": [
+        "INV-3860"
+      ],
+      "p": 0.999350035981582
+    },
+    {
+      "case": "settlement-test-0-11",
+      "id": "PAY-368",
+      "true": [
+        "INV-3861"
+      ],
+      "pick": [
+        "INV-3861"
+      ],
+      "p": 0.9996947312174587
+    },
+    {
+      "case": "settlement-test-0-11",
+      "id": "PAY-364",
+      "true": [
+        "INV-3858"
+      ],
+      "pick": [
+        "INV-3858"
+      ],
+      "p": 0.9982850253823233
+    },
+    {
+      "case": "settlement-test-0-11",
+      "id": "PAY-365",
+      "true": [],
+      "pick": [],
+      "p": 0.9943206287357096
+    },
+    {
+      "case": "settlement-test-0-11",
+      "id": "PAY-366",
+      "true": [
+        "INV-3859"
+      ],
+      "pick": [
+        "INV-3859"
+      ],
+      "p": 0.9987111053317684
+    },
+    {
+      "case": "settlement-test-0-11",
+      "id": "PAY-362",
+      "true": [
+        "INV-3856"
+      ],
+      "pick": [
+        "INV-3856"
+      ],
+      "p": 0.9997635166316146
+    },
+    {
+      "case": "settlement-test-0-11",
+      "id": "PAY-361",
+      "true": [
+        "INV-3855"
+      ],
+      "pick": [
+        "INV-3855"
+      ],
+      "p": 0.9990107617159774
+    },
+    {
+      "case": "settlement-test-0-11",
+      "id": "PAY-363",
+      "true": [
+        "INV-3857"
+      ],
+      "pick": [
+        "INV-3857"
+      ],
+      "p": 0.9983055172392569
+    },
+    {
+      "case": "settlement-test-0-12",
+      "id": "PAY-35",
+      "true": [],
+      "pick": [],
+      "p": 0.989305592301602
+    },
+    {
+      "case": "settlement-test-0-12",
+      "id": "PAY-32",
+      "true": [
+        "INV-4006"
+      ],
+      "pick": [
+        "INV-4006"
+      ],
+      "p": 0.9987395921799853
+    },
+    {
+      "case": "settlement-test-0-12",
+      "id": "PAY-38",
+      "true": [],
+      "pick": [],
+      "p": 0.9906142187886072
+    },
+    {
+      "case": "settlement-test-0-12",
+      "id": "PAY-36",
+      "true": [
+        "INV-4010"
+      ],
+      "pick": [
+        "INV-4010"
+      ],
+      "p": 0.9994633930025892
+    },
+    {
+      "case": "settlement-test-0-12",
+      "id": "PAY-39",
+      "true": [
+        "INV-4013"
+      ],
+      "pick": [
+        "INV-4013"
+      ],
+      "p": 0.9994746563476724
+    },
+    {
+      "case": "settlement-test-0-12",
+      "id": "PAY-41",
+      "true": [
+        "INV-4017"
+      ],
+      "pick": [
+        "INV-4017"
+      ],
+      "p": 0.9934892644256492
+    },
+    {
+      "case": "settlement-test-0-13",
+      "id": "PAY-42",
+      "true": [
+        "INV-1793"
+      ],
+      "pick": [
+        "INV-1793"
+      ],
+      "p": 0.9997624362969961
+    },
+    {
+      "case": "settlement-test-0-13",
+      "id": "PAY-43",
+      "true": [],
+      "pick": [],
+      "p": 0.9898076183479861
+    },
+    {
+      "case": "settlement-test-0-13",
+      "id": "PAY-46",
+      "true": [],
+      "pick": [],
+      "p": 0.9883618180978069
+    },
+    {
+      "case": "settlement-test-0-13",
+      "id": "PAY-45",
+      "true": [
+        "INV-1795"
+      ],
+      "pick": [
+        "INV-1795"
+      ],
+      "p": 0.9996990461820066
+    },
+    {
+      "case": "settlement-test-0-14",
+      "id": "PAY-355",
+      "true": [
+        "INV-1619"
+      ],
+      "pick": [
+        "INV-1619"
+      ],
+      "p": 0.9990274334903371
+    },
+    {
+      "case": "settlement-test-0-14",
+      "id": "PAY-357",
+      "true": [
+        "INV-1620"
+      ],
+      "pick": [
+        "INV-1620"
+      ],
+      "p": 0.9995463180913322
+    },
+    {
+      "case": "settlement-test-0-14",
+      "id": "PAY-360",
+      "true": [
+        "INV-1624"
+      ],
+      "pick": [
+        "INV-1624"
+      ],
+      "p": 0.9996340769104081
+    },
+    {
+      "case": "settlement-test-0-14",
+      "id": "PAY-359",
+      "true": [
+        "INV-1623"
+      ],
+      "pick": [
+        "INV-1623"
+      ],
+      "p": 0.9995796903438338
+    },
+    {
+      "case": "settlement-test-0-15",
+      "id": "PAY-660",
+      "true": [
+        "INV-2324"
+      ],
+      "pick": [
+        "INV-2324"
+      ],
+      "p": 0.9996445784558577
+    },
+    {
+      "case": "settlement-test-0-15",
+      "id": "PAY-662",
+      "true": [
+        "INV-2326"
+      ],
+      "pick": [
+        "INV-2326"
+      ],
+      "p": 0.9952576553624836
+    },
+    {
+      "case": "settlement-test-0-15",
+      "id": "PAY-665",
+      "true": [
+        "INV-2330"
+      ],
+      "pick": [
+        "INV-2330"
+      ],
+      "p": 0.9966407403492509
+    },
+    {
+      "case": "settlement-test-0-15",
+      "id": "PAY-661",
+      "true": [
+        "INV-2325"
+      ],
+      "pick": [
+        "INV-2325"
+      ],
+      "p": 0.9989788959286527
+    },
+    {
+      "case": "settlement-test-0-15",
+      "id": "PAY-663",
+      "true": [
+        "INV-2327"
+      ],
+      "pick": [
+        "INV-2327"
+      ],
+      "p": 0.999423597377329
+    },
+    {
+      "case": "settlement-test-0-15",
+      "id": "PAY-658",
+      "true": [
+        "INV-2323"
+      ],
+      "pick": [
+        "INV-2323"
+      ],
+      "p": 0.9975632768258692
+    },
+    {
+      "case": "settlement-test-0-15",
+      "id": "PAY-664",
+      "true": [
+        "INV-2329"
+      ],
+      "pick": [
+        "INV-2329"
+      ],
+      "p": 0.9979575260876932
+    },
+    {
+      "case": "settlement-test-0-15",
+      "id": "PAY-659",
+      "true": [],
+      "pick": [],
+      "p": 0.9921118089996473
+    },
+    {
+      "case": "settlement-test-0-15",
+      "id": "PAY-668",
+      "true": [
+        "INV-2335"
+      ],
+      "pick": [
+        "INV-2335"
+      ],
+      "p": 0.9982168276600809
+    },
+    {
+      "case": "settlement-test-0-16",
+      "id": "PAY-208",
+      "true": [
+        "INV-1783"
+      ],
+      "pick": [
+        "INV-1783"
+      ],
+      "p": 0.999607122792369
+    },
+    {
+      "case": "settlement-test-0-16",
+      "id": "PAY-210",
+      "true": [
+        "INV-1785"
+      ],
+      "pick": [
+        "INV-1785"
+      ],
+      "p": 0.9994814467716918
+    },
+    {
+      "case": "settlement-test-0-16",
+      "id": "PAY-211",
+      "true": [
+        "INV-1787"
+      ],
+      "pick": [
+        "INV-1787"
+      ],
+      "p": 0.999643424105501
+    },
+    {
+      "case": "settlement-test-0-16",
+      "id": "PAY-204",
+      "true": [
+        "INV-1776"
+      ],
+      "pick": [
+        "INV-1776"
+      ],
+      "p": 0.9992387563966564
+    },
+    {
+      "case": "settlement-test-0-16",
+      "id": "PAY-209",
+      "true": [
+        "INV-1784"
+      ],
+      "pick": [
+        "INV-1784"
+      ],
+      "p": 0.9983186135317521
+    },
+    {
+      "case": "settlement-test-0-16",
+      "id": "PAY-203",
+      "true": [
+        "INV-1775"
+      ],
+      "pick": [
+        "INV-1775"
+      ],
+      "p": 0.9990741685238155
+    },
+    {
+      "case": "settlement-test-0-16",
+      "id": "PAY-205",
+      "true": [
+        "INV-1777"
+      ],
+      "pick": [
+        "INV-1781"
+      ],
+      "p": 0.3570813432975805
+    },
+    {
+      "case": "settlement-test-0-16",
+      "id": "PAY-202",
+      "true": [
+        "INV-1773"
+      ],
+      "pick": [
+        "INV-1773"
+      ],
+      "p": 0.9994655980696626
+    },
+    {
+      "case": "settlement-test-0-17",
+      "id": "PAY-878",
+      "true": [
+        "INV-3149"
+      ],
+      "pick": [
+        "INV-3149"
+      ],
+      "p": 0.9971860558272303
+    },
+    {
+      "case": "settlement-test-0-17",
+      "id": "PAY-875",
+      "true": [
+        "INV-3146"
+      ],
+      "pick": [
+        "INV-3146"
+      ],
+      "p": 0.9902427561833197
+    },
+    {
+      "case": "settlement-test-0-17",
+      "id": "PAY-877",
+      "true": [
+        "INV-3148"
+      ],
+      "pick": [
+        "INV-3148"
+      ],
+      "p": 0.9918822493496489
+    },
+    {
+      "case": "settlement-test-0-17",
+      "id": "PAY-873",
+      "true": [
+        "INV-3144"
+      ],
+      "pick": [
+        "INV-3144"
+      ],
+      "p": 0.8216238792964425
+    },
+    {
+      "case": "settlement-test-0-17",
+      "id": "PAY-880",
+      "true": [
+        "INV-3151"
+      ],
+      "pick": [
+        "INV-3151"
+      ],
+      "p": 0.9986384626003745
+    },
+    {
+      "case": "settlement-test-0-17",
+      "id": "PAY-874",
+      "true": [
+        "INV-3145"
+      ],
+      "pick": [
+        "INV-3145"
+      ],
+      "p": 0.9989571697253838
+    },
+    {
+      "case": "settlement-test-0-17",
+      "id": "PAY-884",
+      "true": [
+        "INV-3156"
+      ],
+      "pick": [
+        "INV-3156"
+      ],
+      "p": 0.9993224072755368
+    },
+    {
+      "case": "settlement-test-0-17",
+      "id": "PAY-882",
+      "true": [
+        "INV-3153"
+      ],
+      "pick": [
+        "INV-3153"
+      ],
+      "p": 0.9989339110921874
+    },
+    {
+      "case": "settlement-test-0-18",
+      "id": "PAY-445",
+      "true": [
+        "INV-4244"
+      ],
+      "pick": [
+        "INV-4244"
+      ],
+      "p": 0.969632369954649
+    },
+    {
+      "case": "settlement-test-0-18",
+      "id": "PAY-442",
+      "true": [],
+      "pick": [],
+      "p": 0.9914524985182649
+    },
+    {
+      "case": "settlement-test-0-18",
+      "id": "PAY-441",
+      "true": [],
+      "pick": [],
+      "p": 0.9902333171975319
+    },
+    {
+      "case": "settlement-test-0-18",
+      "id": "PAY-436",
+      "true": [],
+      "pick": [],
+      "p": 0.9866889764698281
+    },
+    {
+      "case": "settlement-test-0-18",
+      "id": "PAY-438",
+      "true": [],
+      "pick": [],
+      "p": 0.9913199097459848
+    },
+    {
+      "case": "settlement-test-0-18",
+      "id": "PAY-437",
+      "true": [
+        "INV-4236"
+      ],
+      "pick": [
+        "INV-4236"
+      ],
+      "p": 0.9997022585492233
+    },
+    {
+      "case": "settlement-test-0-18",
+      "id": "PAY-446",
+      "true": [
+        "INV-4245"
+      ],
+      "pick": [
+        "INV-4245"
+      ],
+      "p": 0.9987665999140656
+    },
+    {
+      "case": "settlement-test-0-18",
+      "id": "PAY-440",
+      "true": [
+        "INV-4238"
+      ],
+      "pick": [
+        "INV-4238"
+      ],
+      "p": 0.9996429048454393
+    },
+    {
+      "case": "settlement-test-0-19",
+      "id": "PAY-395",
+      "true": [
+        "INV-3961"
+      ],
+      "pick": [
+        "INV-3961"
+      ],
+      "p": 0.9989211583092992
+    },
+    {
+      "case": "settlement-test-0-19",
+      "id": "PAY-393",
+      "true": [
+        "INV-3959"
+      ],
+      "pick": [
+        "INV-3959"
+      ],
+      "p": 0.9996373083810655
+    },
+    {
+      "case": "settlement-test-0-19",
+      "id": "PAY-396",
+      "true": [
+        "INV-3962"
+      ],
+      "pick": [
+        "INV-3962"
+      ],
+      "p": 0.9997376088700992
+    },
+    {
+      "case": "settlement-test-0-19",
+      "id": "PAY-390",
+      "true": [
+        "INV-3956"
+      ],
+      "pick": [
+        "INV-3956"
+      ],
+      "p": 0.9979900147231462
+    },
+    {
+      "case": "settlement-test-0-19",
+      "id": "PAY-394",
+      "true": [
+        "INV-3960"
+      ],
+      "pick": [
+        "INV-3960"
+      ],
+      "p": 0.9978163087435773
+    },
+    {
+      "case": "settlement-test-0-19",
+      "id": "PAY-392",
+      "true": [
+        "INV-3958"
+      ],
+      "pick": [
+        "INV-3958"
+      ],
+      "p": 0.9989958151776985
+    },
+    {
+      "case": "settlement-test-0-19",
+      "id": "PAY-391",
+      "true": [
+        "INV-3957"
+      ],
+      "pick": [
+        "INV-3957"
+      ],
+      "p": 0.9943516384060312
+    },
+    {
+      "case": "settlement-test-0-20",
+      "id": "PAY-223",
+      "true": [
+        "INV-4411"
+      ],
+      "pick": [
+        "INV-4411"
+      ],
+      "p": 0.9994647394182172
+    },
+    {
+      "case": "settlement-test-0-20",
+      "id": "PAY-220",
+      "true": [
+        "INV-4407"
+      ],
+      "pick": [
+        "INV-4407"
+      ],
+      "p": 0.9988274212108341
+    },
+    {
+      "case": "settlement-test-0-20",
+      "id": "PAY-218",
+      "true": [
+        "INV-4405"
+      ],
+      "pick": [
+        "INV-4405"
+      ],
+      "p": 0.9995916447196711
+    },
+    {
+      "case": "settlement-test-0-20",
+      "id": "PAY-217",
+      "true": [
+        "INV-4404"
+      ],
+      "pick": [
+        "INV-4404"
+      ],
+      "p": 0.923157910699191
+    },
+    {
+      "case": "settlement-test-0-20",
+      "id": "PAY-221",
+      "true": [
+        "INV-4408"
+      ],
+      "pick": [
+        "INV-4408"
+      ],
+      "p": 0.9921286487080007
+    },
+    {
+      "case": "settlement-test-0-21",
+      "id": "PAY-513",
+      "true": [
+        "INV-3480"
+      ],
+      "pick": [
+        "INV-3480"
+      ],
+      "p": 0.9993346765206333
+    },
+    {
+      "case": "settlement-test-0-21",
+      "id": "PAY-507",
+      "true": [
+        "INV-3471"
+      ],
+      "pick": [
+        "INV-3471"
+      ],
+      "p": 0.9994874384971401
+    },
+    {
+      "case": "settlement-test-0-21",
+      "id": "PAY-509",
+      "true": [
+        "INV-3473"
+      ],
+      "pick": [
+        "INV-3473"
+      ],
+      "p": 0.649899005491053
+    },
+    {
+      "case": "settlement-test-0-21",
+      "id": "PAY-508",
+      "true": [],
+      "pick": [],
+      "p": 0.9915864249648412
+    },
+    {
+      "case": "settlement-test-0-21",
+      "id": "PAY-511",
+      "true": [
+        "INV-3476"
+      ],
+      "pick": [
+        "INV-3476"
+      ],
+      "p": 0.9950610460282743
+    },
+    {
+      "case": "settlement-test-0-21",
+      "id": "PAY-514",
+      "true": [
+        "INV-3482"
+      ],
+      "pick": [
+        "INV-3482"
+      ],
+      "p": 0.9842171754109248
+    },
+    {
+      "case": "settlement-test-0-22",
+      "id": "PAY-771",
+      "true": [
+        "INV-3942"
+      ],
+      "pick": [
+        "INV-3942"
+      ],
+      "p": 0.9985708949329051
+    },
+    {
+      "case": "settlement-test-0-22",
+      "id": "PAY-770",
+      "true": [
+        "INV-3941"
+      ],
+      "pick": [
+        "INV-3941"
+      ],
+      "p": 0.999427639774133
+    },
+    {
+      "case": "settlement-test-0-22",
+      "id": "PAY-774",
+      "true": [
+        "INV-3945"
+      ],
+      "pick": [
+        "INV-3947"
+      ],
+      "p": 0.40662448011910357
+    },
+    {
+      "case": "settlement-test-0-22",
+      "id": "PAY-773",
+      "true": [
+        "INV-3944"
+      ],
+      "pick": [
+        "INV-3944"
+      ],
+      "p": 0.9993718849590314
+    },
+    {
+      "case": "settlement-test-0-22",
+      "id": "PAY-772",
+      "true": [
+        "INV-3943"
+      ],
+      "pick": [
+        "INV-3943"
+      ],
+      "p": 0.9993766026582521
+    },
+    {
+      "case": "settlement-test-0-22",
+      "id": "PAY-775",
+      "true": [
+        "INV-3946"
+      ],
+      "pick": [
+        "INV-3946"
+      ],
+      "p": 0.9964099205556087
+    },
+    {
+      "case": "settlement-test-0-23",
+      "id": "PAY-694",
+      "true": [
+        "INV-1901"
+      ],
+      "pick": [
+        "INV-1901"
+      ],
+      "p": 0.9993765595645994
+    },
+    {
+      "case": "settlement-test-0-23",
+      "id": "PAY-684",
+      "true": [
+        "INV-1888"
+      ],
+      "pick": [
+        "INV-1888"
+      ],
+      "p": 0.9997018830855001
+    },
+    {
+      "case": "settlement-test-0-23",
+      "id": "PAY-692",
+      "true": [
+        "INV-1898"
+      ],
+      "pick": [
+        "INV-1898"
+      ],
+      "p": 0.9994035716446689
+    },
+    {
+      "case": "settlement-test-0-23",
+      "id": "PAY-688",
+      "true": [
+        "INV-1893"
+      ],
+      "pick": [
+        "INV-1893"
+      ],
+      "p": 0.9992527679842853
+    },
+    {
+      "case": "settlement-test-0-23",
+      "id": "PAY-686",
+      "true": [
+        "INV-1891"
+      ],
+      "pick": [
+        "INV-1891"
+      ],
+      "p": 0.9987114636267954
+    },
+    {
+      "case": "settlement-test-0-23",
+      "id": "PAY-687",
+      "true": [
+        "INV-1892"
+      ],
+      "pick": [
+        "INV-1892"
+      ],
+      "p": 0.9990130203041222
+    },
+    {
+      "case": "settlement-test-0-23",
+      "id": "PAY-689",
+      "true": [
+        "INV-1894"
+      ],
+      "pick": [
+        "INV-1894"
+      ],
+      "p": 0.9980865489429498
+    },
+    {
+      "case": "settlement-test-0-23",
+      "id": "PAY-691",
+      "true": [
+        "INV-1897"
+      ],
+      "pick": [
+        "INV-1897"
+      ],
+      "p": 0.9794255122688074
+    },
+    {
+      "case": "settlement-test-0-24",
+      "id": "PAY-704",
+      "true": [
+        "INV-2214"
+      ],
+      "pick": [
+        "INV-2214"
+      ],
+      "p": 0.9984397269158132
+    },
+    {
+      "case": "settlement-test-0-24",
+      "id": "PAY-703",
+      "true": [
+        "INV-2213"
+      ],
+      "pick": [
+        "INV-2213"
+      ],
+      "p": 0.9990400335247452
+    },
+    {
+      "case": "settlement-test-0-24",
+      "id": "PAY-702",
+      "true": [
+        "INV-2212"
+      ],
+      "pick": [
+        "INV-2212"
+      ],
+      "p": 0.9973834177161148
+    },
+    {
+      "case": "settlement-test-0-24",
+      "id": "PAY-699",
+      "true": [
+        "INV-2206"
+      ],
+      "pick": [
+        "INV-2216"
+      ],
+      "p": 0.31932114733810507
+    },
+    {
+      "case": "settlement-test-0-24",
+      "id": "PAY-705",
+      "true": [],
+      "pick": [],
+      "p": 0.9903219578836937
+    },
+    {
+      "case": "settlement-test-0-25",
+      "id": "PAY-164",
+      "true": [
+        "INV-4378"
+      ],
+      "pick": [
+        "INV-4378"
+      ],
+      "p": 0.9970798191289827
+    },
+    {
+      "case": "settlement-test-0-25",
+      "id": "PAY-165",
+      "true": [
+        "INV-4379"
+      ],
+      "pick": [
+        "INV-4379"
+      ],
+      "p": 0.9993966393662875
+    },
+    {
+      "case": "settlement-test-0-25",
+      "id": "PAY-170",
+      "true": [
+        "INV-4387"
+      ],
+      "pick": [
+        "INV-4387"
+      ],
+      "p": 0.9989968312153985
+    },
+    {
+      "case": "settlement-test-0-25",
+      "id": "PAY-168",
+      "true": [
+        "INV-4384"
+      ],
+      "pick": [
+        "INV-4384"
+      ],
+      "p": 0.9993115652646151
+    },
+    {
+      "case": "settlement-test-0-25",
+      "id": "PAY-169",
+      "true": [
+        "INV-4386"
+      ],
+      "pick": [
+        "INV-4386"
+      ],
+      "p": 0.9821440200463407
+    },
+    {
+      "case": "settlement-test-0-26",
+      "id": "PAY-693",
+      "true": [
+        "INV-4834"
+      ],
+      "pick": [
+        "INV-4834"
+      ],
+      "p": 0.9993408470862487
+    },
+    {
+      "case": "settlement-test-0-26",
+      "id": "PAY-694",
+      "true": [
+        "INV-4835"
+      ],
+      "pick": [
+        "INV-4835"
+      ],
+      "p": 0.9995592733259162
+    },
+    {
+      "case": "settlement-test-0-26",
+      "id": "PAY-698",
+      "true": [],
+      "pick": [],
+      "p": 0.9939129505253615
+    },
+    {
+      "case": "settlement-test-0-26",
+      "id": "PAY-696",
+      "true": [
+        "INV-4838"
+      ],
+      "pick": [
+        "INV-4838"
+      ],
+      "p": 0.8288324641558681
+    },
+    {
+      "case": "settlement-test-0-26",
+      "id": "PAY-697",
+      "true": [],
+      "pick": [],
+      "p": 0.9936518854948863
+    },
+    {
+      "case": "settlement-test-0-26",
+      "id": "PAY-695",
+      "true": [
+        "INV-4837"
+      ],
+      "pick": [
+        "INV-4837"
+      ],
+      "p": 0.9887409422641386
+    },
+    {
+      "case": "settlement-test-0-27",
+      "id": "PAY-608",
+      "true": [],
+      "pick": [],
+      "p": 0.9937601757252315
+    },
+    {
+      "case": "settlement-test-0-27",
+      "id": "PAY-611",
+      "true": [
+        "INV-1077"
+      ],
+      "pick": [
+        "INV-1077"
+      ],
+      "p": 0.3185253171142621
+    },
+    {
+      "case": "settlement-test-0-27",
+      "id": "PAY-607",
+      "true": [
+        "INV-1074"
+      ],
+      "pick": [
+        "INV-1074"
+      ],
+      "p": 0.9989201098588847
+    },
+    {
+      "case": "settlement-test-0-27",
+      "id": "PAY-613",
+      "true": [
+        "INV-1079"
+      ],
+      "pick": [
+        "INV-1079"
+      ],
+      "p": 0.7103022379817009
+    },
+    {
+      "case": "settlement-test-0-27",
+      "id": "PAY-616",
+      "true": [
+        "INV-1081"
+      ],
+      "pick": [
+        "INV-1081"
+      ],
+      "p": 0.99924261487026
+    },
+    {
+      "case": "settlement-test-0-28",
+      "id": "PAY-334",
+      "true": [
+        "INV-2546"
+      ],
+      "pick": [
+        "INV-2546"
+      ],
+      "p": 0.998724095510101
+    },
+    {
+      "case": "settlement-test-0-28",
+      "id": "PAY-329",
+      "true": [
+        "INV-2535"
+      ],
+      "pick": [
+        "INV-2535"
+      ],
+      "p": 0.9994589442855907
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-481",
+      "true": [
+        "INV-3742"
+      ],
+      "pick": [
+        "INV-3742"
+      ],
+      "p": 0.9912434819099808
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-470",
+      "true": [
+        "INV-3731"
+      ],
+      "pick": [
+        "INV-3731"
+      ],
+      "p": 0.9982197025017545
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-476",
+      "true": [],
+      "pick": [],
+      "p": 0.9919845947404807
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-480",
+      "true": [
+        "INV-3740"
+      ],
+      "pick": [
+        "INV-3740"
+      ],
+      "p": 0.9995116646537835
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-477",
+      "true": [
+        "INV-3737"
+      ],
+      "pick": [
+        "INV-3737"
+      ],
+      "p": 0.9989691869188366
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-479",
+      "true": [
+        "INV-3739"
+      ],
+      "pick": [
+        "INV-3739"
+      ],
+      "p": 0.9977752285093495
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-473",
+      "true": [
+        "INV-3734"
+      ],
+      "pick": [
+        "INV-3734"
+      ],
+      "p": 0.9994842217322981
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-472",
+      "true": [
+        "INV-3733"
+      ],
+      "pick": [
+        "INV-3733"
+      ],
+      "p": 0.983107790451269
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-474",
+      "true": [
+        "INV-3735"
+      ],
+      "pick": [
+        "INV-3735"
+      ],
+      "p": 0.9984454594264137
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-471",
+      "true": [
+        "INV-3732"
+      ],
+      "pick": [
+        "INV-3732"
+      ],
+      "p": 0.9993365210920304
+    },
+    {
+      "case": "settlement-test-0-29",
+      "id": "PAY-475",
+      "true": [
+        "INV-3736"
+      ],
+      "pick": [
+        "INV-3736"
+      ],
+      "p": 0.998942090208452
+    },
+    {
+      "case": "settlement-test-0-30",
+      "id": "PAY-48",
+      "true": [],
+      "pick": [],
+      "p": 0.9865623270072881
+    },
+    {
+      "case": "settlement-test-0-30",
+      "id": "PAY-54",
+      "true": [
+        "INV-4521"
+      ],
+      "pick": [
+        "INV-4521"
+      ],
+      "p": 0.9988016488104405
+    },
+    {
+      "case": "settlement-test-0-30",
+      "id": "PAY-49",
+      "true": [
+        "INV-4511"
+      ],
+      "pick": [
+        "INV-4511"
+      ],
+      "p": 0.999463296847978
+    },
+    {
+      "case": "settlement-test-0-30",
+      "id": "PAY-47",
+      "true": [
+        "INV-4510"
+      ],
+      "pick": [
+        "INV-4510"
+      ],
+      "p": 0.9993118403729216
+    },
+    {
+      "case": "settlement-test-0-31",
+      "id": "PAY-840",
+      "true": [
+        "INV-3037"
+      ],
+      "pick": [
+        "INV-3037"
+      ],
+      "p": 0.9990790344412537
+    },
+    {
+      "case": "settlement-test-0-31",
+      "id": "PAY-845",
+      "true": [
+        "INV-3043"
+      ],
+      "pick": [
+        "INV-3043"
+      ],
+      "p": 0.9994693389313483
+    },
+    {
+      "case": "settlement-test-0-31",
+      "id": "PAY-841",
+      "true": [
+        "INV-3038"
+      ],
+      "pick": [
+        "INV-3038"
+      ],
+      "p": 0.9989624326850332
+    },
+    {
+      "case": "settlement-test-0-31",
+      "id": "PAY-842",
+      "true": [
+        "INV-3039"
+      ],
+      "pick": [
+        "INV-3039"
+      ],
+      "p": 0.999306723697981
+    },
+    {
+      "case": "settlement-test-0-31",
+      "id": "PAY-843",
+      "true": [
+        "INV-3040"
+      ],
+      "pick": [
+        "INV-3040"
+      ],
+      "p": 0.9996700368047213
+    },
+    {
+      "case": "settlement-test-0-31",
+      "id": "PAY-839",
+      "true": [
+        "INV-3036"
+      ],
+      "pick": [
+        "INV-3036"
+      ],
+      "p": 0.9987157260267083
+    },
+    {
+      "case": "settlement-test-0-31",
+      "id": "PAY-838",
+      "true": [
+        "INV-3035"
+      ],
+      "pick": [
+        "INV-3040"
+      ],
+      "p": 0.3415128617876108
+    },
+    {
+      "case": "settlement-test-0-31",
+      "id": "PAY-846",
+      "true": [
+        "INV-3044"
+      ],
+      "pick": [
+        "INV-3044"
+      ],
+      "p": 0.997323400611758
+    },
+    {
+      "case": "settlement-test-0-32",
+      "id": "PAY-676",
+      "true": [
+        "INV-5039"
+      ],
+      "pick": [
+        "INV-5039"
+      ],
+      "p": 0.9979251733328318
+    },
+    {
+      "case": "settlement-test-0-32",
+      "id": "PAY-671",
+      "true": [
+        "INV-5032"
+      ],
+      "pick": [
+        "INV-5032"
+      ],
+      "p": 0.9992574509791021
+    },
+    {
+      "case": "settlement-test-0-32",
+      "id": "PAY-669",
+      "true": [
+        "INV-5030"
+      ],
+      "pick": [
+        "INV-5030"
+      ],
+      "p": 0.9963971796418802
+    },
+    {
+      "case": "settlement-test-0-32",
+      "id": "PAY-677",
+      "true": [
+        "INV-5040"
+      ],
+      "pick": [
+        "INV-5040"
+      ],
+      "p": 0.9921053630372253
+    },
+    {
+      "case": "settlement-test-0-32",
+      "id": "PAY-670",
+      "true": [
+        "INV-5031"
+      ],
+      "pick": [
+        "INV-5031"
+      ],
+      "p": 0.9948203460374416
+    },
+    {
+      "case": "settlement-test-0-32",
+      "id": "PAY-674",
+      "true": [
+        "INV-5035"
+      ],
+      "pick": [
+        "INV-5035"
+      ],
+      "p": 0.996790919353663
+    },
+    {
+      "case": "settlement-test-0-33",
+      "id": "PAY-31",
+      "true": [
+        "INV-4090"
+      ],
+      "pick": [
+        "INV-4090"
+      ],
+      "p": 0.9991960972933598
+    },
+    {
+      "case": "settlement-test-0-33",
+      "id": "PAY-26",
+      "true": [
+        "INV-4081"
+      ],
+      "pick": [
+        "INV-4081"
+      ],
+      "p": 0.9994574466820658
+    },
+    {
+      "case": "settlement-test-0-33",
+      "id": "PAY-27",
+      "true": [
+        "INV-4083"
+      ],
+      "pick": [
+        "INV-4083"
+      ],
+      "p": 0.9994498408062129
+    },
+    {
+      "case": "settlement-test-0-33",
+      "id": "PAY-25",
+      "true": [
+        "INV-4080"
+      ],
+      "pick": [
+        "INV-4080"
+      ],
+      "p": 0.9929802060253893
+    },
+    {
+      "case": "settlement-test-0-33",
+      "id": "PAY-34",
+      "true": [],
+      "pick": [],
+      "p": 0.9906637782964438
+    },
+    {
+      "case": "settlement-test-0-33",
+      "id": "PAY-30",
+      "true": [
+        "INV-4089"
+      ],
+      "pick": [
+        "INV-4089"
+      ],
+      "p": 0.9996608923828704
+    },
+    {
+      "case": "settlement-test-0-34",
+      "id": "PAY-353",
+      "true": [
+        "INV-2211"
+      ],
+      "pick": [
+        "INV-2211"
+      ],
+      "p": 0.9993377802730505
+    },
+    {
+      "case": "settlement-test-0-34",
+      "id": "PAY-357",
+      "true": [
+        "INV-2217"
+      ],
+      "pick": [
+        "INV-2217"
+      ],
+      "p": 0.9996629454552235
+    },
+    {
+      "case": "settlement-test-0-34",
+      "id": "PAY-352",
+      "true": [
+        "INV-2210"
+      ],
+      "pick": [
+        "INV-2210"
+      ],
+      "p": 0.9989945357324843
+    },
+    {
+      "case": "settlement-test-0-34",
+      "id": "PAY-356",
+      "true": [
+        "INV-2216"
+      ],
+      "pick": [
+        "INV-2216"
+      ],
+      "p": 0.998201589174107
+    },
+    {
+      "case": "settlement-test-0-35",
+      "id": "PAY-592",
+      "true": [
+        "INV-7308"
+      ],
+      "pick": [
+        "INV-7308"
+      ],
+      "p": 0.999626887309889
+    },
+    {
+      "case": "settlement-test-0-35",
+      "id": "PAY-591",
+      "true": [
+        "INV-7307"
+      ],
+      "pick": [
+        "INV-7307"
+      ],
+      "p": 0.9997848342953826
+    },
+    {
+      "case": "settlement-test-0-35",
+      "id": "PAY-588",
+      "true": [
+        "INV-7305"
+      ],
+      "pick": [
+        "INV-7305"
+      ],
+      "p": 0.9975575040140184
+    },
+    {
+      "case": "settlement-test-0-35",
+      "id": "PAY-590",
+      "true": [],
+      "pick": [],
+      "p": 0.9937266837694531
+    },
+    {
+      "case": "settlement-test-0-35",
+      "id": "PAY-587",
+      "true": [
+        "INV-7304"
+      ],
+      "pick": [
+        "INV-7304"
+      ],
+      "p": 0.9702512464383556
+    },
+    {
+      "case": "settlement-test-0-36",
+      "id": "PAY-494",
+      "true": [
+        "INV-1378"
+      ],
+      "pick": [
+        "INV-1378"
+      ],
+      "p": 0.9954074867692694
+    },
+    {
+      "case": "settlement-test-0-36",
+      "id": "PAY-499",
+      "true": [
+        "INV-1386"
+      ],
+      "pick": [
+        "INV-1386"
+      ],
+      "p": 0.997228774437281
+    },
+    {
+      "case": "settlement-test-0-36",
+      "id": "PAY-500",
+      "true": [
+        "INV-1387"
+      ],
+      "pick": [
+        "INV-1387"
+      ],
+      "p": 0.9996079023681076
+    },
+    {
+      "case": "settlement-test-0-36",
+      "id": "PAY-496",
+      "true": [
+        "INV-1381"
+      ],
+      "pick": [
+        "INV-1381"
+      ],
+      "p": 0.9990181103090685
+    },
+    {
+      "case": "settlement-test-0-36",
+      "id": "PAY-493",
+      "true": [
+        "INV-1377"
+      ],
+      "pick": [
+        "INV-1377"
+      ],
+      "p": 0.9988875977546025
+    },
+    {
+      "case": "settlement-test-0-36",
+      "id": "PAY-502",
+      "true": [
+        "INV-1391"
+      ],
+      "pick": [
+        "INV-1391"
+      ],
+      "p": 0.9993610771895397
+    },
+    {
+      "case": "settlement-test-0-36",
+      "id": "PAY-495",
+      "true": [
+        "INV-1379"
+      ],
+      "pick": [
+        "INV-1379"
+      ],
+      "p": 0.9992402397164981
+    },
+    {
+      "case": "settlement-test-0-37",
+      "id": "PAY-861",
+      "true": [
+        "INV-2957"
+      ],
+      "pick": [
+        "INV-2957"
+      ],
+      "p": 0.9995732948104261
+    },
+    {
+      "case": "settlement-test-0-37",
+      "id": "PAY-858",
+      "true": [
+        "INV-2954"
+      ],
+      "pick": [
+        "INV-2954"
+      ],
+      "p": 0.9983929791148556
+    },
+    {
+      "case": "settlement-test-0-37",
+      "id": "PAY-862",
+      "true": [
+        "INV-2959"
+      ],
+      "pick": [
+        "INV-2959"
+      ],
+      "p": 0.9995800940573724
+    },
+    {
+      "case": "settlement-test-0-37",
+      "id": "PAY-860",
+      "true": [
+        "INV-2956"
+      ],
+      "pick": [
+        "INV-2956"
+      ],
+      "p": 0.9984590893025831
+    },
+    {
+      "case": "settlement-test-0-38",
+      "id": "PAY-763",
+      "true": [
+        "INV-3009"
+      ],
+      "pick": [
+        "INV-3009"
+      ],
+      "p": 0.9996737649480288
+    },
+    {
+      "case": "settlement-test-0-38",
+      "id": "PAY-759",
+      "true": [
+        "INV-3004"
+      ],
+      "pick": [
+        "INV-3004"
+      ],
+      "p": 0.9991652154978291
+    },
+    {
+      "case": "settlement-test-0-39",
+      "id": "PAY-854",
+      "true": [],
+      "pick": [],
+      "p": 0.991428193537813
+    },
+    {
+      "case": "settlement-test-0-39",
+      "id": "PAY-851",
+      "true": [
+        "INV-5329"
+      ],
+      "pick": [
+        "INV-5329"
+      ],
+      "p": 0.9947650818364115
+    },
+    {
+      "case": "settlement-test-0-39",
+      "id": "PAY-852",
+      "true": [
+        "INV-5330"
+      ],
+      "pick": [
+        "INV-5330"
+      ],
+      "p": 0.9387899351433635
+    },
+    {
+      "case": "settlement-test-0-39",
+      "id": "PAY-857",
+      "true": [],
+      "pick": [],
+      "p": 0.9868234578037172
+    },
+    {
+      "case": "settlement-test-0-40",
+      "id": "PAY-369",
+      "true": [
+        "INV-5424"
+      ],
+      "pick": [
+        "INV-5424"
+      ],
+      "p": 0.998646299364846
+    },
+    {
+      "case": "settlement-test-0-40",
+      "id": "PAY-370",
+      "true": [
+        "INV-5425"
+      ],
+      "pick": [
+        "INV-5425"
+      ],
+      "p": 0.9996205187291912
+    },
+    {
+      "case": "settlement-test-0-40",
+      "id": "PAY-371",
+      "true": [
+        "INV-5426"
+      ],
+      "pick": [
+        "INV-5426"
+      ],
+      "p": 0.99958697959893
+    },
+    {
+      "case": "settlement-test-0-40",
+      "id": "PAY-373",
+      "true": [
+        "INV-5430"
+      ],
+      "pick": [
+        "INV-5430"
+      ],
+      "p": 0.999388220876813
+    },
+    {
+      "case": "settlement-test-0-41",
+      "id": "PAY-848",
+      "true": [
+        "INV-4666"
+      ],
+      "pick": [
+        "INV-4666"
+      ],
+      "p": 0.999520045167401
+    },
+    {
+      "case": "settlement-test-0-41",
+      "id": "PAY-845",
+      "true": [
+        "INV-4662"
+      ],
+      "pick": [
+        "INV-4662"
+      ],
+      "p": 0.9680829535404738
+    },
+    {
+      "case": "settlement-test-0-41",
+      "id": "PAY-844",
+      "true": [
+        "INV-4661"
+      ],
+      "pick": [
+        "INV-4661"
+      ],
+      "p": 0.9991871633023324
+    },
+    {
+      "case": "settlement-test-0-41",
+      "id": "PAY-846",
+      "true": [
+        "INV-4663"
+      ],
+      "pick": [
+        "INV-4663"
+      ],
+      "p": 0.9994421568457889
+    },
+    {
+      "case": "settlement-test-0-41",
+      "id": "PAY-847",
+      "true": [
+        "INV-4664"
+      ],
+      "pick": [
+        "INV-4664"
+      ],
+      "p": 0.9993583969125323
+    },
+    {
+      "case": "settlement-test-0-41",
+      "id": "PAY-843",
+      "true": [
+        "INV-4660"
+      ],
+      "pick": [
+        "INV-4660"
+      ],
+      "p": 0.9940667429789041
+    },
+    {
+      "case": "settlement-test-0-41",
+      "id": "PAY-841",
+      "true": [
+        "INV-4656"
+      ],
+      "pick": [
+        "INV-4656"
+      ],
+      "p": 0.9991157278357681
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-486",
+      "true": [
+        "INV-5291"
+      ],
+      "pick": [
+        "INV-5291"
+      ],
+      "p": 0.9943886067985546
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-492",
+      "true": [
+        "INV-5300"
+      ],
+      "pick": [
+        "INV-5300"
+      ],
+      "p": 0.9823230468208693
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-495",
+      "true": [
+        "INV-5302"
+      ],
+      "pick": [
+        "INV-5302"
+      ],
+      "p": 0.998583189642517
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-489",
+      "true": [
+        "INV-5296"
+      ],
+      "pick": [
+        "INV-5296"
+      ],
+      "p": 0.9993528168272942
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-496",
+      "true": [
+        "INV-5303"
+      ],
+      "pick": [
+        "INV-5303"
+      ],
+      "p": 0.9991283854599656
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-493",
+      "true": [],
+      "pick": [],
+      "p": 0.9848859600510302
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-494",
+      "true": [
+        "INV-5301"
+      ],
+      "pick": [
+        "INV-5301"
+      ],
+      "p": 0.9994842923297861
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-485",
+      "true": [
+        "INV-5290"
+      ],
+      "pick": [
+        "INV-5290"
+      ],
+      "p": 0.9983758653779528
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-491",
+      "true": [
+        "INV-5299"
+      ],
+      "pick": [
+        "INV-5299"
+      ],
+      "p": 0.9973950804935929
+    },
+    {
+      "case": "settlement-test-0-42",
+      "id": "PAY-490",
+      "true": [
+        "INV-5298"
+      ],
+      "pick": [
+        "INV-5298"
+      ],
+      "p": 0.9992080872299287
+    },
+    {
+      "case": "settlement-test-0-43",
+      "id": "PAY-807",
+      "true": [
+        "INV-2806"
+      ],
+      "pick": [
+        "INV-2806"
+      ],
+      "p": 0.5955246092452111
+    },
+    {
+      "case": "settlement-test-0-43",
+      "id": "PAY-813",
+      "true": [
+        "INV-2812"
+      ],
+      "pick": [
+        "INV-2812"
+      ],
+      "p": 0.9996692849335317
+    },
+    {
+      "case": "settlement-test-0-43",
+      "id": "PAY-814",
+      "true": [
+        "INV-2813"
+      ],
+      "pick": [
+        "INV-2813"
+      ],
+      "p": 0.9976167980133489
+    },
+    {
+      "case": "settlement-test-0-43",
+      "id": "PAY-808",
+      "true": [
+        "INV-2807"
+      ],
+      "pick": [
+        "INV-2807"
+      ],
+      "p": 0.9995578743448726
+    },
+    {
+      "case": "settlement-test-0-43",
+      "id": "PAY-809",
+      "true": [
+        "INV-2808"
+      ],
+      "pick": [
+        "INV-2808"
+      ],
+      "p": 0.9995426363691485
+    },
+    {
+      "case": "settlement-test-0-43",
+      "id": "PAY-811",
+      "true": [
+        "INV-2810"
+      ],
+      "pick": [
+        "INV-2810"
+      ],
+      "p": 0.9989565545896397
+    },
+    {
+      "case": "settlement-test-0-44",
+      "id": "PAY-511",
+      "true": [
+        "INV-4854"
+      ],
+      "pick": [
+        "INV-4854"
+      ],
+      "p": 0.9992784430998372
+    },
+    {
+      "case": "settlement-test-0-44",
+      "id": "PAY-513",
+      "true": [
+        "INV-4856"
+      ],
+      "pick": [
+        "INV-4856"
+      ],
+      "p": 0.9993149660868529
+    },
+    {
+      "case": "settlement-test-0-44",
+      "id": "PAY-512",
+      "true": [
+        "INV-4855"
+      ],
+      "pick": [
+        "INV-4855"
+      ],
+      "p": 0.9994758623347119
+    },
+    {
+      "case": "settlement-test-0-44",
+      "id": "PAY-515",
+      "true": [
+        "INV-4859"
+      ],
+      "pick": [
+        "INV-4859"
+      ],
+      "p": 0.999088218157371
+    },
+    {
+      "case": "settlement-test-0-44",
+      "id": "PAY-516",
+      "true": [
+        "INV-4860"
+      ],
+      "pick": [
+        "INV-4860"
+      ],
+      "p": 0.9989154108133469
+    },
+    {
+      "case": "settlement-test-0-45",
+      "id": "PAY-510",
+      "true": [
+        "INV-4527"
+      ],
+      "pick": [
+        "INV-4527"
+      ],
+      "p": 0.9991601831015872
+    },
+    {
+      "case": "settlement-test-0-45",
+      "id": "PAY-509",
+      "true": [],
+      "pick": [],
+      "p": 0.9911097982516046
+    },
+    {
+      "case": "settlement-test-0-45",
+      "id": "PAY-507",
+      "true": [
+        "INV-4525"
+      ],
+      "pick": [
+        "INV-4525"
+      ],
+      "p": 0.9996404073752618
+    },
+    {
+      "case": "settlement-test-0-45",
+      "id": "PAY-508",
+      "true": [
+        "INV-4526"
+      ],
+      "pick": [
+        "INV-4526"
+      ],
+      "p": 0.9993904280190038
+    },
+    {
+      "case": "settlement-test-0-46",
+      "id": "PAY-695",
+      "true": [],
+      "pick": [],
+      "p": 0.9459427193011465
+    },
+    {
+      "case": "settlement-test-0-46",
+      "id": "PAY-693",
+      "true": [
+        "INV-1355"
+      ],
+      "pick": [
+        "INV-1355"
+      ],
+      "p": 0.999194651706154
+    },
+    {
+      "case": "settlement-test-0-46",
+      "id": "PAY-689",
+      "true": [
+        "INV-1351"
+      ],
+      "pick": [
+        "INV-1351"
+      ],
+      "p": 0.9994446305378605
+    },
+    {
+      "case": "settlement-test-0-46",
+      "id": "PAY-694",
+      "true": [
+        "INV-1356"
+      ],
+      "pick": [
+        "INV-1356"
+      ],
+      "p": 0.999112777194091
+    },
+    {
+      "case": "settlement-test-0-46",
+      "id": "PAY-692",
+      "true": [
+        "INV-1354"
+      ],
+      "pick": [
+        "INV-1354"
+      ],
+      "p": 0.9994248561274209
+    },
+    {
+      "case": "settlement-test-0-46",
+      "id": "PAY-698",
+      "true": [
+        "INV-1361"
+      ],
+      "pick": [
+        "INV-1361"
+      ],
+      "p": 0.9970546307190132
+    },
+    {
+      "case": "settlement-test-0-46",
+      "id": "PAY-699",
+      "true": [
+        "INV-1362"
+      ],
+      "pick": [
+        "INV-1362"
+      ],
+      "p": 0.9951072106163866
+    },
+    {
+      "case": "settlement-test-0-47",
+      "id": "PAY-402",
+      "true": [
+        "INV-5722"
+      ],
+      "pick": [
+        "INV-5722"
+      ],
+      "p": 0.9978169763181887
+    },
+    {
+      "case": "settlement-test-0-47",
+      "id": "PAY-399",
+      "true": [
+        "INV-5720"
+      ],
+      "pick": [
+        "INV-5720"
+      ],
+      "p": 0.9962324873545236
+    },
+    {
+      "case": "settlement-test-0-47",
+      "id": "PAY-400",
+      "true": [
+        "INV-5721"
+      ],
+      "pick": [
+        "INV-5721"
+      ],
+      "p": 0.9185741993345817
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-508",
+      "true": [
+        "INV-2709"
+      ],
+      "pick": [
+        "INV-2709"
+      ],
+      "p": 0.9351853823193622
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-515",
+      "true": [
+        "INV-2717"
+      ],
+      "pick": [
+        "INV-2717"
+      ],
+      "p": 0.9995710710185792
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-509",
+      "true": [
+        "INV-2710"
+      ],
+      "pick": [
+        "INV-2710"
+      ],
+      "p": 0.9970260896540225
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-513",
+      "true": [
+        "INV-2715"
+      ],
+      "pick": [
+        "INV-2715"
+      ],
+      "p": 0.9993324628064685
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-510",
+      "true": [],
+      "pick": [],
+      "p": 0.9884791583944533
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-511",
+      "true": [
+        "INV-2711"
+      ],
+      "pick": [
+        "INV-2711"
+      ],
+      "p": 0.9966347957253078
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-506",
+      "true": [
+        "INV-2706"
+      ],
+      "pick": [
+        "INV-2706"
+      ],
+      "p": 0.9984032165710339
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-507",
+      "true": [
+        "INV-2707"
+      ],
+      "pick": [
+        "INV-2707"
+      ],
+      "p": 0.9993180131987703
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-517",
+      "true": [
+        "INV-2721"
+      ],
+      "pick": [
+        "INV-2721"
+      ],
+      "p": 0.9922875664259355
+    },
+    {
+      "case": "settlement-test-0-48",
+      "id": "PAY-514",
+      "true": [
+        "INV-2716"
+      ],
+      "pick": [
+        "INV-2716"
+      ],
+      "p": 0.997256172560473
+    },
+    {
+      "case": "settlement-test-0-49",
+      "id": "PAY-659",
+      "true": [
+        "INV-4313"
+      ],
+      "pick": [
+        "INV-4313"
+      ],
+      "p": 0.9989615779831825
+    },
+    {
+      "case": "settlement-test-0-49",
+      "id": "PAY-660",
+      "true": [],
+      "pick": [],
+      "p": 0.9909310284042985
+    },
+    {
+      "case": "settlement-test-0-49",
+      "id": "PAY-655",
+      "true": [
+        "INV-4308"
+      ],
+      "pick": [
+        "INV-4308"
+      ],
+      "p": 0.9983425213624914
+    },
+    {
+      "case": "settlement-test-0-49",
+      "id": "PAY-654",
+      "true": [
+        "INV-4307"
+      ],
+      "pick": [
+        "INV-4307"
+      ],
+      "p": 0.9973804659606231
+    },
+    {
+      "case": "settlement-test-0-49",
+      "id": "PAY-657",
+      "true": [
+        "INV-4310"
+      ],
+      "pick": [
+        "INV-4310"
+      ],
+      "p": 0.9993854910212975
+    },
+    {
+      "case": "settlement-test-0-49",
+      "id": "PAY-658",
+      "true": [
+        "INV-4312"
+      ],
+      "pick": [
+        "INV-4312"
+      ],
+      "p": 0.985645667640244
+    },
+    {
+      "case": "settlement-test-0-49",
+      "id": "PAY-656",
+      "true": [
+        "INV-4309"
+      ],
+      "pick": [
+        "INV-4309"
+      ],
+      "p": 0.9987206433216497
+    }
+  ]
+}

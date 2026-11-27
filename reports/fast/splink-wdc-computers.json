@@ -1,0 +1,2635 @@
+{
+  "config": {
+    "chooser": "splink",
+    "dataset": "wdc-computers",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": null,
+    "commit": "0d82f3e-dirty"
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 201,
+    "shortlist_recall": 0.9851,
+    "accuracy": 0.2933,
+    "accuracy_with_match": 0.0,
+    "accuracy_no_match": 0.8889,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_matched_records": 0.0
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.0,
+        "precision": null
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.8179,
+    "seconds_per_question": 0.008
+  },
+  "questions": [
+    {
+      "case": "wdc-computers",
+      "id": "L-a",
+      "true": [
+        "R-bfn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-b",
+      "true": [
+        "R-mb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-c",
+      "true": [
+        "R-rf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-d",
+      "true": [
+        "R-iy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-e",
+      "true": [],
+      "pick": [
+        "R-bik"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-f",
+      "true": [
+        "R-bau",
+        "R-zu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-g",
+      "true": [
+        "R-qb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-i",
+      "true": [
+        "R-ig"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-j",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-k",
+      "true": [
+        "R-bai",
+        "R-va"
+      ],
+      "pick": [
+        "R-il"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-l",
+      "true": [
+        "R-bek",
+        "R-tx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-m",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-o",
+      "true": [
+        "R-ui"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-p",
+      "true": [
+        "R-go",
+        "R-xy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-r",
+      "true": [
+        "R-bkl",
+        "R-v"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-s",
+      "true": [
+        "R-vw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-t",
+      "true": [
+        "R-yz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-u",
+      "true": [
+        "R-ur"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-v",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-w",
+      "true": [
+        "R-rj"
+      ],
+      "pick": [
+        "R-bv"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-z",
+      "true": [
+        "R-s"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bb",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bd",
+      "true": [
+        "R-bfe"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-be",
+      "true": [
+        "R-bgs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bj",
+      "true": [
+        "R-eg",
+        "R-yb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bk",
+      "true": [
+        "R-mr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bl",
+      "true": [
+        "R-bb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bm",
+      "true": [
+        "R-biz"
+      ],
+      "pick": [
+        "R-bgh"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bn",
+      "true": [
+        "R-bjs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bo",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bq",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bs",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bt",
+      "true": [
+        "R-kx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bu",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bv",
+      "true": [
+        "R-bcr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bx",
+      "true": [
+        "R-fm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-by",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cg",
+      "true": [
+        "R-bkf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ch",
+      "true": [
+        "R-bcm"
+      ],
+      "pick": [
+        "R-do"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ci",
+      "true": [
+        "R-bkk",
+        "R-ds"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ck",
+      "true": [
+        "R-bds",
+        "R-zc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cl",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cm",
+      "true": [
+        "R-uy"
+      ],
+      "pick": [
+        "R-mw"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cn",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cp",
+      "true": [
+        "R-tg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cq",
+      "true": [
+        "R-xt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ct",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cu",
+      "true": [
+        "R-bdy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cv",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cy",
+      "true": [
+        "R-bkn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cz",
+      "true": [
+        "R-ga"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-da",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dd",
+      "true": [
+        "R-xj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-de",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-df",
+      "true": [
+        "R-qx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dg",
+      "true": [
+        "R-le"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dh",
+      "true": [
+        "R-of"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-di",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dk",
+      "true": [
+        "R-pf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dl",
+      "true": [
+        "R-tg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dm",
+      "true": [
+        "R-yq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dn",
+      "true": [
+        "R-dp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-do",
+      "true": [
+        "R-bhu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dp",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dq",
+      "true": [
+        "R-nm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ds",
+      "true": [
+        "R-bgm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dv",
+      "true": [
+        "R-dr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dw",
+      "true": [],
+      "pick": [
+        "R-zz"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-eb",
+      "true": [
+        "R-bjy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ed",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ee",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ef",
+      "true": [],
+      "pick": [
+        "R-bbt"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-eg",
+      "true": [
+        "R-wy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ei",
+      "true": [
+        "R-bhm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ej",
+      "true": [
+        "R-bej"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-el",
+      "true": [
+        "R-bgi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-em",
+      "true": [
+        "R-gs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-en",
+      "true": [
+        "R-cx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-eo",
+      "true": [
+        "R-tn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ep",
+      "true": [],
+      "pick": [
+        "R-bkn"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-eq",
+      "true": [
+        "R-bbq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-er",
+      "true": [
+        "R-eo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-es",
+      "true": [
+        "R-ov"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-et",
+      "true": [
+        "R-uu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ev",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ey",
+      "true": [
+        "R-bgd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ez",
+      "true": [
+        "R-qu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fa",
+      "true": [
+        "R-lm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fb",
+      "true": [],
+      "pick": [
+        "R-uv"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fc",
+      "true": [
+        "R-mb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fd",
+      "true": [
+        "R-baf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ff",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fg",
+      "true": [
+        "R-bcx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fi",
+      "true": [
+        "R-hi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fj",
+      "true": [
+        "R-ey"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fk",
+      "true": [
+        "R-bfk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fl",
+      "true": [
+        "R-pb"
+      ],
+      "pick": [
+        "R-gf"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fm",
+      "true": [
+        "R-ly"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fo",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fq",
+      "true": [],
+      "pick": [
+        "R-bbl"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fs",
+      "true": [
+        "R-hq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ft",
+      "true": [
+        "R-xc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fu",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fw",
+      "true": [
+        "R-b"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fx",
+      "true": [
+        "R-bgt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fy",
+      "true": [
+        "R-ur"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fz",
+      "true": [
+        "R-bck"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ga",
+      "true": [
+        "R-beb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gd",
+      "true": [
+        "R-qc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ge",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gh",
+      "true": [
+        "R-bmo",
+        "R-wp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gk",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gm",
+      "true": [
+        "R-bil",
+        "R-t"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-go",
+      "true": [
+        "R-so",
+        "R-ty"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gp",
+      "true": [
+        "R-dv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gq",
+      "true": [
+        "R-baq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gs",
+      "true": [
+        "R-ms"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gt",
+      "true": [],
+      "pick": [
+        "R-uq"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gu",
+      "true": [
+        "R-rf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gv",
+      "true": [
+        "R-bag"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gw",
+      "true": [
+        "R-bca"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gy",
+      "true": [
+        "R-ws"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gz",
+      "true": [
+        "R-xq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hb",
+      "true": [
+        "R-bio",
+        "R-pi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hc",
+      "true": [
+        "R-ee"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-he",
+      "true": [],
+      "pick": [
+        "R-ob"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hf",
+      "true": [
+        "R-ik"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hi",
+      "true": [
+        "R-jh"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hk",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hl",
+      "true": [
+        "R-mz",
+        "R-qi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hm",
+      "true": [
+        "R-ij",
+        "R-ls"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hn",
+      "true": [
+        "R-ho"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ho",
+      "true": [
+        "R-bdo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hp",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hq",
+      "true": [
+        "R-zm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hr",
+      "true": [
+        "R-bcs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hs",
+      "true": [
+        "R-bdi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ht",
+      "true": [],
+      "pick": [
+        "R-blf"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hw",
+      "true": [
+        "R-nd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hz",
+      "true": [
+        "R-qe"
+      ],
+      "pick": [
+        "R-bay"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ia",
+      "true": [
+        "R-ws"
+      ],
+      "pick": [
+        "R-eo"
+      ],
+      "p": 0.5307623616878709
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ib",
+      "true": [
+        "R-bay"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ic",
+      "true": [
+        "R-bkn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-id",
+      "true": [
+        "R-op"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ie",
+      "true": [
+        "R-gm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-if",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ig",
+      "true": [
+        "R-bis"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ih",
+      "true": [
+        "R-pf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ij",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ik",
+      "true": [
+        "R-kv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-il",
+      "true": [
+        "R-xv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-in",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-io",
+      "true": [
+        "R-bgq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iq",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ir",
+      "true": [
+        "R-nb",
+        "R-zk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-is",
+      "true": [],
+      "pick": [
+        "R-bkt"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-it",
+      "true": [
+        "R-bgu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iv",
+      "true": [
+        "R-zg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iw",
+      "true": [
+        "R-bfq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ix",
+      "true": [
+        "R-bls"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iy",
+      "true": [
+        "R-bim"
+      ],
+      "pick": [
+        "R-bdr"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iz",
+      "true": [
+        "R-nd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ja",
+      "true": [
+        "R-bab",
+        "R-uo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jb",
+      "true": [
+        "R-br"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jc",
+      "true": [
+        "R-oa"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jd",
+      "true": [
+        "R-yv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jh",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ji",
+      "true": [
+        "R-lm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jj",
+      "true": [
+        "R-bbu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jk",
+      "true": [],
+      "pick": [
+        "R-su"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jm",
+      "true": [
+        "R-fm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jn",
+      "true": [
+        "R-bbf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jp",
+      "true": [
+        "R-bac"
+      ],
+      "pick": [
+        "R-ee"
+      ],
+      "p": 0.9007069523274389
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jq",
+      "true": [
+        "R-vx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jr",
+      "true": [
+        "R-ka"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-js",
+      "true": [
+        "R-fl",
+        "R-mx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jt",
+      "true": [
+        "R-mk",
+        "R-uj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ju",
+      "true": [
+        "R-bja"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jw",
+      "true": [
+        "R-bbi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jy",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kb",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kc",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ke",
+      "true": [
+        "R-fw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kf",
+      "true": [
+        "R-bgr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kh",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kk",
+      "true": [
+        "R-vp"
+      ],
+      "pick": [
+        "R-bgo"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-km",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ko",
+      "true": [
+        "R-sp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kp",
+      "true": [
+        "R-dy"
+      ],
+      "pick": [
+        "R-cw"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kq",
+      "true": [
+        "R-op"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kt",
+      "true": [
+        "R-bgq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ku",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kv",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kw",
+      "true": [
+        "R-bao"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ky",
+      "true": [
+        "R-du"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kz",
+      "true": [
+        "R-bih"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-la",
+      "true": [
+        "R-bbu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lc",
+      "true": [
+        "R-bx",
+        "R-cb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ld",
+      "true": [
+        "R-br"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lf",
+      "true": [
+        "R-bcb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lg",
+      "true": [
+        "R-h"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lh",
+      "true": [
+        "R-jh"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-li",
+      "true": [
+        "R-cd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lj",
+      "true": [
+        "R-blx"
+      ],
+      "pick": [
+        "R-vi"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lk",
+      "true": [
+        "R-jp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lm",
+      "true": [
+        "R-rk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ln",
+      "true": [
+        "R-c"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lo",
+      "true": [
+        "R-bay"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lq",
+      "true": [
+        "R-hz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ls",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lt",
+      "true": [
+        "R-wg"
+      ],
+      "pick": [
+        "R-if"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lu",
+      "true": [
+        "R-blc"
+      ],
+      "pick": [
+        "R-hs"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lv",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lx",
+      "true": [
+        "R-bfy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ly",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ma",
+      "true": [
+        "R-blm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mc",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-md",
+      "true": [
+        "R-xd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-me",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mh",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mj",
+      "true": [
+        "R-fx",
+        "R-iz"
+      ],
+      "pick": [
+        "R-bgb"
+      ],
+      "p": 0.5307623616878709
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mk",
+      "true": [
+        "R-jq"
+      ],
+      "pick": [
+        "R-kl"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ml",
+      "true": [
+        "R-sx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mm",
+      "true": [
+        "R-mp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mn",
+      "true": [
+        "R-bdz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mo",
+      "true": [
+        "R-bis"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mq",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mr",
+      "true": [
+        "R-bhp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ms",
+      "true": [
+        "R-yn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mt",
+      "true": [
+        "R-bel"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mu",
+      "true": [
+        "R-om"
+      ],
+      "pick": [
+        "R-el"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mv",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-my",
+      "true": [
+        "R-ms"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nc",
+      "true": [
+        "R-bdd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nd",
+      "true": [
+        "R-bef"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ne",
+      "true": [
+        "R-kl"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ng",
+      "true": [
+        "R-wn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nh",
+      "true": [
+        "R-rv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ni",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nj",
+      "true": [
+        "R-um"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nk",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nn",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-no",
+      "true": [
+        "R-bjr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-np",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nq",
+      "true": [
+        "R-bad"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nr",
+      "true": [
+        "R-gs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ns",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nt",
+      "true": [
+        "R-zd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nu",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nv",
+      "true": [
+        "R-blf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nx",
+      "true": [
+        "R-bgi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ny",
+      "true": [
+        "R-sb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ob",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oc",
+      "true": [
+        "R-bfj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oe",
+      "true": [
+        "R-in",
+        "R-ss"
+      ],
+      "pick": [
+        "R-wb"
+      ],
+      "p": 0.8467898796956471
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-og",
+      "true": [
+        "R-bm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oh",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ok",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-om",
+      "true": [
+        "R-nv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-on",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-op",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oq",
+      "true": [
+        "R-biw",
+        "R-oq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-or",
+      "true": [
+        "R-bhw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ot",
+      "true": [
+        "R-bfj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ou",
+      "true": [
+        "R-ck"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ov",
+      "true": [
+        "R-nr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ow",
+      "true": [
+        "R-hz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oy",
+      "true": [
+        "R-jw",
+        "R-nn"
+      ],
+      "pick": [
+        "R-bo"
+      ],
+      "p": 0.5307623616878709
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-pa",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-pb",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-pc",
+      "true": [
+        "R-zx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-pe",
+      "true": [
+        "R-bib"
+      ],
+      "pick": [],
+      "p": null
+    }
+  ]
+}

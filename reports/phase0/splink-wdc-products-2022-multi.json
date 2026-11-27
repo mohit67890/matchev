@@ -1,0 +1,47 @@
+{
+  "config": {
+    "dataset": "wdc-products-2022-multi",
+    "source": {
+      "url": "https://huggingface.co/datasets/willcb/wdc-products-multi/resolve/6ee115460d90865999c9841916331194b490d42a/data/train-00000-of-00001.parquet",
+      "sha256": "808e04138c4452c6bfb7f68fb2075bd3f767a81eb666b97cdb380eab15ffb4a8",
+      "licence": "none stated; unofficial third-party mirror (willcb/wdc-products-multi) of the WDC Products 2022 multi-class splits, whose official site was unreachable; evaluation only, not redistributed",
+      "attribution": "Peeters, Der, Bizer: WDC Products: A Multi-Dimensional Entity Matching Benchmark. EDBT 2024. Mirror: https://huggingface.co/datasets/willcb/wdc-products-multi",
+      "training_admitted": false,
+      "truth_note": "complete product clusters, but train, validation and test splits are merged in the mirror, so scores do not compare with published per-split results"
+    },
+    "baseline": "splink",
+    "blocking_k": 30,
+    "embed": null,
+    "commit": "0d82f3e-dirty",
+    "records": 10422
+  },
+  "metrics": {
+    "groups_truth": 1600,
+    "groups_predicted": 8,
+    "precision": 0.25,
+    "recall": 0.0013,
+    "f1": 0.0025,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_truth_groups": 0.0
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.4381,
+    "per_family": {
+      "wdc-products-2022-multi": {
+        "correct": 2,
+        "total": 1600,
+        "accuracy": 0.0013
+      }
+    },
+    "blocking_recall": 0.9418,
+    "candidates_per_record": 45.1,
+    "violations": 0,
+    "seconds_per_1k_records": 1.6851,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0
+  },
+  "violation_examples": []
+}

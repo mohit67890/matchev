@@ -1,0 +1,39 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": null,
+    "kind": "identity",
+    "split": "test",
+    "cases": 3,
+    "size": 300,
+    "real_names": true,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": "gen-0.2.0+companies-house",
+    "commit": "71a1f5b",
+    "model": {
+      "repo": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "licence": "Apache-2.0"
+    },
+    "rotations": 4,
+    "tokens_per_question": 5550
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 181,
+    "shortlist_recall": 1.0,
+    "accuracy": 0.5667,
+    "accuracy_with_match": 0.9392,
+    "accuracy_no_match": 0.0,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.6302208010723348,
+      "share_of_matched_records": 0.6077
+    },
+    "ece": 0.1301,
+    "seconds_per_question": 1.331
+  }
+}

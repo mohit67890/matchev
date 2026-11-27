@@ -1,0 +1,3236 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "usaspending-contracts",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "cda9dc1",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "mlx",
+    "adapter": "reports/fast/pod-4b-ft/out/train/best",
+    "temperature": 1.379,
+    "rotations": 1,
+    "tokens_per_question": 3617
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 274,
+    "shortlist_recall": 0.9927,
+    "accuracy": 0.9267,
+    "accuracy_with_match": 0.938,
+    "accuracy_no_match": 0.8077,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.9175174476113359,
+      "share_of_matched_records": 0.9161
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.8796,
+        "precision": 1.0
+      },
+      "0.99": {
+        "coverage": 0.7628,
+        "precision": 1.0
+      }
+    },
+    "ece": 0.033,
+    "seconds_per_question": 2.257
+  },
+  "questions": [
+    {
+      "case": "usaspending-contracts",
+      "id": "A-q",
+      "true": [],
+      "pick": [],
+      "p": 0.8685442849236301
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-br",
+      "true": [
+        "K-wkn"
+      ],
+      "pick": [
+        "K-wkn"
+      ],
+      "p": 0.9934257654529575
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-cs",
+      "true": [
+        "K-esc"
+      ],
+      "pick": [
+        "K-esc"
+      ],
+      "p": 0.9968396400875219
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-cv",
+      "true": [
+        "K-cll"
+      ],
+      "pick": [],
+      "p": 0.6735158288509895
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-hz",
+      "true": [],
+      "pick": [],
+      "p": 0.971651113477229
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ko",
+      "true": [
+        "K-obg"
+      ],
+      "pick": [
+        "K-obg"
+      ],
+      "p": 0.9878703665167532
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-kw",
+      "true": [
+        "K-nne"
+      ],
+      "pick": [
+        "K-nne"
+      ],
+      "p": 0.9967883068887794
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-li",
+      "true": [
+        "K-cet"
+      ],
+      "pick": [
+        "K-cet"
+      ],
+      "p": 0.9341310168210386
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xc",
+      "true": [
+        "K-nmk"
+      ],
+      "pick": [
+        "K-nmk"
+      ],
+      "p": 0.9977975764360464
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-zj",
+      "true": [
+        "K-qnz"
+      ],
+      "pick": [
+        "K-qnz"
+      ],
+      "p": 0.9985247009748457
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bcw",
+      "true": [
+        "K-jdv"
+      ],
+      "pick": [
+        "K-jdv"
+      ],
+      "p": 0.9617901795680107
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bdq",
+      "true": [
+        "K-bj"
+      ],
+      "pick": [
+        "K-bj"
+      ],
+      "p": 0.9970965210085854
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-beg",
+      "true": [
+        "K-vlv"
+      ],
+      "pick": [
+        "K-vlv"
+      ],
+      "p": 0.9860973801580617
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bkx",
+      "true": [
+        "K-yo"
+      ],
+      "pick": [
+        "K-yo"
+      ],
+      "p": 0.9994032684151124
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bns",
+      "true": [
+        "K-ede"
+      ],
+      "pick": [
+        "K-ede"
+      ],
+      "p": 0.9831987959962697
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bqw",
+      "true": [
+        "K-fhq"
+      ],
+      "pick": [
+        "K-fhq"
+      ],
+      "p": 0.9983957005891649
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bus",
+      "true": [
+        "K-dsp"
+      ],
+      "pick": [
+        "K-dsp"
+      ],
+      "p": 0.9979188195615644
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bvu",
+      "true": [
+        "K-omv"
+      ],
+      "pick": [
+        "K-omv"
+      ],
+      "p": 0.8910549368182005
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-cal",
+      "true": [
+        "K-oby"
+      ],
+      "pick": [
+        "K-oby"
+      ],
+      "p": 0.9984494047117186
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-cbq",
+      "true": [
+        "K-ka"
+      ],
+      "pick": [
+        "K-ka"
+      ],
+      "p": 0.9984485230266072
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-cep",
+      "true": [
+        "K-vyq"
+      ],
+      "pick": [
+        "K-vyq"
+      ],
+      "p": 0.9946307834570539
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ckq",
+      "true": [
+        "K-cdv"
+      ],
+      "pick": [
+        "K-cdv"
+      ],
+      "p": 0.997049903895438
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ctn",
+      "true": [
+        "K-vez"
+      ],
+      "pick": [
+        "K-vez"
+      ],
+      "p": 0.9983047357175779
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-cvb",
+      "true": [
+        "K-bx"
+      ],
+      "pick": [
+        "K-bx"
+      ],
+      "p": 0.9983742437780438
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-cvf",
+      "true": [
+        "K-xmn"
+      ],
+      "pick": [
+        "K-xmn"
+      ],
+      "p": 0.9985342422927492
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-cwh",
+      "true": [
+        "K-nwl"
+      ],
+      "pick": [
+        "K-nwl"
+      ],
+      "p": 0.9953435713998661
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-cxh",
+      "true": [
+        "K-rdt"
+      ],
+      "pick": [
+        "K-rdt"
+      ],
+      "p": 0.983009944082362
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-czp",
+      "true": [],
+      "pick": [],
+      "p": 0.9375661351087846
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-dim",
+      "true": [
+        "K-bya"
+      ],
+      "pick": [
+        "K-bya"
+      ],
+      "p": 0.9220207388686148
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-djs",
+      "true": [
+        "K-wts"
+      ],
+      "pick": [
+        "K-wts"
+      ],
+      "p": 0.8816632683171841
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-doj",
+      "true": [
+        "K-mzt"
+      ],
+      "pick": [
+        "K-mzt"
+      ],
+      "p": 0.9919221223335983
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-dom",
+      "true": [
+        "K-cad"
+      ],
+      "pick": [
+        "K-cad"
+      ],
+      "p": 0.9976448313573469
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-dsa",
+      "true": [
+        "K-pov"
+      ],
+      "pick": [
+        "K-pov"
+      ],
+      "p": 0.9982990125275225
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-dwq",
+      "true": [
+        "K-wnk"
+      ],
+      "pick": [
+        "K-wnk"
+      ],
+      "p": 0.9985410577860955
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-dzw",
+      "true": [
+        "K-ssf"
+      ],
+      "pick": [
+        "K-ssf"
+      ],
+      "p": 0.9992752929542079
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-eaz",
+      "true": [
+        "K-mbt"
+      ],
+      "pick": [
+        "K-mbt"
+      ],
+      "p": 0.999042917107422
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ebm",
+      "true": [
+        "K-sch"
+      ],
+      "pick": [
+        "K-sch"
+      ],
+      "p": 0.9981896960068299
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-efj",
+      "true": [
+        "K-rja"
+      ],
+      "pick": [
+        "K-rja"
+      ],
+      "p": 0.9780888270938659
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-efx",
+      "true": [
+        "K-tkx"
+      ],
+      "pick": [],
+      "p": 0.8729407322179126
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ehb",
+      "true": [
+        "K-xkc"
+      ],
+      "pick": [
+        "K-xkc"
+      ],
+      "p": 0.9965298788454604
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-eiy",
+      "true": [
+        "K-lhu"
+      ],
+      "pick": [
+        "K-lhu"
+      ],
+      "p": 0.3096367441497984
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-eml",
+      "true": [
+        "K-ggs"
+      ],
+      "pick": [
+        "K-ggs"
+      ],
+      "p": 0.9958631355803872
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-evi",
+      "true": [
+        "K-kof"
+      ],
+      "pick": [
+        "K-exy"
+      ],
+      "p": 0.2775327893111004
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-exb",
+      "true": [
+        "K-hcc"
+      ],
+      "pick": [
+        "K-fyn"
+      ],
+      "p": 0.91094377926594
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ffi",
+      "true": [
+        "K-scu"
+      ],
+      "pick": [
+        "K-scu"
+      ],
+      "p": 0.999343751335359
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ffu",
+      "true": [
+        "K-for"
+      ],
+      "pick": [
+        "K-for"
+      ],
+      "p": 0.9984478470328908
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-fgu",
+      "true": [
+        "K-sqs"
+      ],
+      "pick": [
+        "K-sqs"
+      ],
+      "p": 0.994801985896814
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-fgy",
+      "true": [
+        "K-prv"
+      ],
+      "pick": [
+        "K-prv"
+      ],
+      "p": 0.9886428915871586
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-fhf",
+      "true": [
+        "K-fzz"
+      ],
+      "pick": [
+        "K-fzz"
+      ],
+      "p": 0.9969124672529284
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-fkk",
+      "true": [
+        "K-kwv"
+      ],
+      "pick": [
+        "K-kwv"
+      ],
+      "p": 0.8813695419243809
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-fom",
+      "true": [
+        "K-vnm"
+      ],
+      "pick": [
+        "K-vnm"
+      ],
+      "p": 0.9970832184835686
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-fpk",
+      "true": [
+        "K-mwm"
+      ],
+      "pick": [
+        "K-mwm"
+      ],
+      "p": 0.9993350697216631
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-frj",
+      "true": [
+        "K-pun"
+      ],
+      "pick": [
+        "K-pun"
+      ],
+      "p": 0.9957318355151006
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-frv",
+      "true": [
+        "K-imr"
+      ],
+      "pick": [
+        "K-imr"
+      ],
+      "p": 0.997952713280852
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ftj",
+      "true": [
+        "K-sgk"
+      ],
+      "pick": [
+        "K-sgk"
+      ],
+      "p": 0.999126444215788
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-fxw",
+      "true": [
+        "K-dto"
+      ],
+      "pick": [
+        "K-dto"
+      ],
+      "p": 0.9955631441437895
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-fzy",
+      "true": [
+        "K-hwj"
+      ],
+      "pick": [
+        "K-joe"
+      ],
+      "p": 0.4448034897605635
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-gcw",
+      "true": [
+        "K-mwq"
+      ],
+      "pick": [
+        "K-mwq"
+      ],
+      "p": 0.9732129097641402
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-gcy",
+      "true": [],
+      "pick": [],
+      "p": 0.939943169911738
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-gkm",
+      "true": [
+        "K-kng"
+      ],
+      "pick": [
+        "K-kng"
+      ],
+      "p": 0.9967984550282747
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-gmi",
+      "true": [
+        "K-jbg"
+      ],
+      "pick": [
+        "K-jbg"
+      ],
+      "p": 0.998071026095245
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-gns",
+      "true": [
+        "K-mql"
+      ],
+      "pick": [
+        "K-mql"
+      ],
+      "p": 0.9993899611483087
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-god",
+      "true": [
+        "K-qtv"
+      ],
+      "pick": [
+        "K-qtv"
+      ],
+      "p": 0.9991211227102481
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-gon",
+      "true": [
+        "K-xti"
+      ],
+      "pick": [
+        "K-xti"
+      ],
+      "p": 0.9958734121910091
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-goq",
+      "true": [
+        "K-rje"
+      ],
+      "pick": [
+        "K-rje"
+      ],
+      "p": 0.9985730495624802
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-gsp",
+      "true": [
+        "K-yep"
+      ],
+      "pick": [
+        "K-yep"
+      ],
+      "p": 0.9972731738672307
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-gyq",
+      "true": [],
+      "pick": [
+        "K-pgt"
+      ],
+      "p": 0.4719138970189895
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-gyx",
+      "true": [
+        "K-bnr"
+      ],
+      "pick": [
+        "K-bnr"
+      ],
+      "p": 0.8814229859412792
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-hfj",
+      "true": [
+        "K-rui"
+      ],
+      "pick": [
+        "K-rui"
+      ],
+      "p": 0.9971417942121248
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-hfw",
+      "true": [
+        "K-xgs"
+      ],
+      "pick": [
+        "K-xgs"
+      ],
+      "p": 0.9972992387111854
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-hgt",
+      "true": [
+        "K-sjj"
+      ],
+      "pick": [
+        "K-sjj"
+      ],
+      "p": 0.9983230096697658
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-hji",
+      "true": [
+        "K-jjf"
+      ],
+      "pick": [
+        "K-jjf"
+      ],
+      "p": 0.9788988577347928
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-hjj",
+      "true": [
+        "K-tjn"
+      ],
+      "pick": [],
+      "p": 0.4513992325014879
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-htk",
+      "true": [
+        "K-nwa"
+      ],
+      "pick": [
+        "K-nwa"
+      ],
+      "p": 0.9976570674863295
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-hza",
+      "true": [
+        "K-rq"
+      ],
+      "pick": [
+        "K-rq"
+      ],
+      "p": 0.9992754931303617
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-idg",
+      "true": [
+        "K-gtc"
+      ],
+      "pick": [
+        "K-gtc"
+      ],
+      "p": 0.9983557783163198
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ipd",
+      "true": [
+        "K-cmm"
+      ],
+      "pick": [
+        "K-cmm"
+      ],
+      "p": 0.9969880172143893
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ivx",
+      "true": [
+        "K-nyq"
+      ],
+      "pick": [
+        "K-nyq"
+      ],
+      "p": 0.9977621849713924
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ixu",
+      "true": [
+        "K-upf"
+      ],
+      "pick": [
+        "K-upf"
+      ],
+      "p": 0.9987339716702728
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-jbj",
+      "true": [
+        "K-iry"
+      ],
+      "pick": [
+        "K-iry"
+      ],
+      "p": 0.9978255672001888
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-jcp",
+      "true": [
+        "K-hfq"
+      ],
+      "pick": [
+        "K-hfq"
+      ],
+      "p": 0.9992038678679969
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-jqt",
+      "true": [
+        "K-xjc"
+      ],
+      "pick": [
+        "K-xjc"
+      ],
+      "p": 0.9967941472838572
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-jqz",
+      "true": [
+        "K-wqj"
+      ],
+      "pick": [
+        "K-wqj"
+      ],
+      "p": 0.9598945171837052
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-jzr",
+      "true": [],
+      "pick": [],
+      "p": 0.9504363224113292
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-keg",
+      "true": [
+        "K-imw"
+      ],
+      "pick": [
+        "K-imw"
+      ],
+      "p": 0.9906698145629065
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-kgr",
+      "true": [
+        "K-qmu"
+      ],
+      "pick": [
+        "K-qmu"
+      ],
+      "p": 0.9994163886864645
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-kjy",
+      "true": [
+        "K-fmv"
+      ],
+      "pick": [
+        "K-fmv"
+      ],
+      "p": 0.9975201692275597
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-kza",
+      "true": [
+        "K-tqa"
+      ],
+      "pick": [
+        "K-tqa"
+      ],
+      "p": 0.9797332656637405
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-kzp",
+      "true": [
+        "K-wrt"
+      ],
+      "pick": [
+        "K-wrt"
+      ],
+      "p": 0.9950403995373646
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lap",
+      "true": [
+        "K-waw"
+      ],
+      "pick": [],
+      "p": 0.7508622230791294
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lba",
+      "true": [
+        "K-iul"
+      ],
+      "pick": [
+        "K-iul"
+      ],
+      "p": 0.9275692488925849
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lbe",
+      "true": [
+        "K-iez"
+      ],
+      "pick": [
+        "K-iez"
+      ],
+      "p": 0.9933869791810995
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lfw",
+      "true": [
+        "K-ouo"
+      ],
+      "pick": [
+        "K-ouo"
+      ],
+      "p": 0.9994443991098985
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lgf",
+      "true": [
+        "K-tyd"
+      ],
+      "pick": [],
+      "p": 0.5150552485065361
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-llu",
+      "true": [
+        "K-vep"
+      ],
+      "pick": [
+        "K-vep"
+      ],
+      "p": 0.997942290152435
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lmd",
+      "true": [
+        "K-dke"
+      ],
+      "pick": [
+        "K-dke"
+      ],
+      "p": 0.9295744037328914
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lms",
+      "true": [
+        "K-drn"
+      ],
+      "pick": [
+        "K-drn"
+      ],
+      "p": 0.9971824668650789
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lpp",
+      "true": [
+        "K-fyo"
+      ],
+      "pick": [
+        "K-fyo"
+      ],
+      "p": 0.9948634158474643
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lrl",
+      "true": [
+        "K-exz"
+      ],
+      "pick": [
+        "K-exz"
+      ],
+      "p": 0.9971728258655809
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lrv",
+      "true": [
+        "K-ejg"
+      ],
+      "pick": [
+        "K-ejg"
+      ],
+      "p": 0.9881927986739069
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lta",
+      "true": [
+        "K-umi"
+      ],
+      "pick": [
+        "K-umi"
+      ],
+      "p": 0.9989956289424824
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-lya",
+      "true": [
+        "K-bgd"
+      ],
+      "pick": [
+        "K-bgd"
+      ],
+      "p": 0.956418726370396
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-mfb",
+      "true": [
+        "K-ygx"
+      ],
+      "pick": [
+        "K-ygx"
+      ],
+      "p": 0.9980061500376193
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-mhn",
+      "true": [
+        "K-sus"
+      ],
+      "pick": [
+        "K-sus"
+      ],
+      "p": 0.9992335195711995
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-mjs",
+      "true": [
+        "K-nv"
+      ],
+      "pick": [
+        "K-nv"
+      ],
+      "p": 0.9763872367693912
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-mlg",
+      "true": [
+        "K-yfr"
+      ],
+      "pick": [
+        "K-yfr"
+      ],
+      "p": 0.9969956258976181
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-mvr",
+      "true": [],
+      "pick": [
+        "K-ucn"
+      ],
+      "p": 0.9370824180280714
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-mye",
+      "true": [
+        "K-nva"
+      ],
+      "pick": [
+        "K-nva"
+      ],
+      "p": 0.9490970193482631
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ndk",
+      "true": [
+        "K-inu"
+      ],
+      "pick": [
+        "K-inu"
+      ],
+      "p": 0.9982437980614388
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ner",
+      "true": [
+        "K-uki"
+      ],
+      "pick": [
+        "K-uki"
+      ],
+      "p": 0.9453605445750888
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ngm",
+      "true": [
+        "K-ucj"
+      ],
+      "pick": [
+        "K-ucj"
+      ],
+      "p": 0.9982496949520705
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-nlk",
+      "true": [
+        "K-xdz"
+      ],
+      "pick": [
+        "K-xdz"
+      ],
+      "p": 0.9990276725198668
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-nnu",
+      "true": [],
+      "pick": [],
+      "p": 0.9505340784550143
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-nog",
+      "true": [
+        "K-gqx"
+      ],
+      "pick": [
+        "K-gqx"
+      ],
+      "p": 0.9985937637145785
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-nrd",
+      "true": [],
+      "pick": [],
+      "p": 0.9582247531953509
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-nvu",
+      "true": [
+        "K-vmy"
+      ],
+      "pick": [
+        "K-vmy"
+      ],
+      "p": 0.9980029312040515
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-nxz",
+      "true": [
+        "K-gvm"
+      ],
+      "pick": [
+        "K-gvm"
+      ],
+      "p": 0.9982319430392976
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-oca",
+      "true": [
+        "K-rxt"
+      ],
+      "pick": [
+        "K-rxt"
+      ],
+      "p": 0.9423963808836666
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ogq",
+      "true": [
+        "K-ksq"
+      ],
+      "pick": [
+        "K-ksq"
+      ],
+      "p": 0.9914272515163954
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ogz",
+      "true": [
+        "K-sjp"
+      ],
+      "pick": [
+        "K-sjp"
+      ],
+      "p": 0.9977443605399132
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-oho",
+      "true": [
+        "K-wbs"
+      ],
+      "pick": [
+        "K-wbs"
+      ],
+      "p": 0.9991113483533334
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-okn",
+      "true": [
+        "K-xsj"
+      ],
+      "pick": [
+        "K-xsj"
+      ],
+      "p": 0.9980545434747539
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ond",
+      "true": [
+        "K-dgi"
+      ],
+      "pick": [
+        "K-dgi"
+      ],
+      "p": 0.9954042168950012
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-opp",
+      "true": [
+        "K-gir"
+      ],
+      "pick": [
+        "K-gir"
+      ],
+      "p": 0.9966056682502462
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-opz",
+      "true": [
+        "K-osx"
+      ],
+      "pick": [
+        "K-osx"
+      ],
+      "p": 0.997917793405803
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-oqy",
+      "true": [
+        "K-on"
+      ],
+      "pick": [
+        "K-on"
+      ],
+      "p": 0.9990756753526958
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-orz",
+      "true": [
+        "K-pti"
+      ],
+      "pick": [
+        "K-pti"
+      ],
+      "p": 0.9957153152048225
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ova",
+      "true": [
+        "K-sle"
+      ],
+      "pick": [
+        "K-sle"
+      ],
+      "p": 0.9495249140478748
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ovp",
+      "true": [
+        "K-hoq"
+      ],
+      "pick": [
+        "K-hoq"
+      ],
+      "p": 0.9994036209169843
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ovs",
+      "true": [
+        "K-kog"
+      ],
+      "pick": [
+        "K-kog"
+      ],
+      "p": 0.9980201731583854
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-pbq",
+      "true": [
+        "K-rps"
+      ],
+      "pick": [
+        "K-rps"
+      ],
+      "p": 0.995225665088594
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-pfq",
+      "true": [
+        "K-kwz"
+      ],
+      "pick": [
+        "K-kwz"
+      ],
+      "p": 0.972183077905209
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-pgx",
+      "true": [
+        "K-dyd"
+      ],
+      "pick": [
+        "K-dyd"
+      ],
+      "p": 0.998807372070644
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-pjp",
+      "true": [
+        "K-htq"
+      ],
+      "pick": [
+        "K-htq"
+      ],
+      "p": 0.9985631906468772
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-prk",
+      "true": [
+        "K-gu"
+      ],
+      "pick": [
+        "K-gu"
+      ],
+      "p": 0.9981336793037526
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-pvc",
+      "true": [
+        "K-qaa"
+      ],
+      "pick": [
+        "K-qaa"
+      ],
+      "p": 0.9175174476113359
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-pyy",
+      "true": [
+        "K-qut"
+      ],
+      "pick": [
+        "K-qut"
+      ],
+      "p": 0.9971632392941241
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-qeg",
+      "true": [
+        "K-mgd"
+      ],
+      "pick": [
+        "K-mgd"
+      ],
+      "p": 0.9926810245326257
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-qev",
+      "true": [
+        "K-tsf"
+      ],
+      "pick": [
+        "K-tsf"
+      ],
+      "p": 0.997348697421589
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-qin",
+      "true": [
+        "K-vha"
+      ],
+      "pick": [
+        "K-vha"
+      ],
+      "p": 0.9980029812543555
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-qjo",
+      "true": [
+        "K-qwo"
+      ],
+      "pick": [
+        "K-qwo"
+      ],
+      "p": 0.9979598747755623
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-qnh",
+      "true": [
+        "K-tns"
+      ],
+      "pick": [
+        "K-tns"
+      ],
+      "p": 0.9813080481031904
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-qqs",
+      "true": [
+        "K-htv"
+      ],
+      "pick": [
+        "K-htv"
+      ],
+      "p": 0.9955057140511716
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-quv",
+      "true": [
+        "K-cas"
+      ],
+      "pick": [
+        "K-cas"
+      ],
+      "p": 0.9974653363580258
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-quy",
+      "true": [
+        "K-lgs"
+      ],
+      "pick": [
+        "K-lgs"
+      ],
+      "p": 0.9954226335542821
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-qwa",
+      "true": [
+        "K-nli"
+      ],
+      "pick": [
+        "K-nli"
+      ],
+      "p": 0.9993742264863837
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-qxo",
+      "true": [
+        "K-bjm"
+      ],
+      "pick": [
+        "K-bjm"
+      ],
+      "p": 0.9985022512199434
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-qyc",
+      "true": [
+        "K-gnp"
+      ],
+      "pick": [
+        "K-gnp"
+      ],
+      "p": 0.9971161842716114
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-reo",
+      "true": [],
+      "pick": [],
+      "p": 0.9552104776216133
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-rih",
+      "true": [
+        "K-crk"
+      ],
+      "pick": [
+        "K-crk"
+      ],
+      "p": 0.9916485851960687
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-rjm",
+      "true": [
+        "K-hza"
+      ],
+      "pick": [
+        "K-hza"
+      ],
+      "p": 0.9993784115384903
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-rjn",
+      "true": [],
+      "pick": [
+        "K-cdx"
+      ],
+      "p": 0.5663648809652403
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-rjt",
+      "true": [
+        "K-brb"
+      ],
+      "pick": [
+        "K-brb"
+      ],
+      "p": 0.9718400129255836
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-rng",
+      "true": [
+        "K-cun"
+      ],
+      "pick": [
+        "K-cun"
+      ],
+      "p": 0.9842190986910643
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-rph",
+      "true": [
+        "K-wat"
+      ],
+      "pick": [
+        "K-wat"
+      ],
+      "p": 0.9985973850671961
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ruo",
+      "true": [],
+      "pick": [],
+      "p": 0.8651608357255278
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-rvg",
+      "true": [
+        "K-drw"
+      ],
+      "pick": [
+        "K-drw"
+      ],
+      "p": 0.9966435287882855
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ryl",
+      "true": [
+        "K-vfu"
+      ],
+      "pick": [
+        "K-vfu"
+      ],
+      "p": 0.9974615457133442
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-sir",
+      "true": [
+        "K-sfa"
+      ],
+      "pick": [],
+      "p": 0.36536824674486323
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-slp",
+      "true": [
+        "K-pge"
+      ],
+      "pick": [
+        "K-pge"
+      ],
+      "p": 0.998132285068078
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-slv",
+      "true": [
+        "K-hyf"
+      ],
+      "pick": [
+        "K-hyf"
+      ],
+      "p": 0.9991851959303912
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-spt",
+      "true": [
+        "K-nfy"
+      ],
+      "pick": [
+        "K-nfy"
+      ],
+      "p": 0.9975010661746052
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-srn",
+      "true": [
+        "K-dyo"
+      ],
+      "pick": [
+        "K-dyo"
+      ],
+      "p": 0.9854198296613462
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-srr",
+      "true": [
+        "K-ejr"
+      ],
+      "pick": [
+        "K-ejr"
+      ],
+      "p": 0.9980622504518892
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-suu",
+      "true": [
+        "K-puy"
+      ],
+      "pick": [
+        "K-puy"
+      ],
+      "p": 0.9940030563451483
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-svl",
+      "true": [
+        "K-rdd"
+      ],
+      "pick": [
+        "K-rdd"
+      ],
+      "p": 0.9609093249716738
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-svt",
+      "true": [],
+      "pick": [],
+      "p": 0.8804662016120773
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-syy",
+      "true": [
+        "K-ezu"
+      ],
+      "pick": [
+        "K-ezu"
+      ],
+      "p": 0.9976977388450711
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-szg",
+      "true": [
+        "K-fqe"
+      ],
+      "pick": [
+        "K-fqe"
+      ],
+      "p": 0.9981912862159226
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-tiq",
+      "true": [],
+      "pick": [],
+      "p": 0.9717697055402017
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-tla",
+      "true": [
+        "K-xpw"
+      ],
+      "pick": [
+        "K-xpw"
+      ],
+      "p": 0.9973941882574847
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-tnt",
+      "true": [],
+      "pick": [
+        "K-slz"
+      ],
+      "p": 0.9431411851180409
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-tpf",
+      "true": [
+        "K-cga"
+      ],
+      "pick": [
+        "K-cga"
+      ],
+      "p": 0.9982267179559025
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-tqj",
+      "true": [
+        "K-itn"
+      ],
+      "pick": [
+        "K-itn"
+      ],
+      "p": 0.9984842245441301
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-tqu",
+      "true": [
+        "K-cwc"
+      ],
+      "pick": [
+        "K-cwc"
+      ],
+      "p": 0.996189137052983
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-tys",
+      "true": [
+        "K-yu"
+      ],
+      "pick": [
+        "K-yu"
+      ],
+      "p": 0.9978278839467591
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ugt",
+      "true": [
+        "K-hww"
+      ],
+      "pick": [
+        "K-hww"
+      ],
+      "p": 0.740261625857233
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-uhc",
+      "true": [
+        "K-sbx"
+      ],
+      "pick": [
+        "K-sbx"
+      ],
+      "p": 0.9942821278660944
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ulq",
+      "true": [],
+      "pick": [],
+      "p": 0.5721341948011498
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-upq",
+      "true": [
+        "K-osz"
+      ],
+      "pick": [
+        "K-osz"
+      ],
+      "p": 0.9993852896100508
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-uum",
+      "true": [
+        "K-glw"
+      ],
+      "pick": [
+        "K-glw"
+      ],
+      "p": 0.9973819824678883
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-uvl",
+      "true": [
+        "K-jzz"
+      ],
+      "pick": [
+        "K-jzz"
+      ],
+      "p": 0.9975820527999483
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-uyq",
+      "true": [
+        "K-mjw"
+      ],
+      "pick": [
+        "K-mjw"
+      ],
+      "p": 0.9975530302996559
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-vam",
+      "true": [
+        "K-xyq"
+      ],
+      "pick": [
+        "K-xyq"
+      ],
+      "p": 0.9988059273489199
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-vib",
+      "true": [
+        "K-eu"
+      ],
+      "pick": [],
+      "p": 0.9599485684038283
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-vlh",
+      "true": [
+        "K-bqt"
+      ],
+      "pick": [
+        "K-bqt"
+      ],
+      "p": 0.9993626740780318
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-vol",
+      "true": [
+        "K-hmq"
+      ],
+      "pick": [
+        "K-hmq"
+      ],
+      "p": 0.9993062043069187
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-vpd",
+      "true": [
+        "K-vbn"
+      ],
+      "pick": [
+        "K-vbn"
+      ],
+      "p": 0.9985914704728456
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-vxz",
+      "true": [
+        "K-xht"
+      ],
+      "pick": [
+        "K-xht"
+      ],
+      "p": 0.9991003340307907
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wak",
+      "true": [
+        "K-dxp"
+      ],
+      "pick": [
+        "K-dxp"
+      ],
+      "p": 0.9964724181982807
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wcz",
+      "true": [
+        "K-iln"
+      ],
+      "pick": [
+        "K-iln"
+      ],
+      "p": 0.988866953350721
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wgs",
+      "true": [
+        "K-uge"
+      ],
+      "pick": [
+        "K-uge"
+      ],
+      "p": 0.998211632528629
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wie",
+      "true": [
+        "K-eks"
+      ],
+      "pick": [
+        "K-eks"
+      ],
+      "p": 0.9938193433709587
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wlm",
+      "true": [
+        "K-sth"
+      ],
+      "pick": [
+        "K-sth"
+      ],
+      "p": 0.9980182880979529
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-woq",
+      "true": [],
+      "pick": [],
+      "p": 0.8837286982017794
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wra",
+      "true": [
+        "K-qpt"
+      ],
+      "pick": [
+        "K-qpt"
+      ],
+      "p": 0.9977007379947349
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wsf",
+      "true": [
+        "K-jys"
+      ],
+      "pick": [
+        "K-jys"
+      ],
+      "p": 0.9965301922338392
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wss",
+      "true": [
+        "K-jis"
+      ],
+      "pick": [
+        "K-jis"
+      ],
+      "p": 0.9990849472222141
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wup",
+      "true": [
+        "K-wbb"
+      ],
+      "pick": [
+        "K-wbb"
+      ],
+      "p": 0.9715021235174867
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wvh",
+      "true": [
+        "K-efp"
+      ],
+      "pick": [
+        "K-efp"
+      ],
+      "p": 0.9987850513642192
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wxm",
+      "true": [
+        "K-ip"
+      ],
+      "pick": [
+        "K-ip"
+      ],
+      "p": 0.999372420905287
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wzg",
+      "true": [
+        "K-duy"
+      ],
+      "pick": [
+        "K-duy"
+      ],
+      "p": 0.994026972477655
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-wzp",
+      "true": [
+        "K-xhv"
+      ],
+      "pick": [],
+      "p": 0.25920872104517034
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xbf",
+      "true": [
+        "K-cvm"
+      ],
+      "pick": [
+        "K-cvm"
+      ],
+      "p": 0.9993486346105925
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xeu",
+      "true": [],
+      "pick": [],
+      "p": 0.9630135921896249
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xjo",
+      "true": [
+        "K-zp"
+      ],
+      "pick": [
+        "K-zp"
+      ],
+      "p": 0.9991974097161029
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xkd",
+      "true": [
+        "K-fyg"
+      ],
+      "pick": [
+        "K-fyg"
+      ],
+      "p": 0.9993802708792502
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xli",
+      "true": [
+        "K-njc"
+      ],
+      "pick": [
+        "K-njc"
+      ],
+      "p": 0.9840240227088797
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xqx",
+      "true": [
+        "K-be"
+      ],
+      "pick": [
+        "K-be"
+      ],
+      "p": 0.9975443596706678
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xvw",
+      "true": [
+        "K-fcg"
+      ],
+      "pick": [
+        "K-fcg"
+      ],
+      "p": 0.9988253455708914
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xvx",
+      "true": [
+        "K-suv"
+      ],
+      "pick": [
+        "K-suv"
+      ],
+      "p": 0.994304690497039
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xvz",
+      "true": [
+        "K-cva"
+      ],
+      "pick": [
+        "K-cva"
+      ],
+      "p": 0.9977375002312766
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xwf",
+      "true": [
+        "K-dtk"
+      ],
+      "pick": [
+        "K-dtk"
+      ],
+      "p": 0.9982091060873132
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-xwi",
+      "true": [
+        "K-nul"
+      ],
+      "pick": [
+        "K-nul"
+      ],
+      "p": 0.9983124917789079
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-yba",
+      "true": [
+        "K-new"
+      ],
+      "pick": [],
+      "p": 0.5515467045300191
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ygn",
+      "true": [
+        "K-ttj"
+      ],
+      "pick": [],
+      "p": 0.8849664398692817
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ykm",
+      "true": [
+        "K-php"
+      ],
+      "pick": [
+        "K-php"
+      ],
+      "p": 0.9982051757537735
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ylz",
+      "true": [
+        "K-jej"
+      ],
+      "pick": [],
+      "p": 0.9205456392543567
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ymb",
+      "true": [
+        "K-tpx"
+      ],
+      "pick": [
+        "K-tpx"
+      ],
+      "p": 0.9993361251330591
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ynq",
+      "true": [
+        "K-rtt"
+      ],
+      "pick": [
+        "K-rtt"
+      ],
+      "p": 0.999403581596611
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-yro",
+      "true": [
+        "K-orf"
+      ],
+      "pick": [
+        "K-orf"
+      ],
+      "p": 0.9956757618821439
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-ysy",
+      "true": [
+        "K-ohg"
+      ],
+      "pick": [
+        "K-ohg"
+      ],
+      "p": 0.9953233671122304
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-zfl",
+      "true": [
+        "K-oak"
+      ],
+      "pick": [
+        "K-oak"
+      ],
+      "p": 0.999087835726651
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-zjd",
+      "true": [
+        "K-vz"
+      ],
+      "pick": [
+        "K-vz"
+      ],
+      "p": 0.9976890599936966
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-baaf",
+      "true": [
+        "K-hwt"
+      ],
+      "pick": [
+        "K-hwt"
+      ],
+      "p": 0.9925564371383391
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-baef",
+      "true": [
+        "K-mus"
+      ],
+      "pick": [
+        "K-mus"
+      ],
+      "p": 0.9553577979152438
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-baek",
+      "true": [
+        "K-nsq"
+      ],
+      "pick": [
+        "K-nsq"
+      ],
+      "p": 0.9944360934605635
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-baeq",
+      "true": [
+        "K-vkp"
+      ],
+      "pick": [
+        "K-vkp"
+      ],
+      "p": 0.9918081045265928
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bakp",
+      "true": [
+        "K-geq"
+      ],
+      "pick": [
+        "K-geq"
+      ],
+      "p": 0.9983166137964317
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-baks",
+      "true": [
+        "K-tot"
+      ],
+      "pick": [
+        "K-tot"
+      ],
+      "p": 0.9941265292438883
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bama",
+      "true": [
+        "K-jfj"
+      ],
+      "pick": [
+        "K-jfj"
+      ],
+      "p": 0.9991115902571264
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-baoh",
+      "true": [
+        "K-ykx"
+      ],
+      "pick": [
+        "K-ykx"
+      ],
+      "p": 0.9400291902157732
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bapr",
+      "true": [
+        "K-xcb"
+      ],
+      "pick": [
+        "K-xcb"
+      ],
+      "p": 0.9976160414970954
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bapv",
+      "true": [
+        "K-oan"
+      ],
+      "pick": [
+        "K-oan"
+      ],
+      "p": 0.9913426977626493
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-basg",
+      "true": [
+        "K-gxx"
+      ],
+      "pick": [
+        "K-gxx"
+      ],
+      "p": 0.9991932549539931
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bavh",
+      "true": [
+        "K-wou"
+      ],
+      "pick": [
+        "K-wou"
+      ],
+      "p": 0.9765896085644542
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bawb",
+      "true": [
+        "K-dpz"
+      ],
+      "pick": [
+        "K-dpz"
+      ],
+      "p": 0.9987410109911168
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bbmg",
+      "true": [],
+      "pick": [],
+      "p": 0.9770578581234725
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bbtc",
+      "true": [
+        "K-ldd"
+      ],
+      "pick": [
+        "K-ldd"
+      ],
+      "p": 0.9993463872221484
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bbtp",
+      "true": [],
+      "pick": [],
+      "p": 0.9347825588671025
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bbvn",
+      "true": [
+        "K-ld"
+      ],
+      "pick": [
+        "K-ld"
+      ],
+      "p": 0.9957658507427708
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bcaa",
+      "true": [
+        "K-qhz"
+      ],
+      "pick": [],
+      "p": 0.8688589916016314
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bcfr",
+      "true": [
+        "K-gkl"
+      ],
+      "pick": [
+        "K-gkl"
+      ],
+      "p": 0.999172273218041
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bcjx",
+      "true": [
+        "K-qra"
+      ],
+      "pick": [
+        "K-qra"
+      ],
+      "p": 0.9993369972330405
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bclk",
+      "true": [
+        "K-dep"
+      ],
+      "pick": [
+        "K-dep"
+      ],
+      "p": 0.9987533023948352
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bcqg",
+      "true": [
+        "K-yfh"
+      ],
+      "pick": [
+        "K-yfh"
+      ],
+      "p": 0.9953614126241117
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bcus",
+      "true": [],
+      "pick": [],
+      "p": 0.9734473682011174
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bcxe",
+      "true": [
+        "K-sx"
+      ],
+      "pick": [
+        "K-sx"
+      ],
+      "p": 0.9976293119111762
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bcxk",
+      "true": [
+        "K-jet"
+      ],
+      "pick": [
+        "K-jet"
+      ],
+      "p": 0.9993381506674525
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bdeq",
+      "true": [
+        "K-jfv"
+      ],
+      "pick": [
+        "K-jfv"
+      ],
+      "p": 0.9968251970307952
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bdey",
+      "true": [
+        "K-nyv"
+      ],
+      "pick": [
+        "K-nyv"
+      ],
+      "p": 0.9909066367377315
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bdhm",
+      "true": [
+        "K-hrm"
+      ],
+      "pick": [
+        "K-hrm"
+      ],
+      "p": 0.9970624752324746
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bdig",
+      "true": [
+        "K-ujk"
+      ],
+      "pick": [
+        "K-ujk"
+      ],
+      "p": 0.9990715904656668
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bdjj",
+      "true": [
+        "K-rhs"
+      ],
+      "pick": [
+        "K-rhs"
+      ],
+      "p": 0.9977749341732162
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bdma",
+      "true": [
+        "K-wed"
+      ],
+      "pick": [
+        "K-wed"
+      ],
+      "p": 0.9971822146246658
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bdsn",
+      "true": [],
+      "pick": [],
+      "p": 0.7274251892876645
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bdvx",
+      "true": [
+        "K-nzq"
+      ],
+      "pick": [
+        "K-nzq"
+      ],
+      "p": 0.9990168318762513
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bedv",
+      "true": [
+        "K-dtr"
+      ],
+      "pick": [
+        "K-dtr"
+      ],
+      "p": 0.977746469797912
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-begs",
+      "true": [
+        "K-vyi"
+      ],
+      "pick": [
+        "K-vyi"
+      ],
+      "p": 0.9973681209814451
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-besm",
+      "true": [
+        "K-ljq"
+      ],
+      "pick": [
+        "K-ljq"
+      ],
+      "p": 0.9973800186895341
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-beuv",
+      "true": [
+        "K-gie"
+      ],
+      "pick": [
+        "K-gie"
+      ],
+      "p": 0.9965451683914196
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bexj",
+      "true": [
+        "K-tpo"
+      ],
+      "pick": [
+        "K-tpo"
+      ],
+      "p": 0.9947418660871334
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bexx",
+      "true": [
+        "K-nhe"
+      ],
+      "pick": [
+        "K-nhe"
+      ],
+      "p": 0.9956597522469071
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bfel",
+      "true": [
+        "K-eam"
+      ],
+      "pick": [
+        "K-eam"
+      ],
+      "p": 0.9953605980394421
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bfhi",
+      "true": [],
+      "pick": [],
+      "p": 0.5668494059179894
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bfhm",
+      "true": [
+        "K-qrm"
+      ],
+      "pick": [
+        "K-qrm"
+      ],
+      "p": 0.9984379345903621
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bfoq",
+      "true": [],
+      "pick": [
+        "K-hbn"
+      ],
+      "p": 0.7642891666432557
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bfxp",
+      "true": [
+        "K-erc"
+      ],
+      "pick": [
+        "K-erc"
+      ],
+      "p": 0.9546867844311909
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bghb",
+      "true": [
+        "K-bkq"
+      ],
+      "pick": [
+        "K-bkq"
+      ],
+      "p": 0.9747178483475513
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bgnf",
+      "true": [
+        "K-rfw"
+      ],
+      "pick": [
+        "K-rfw"
+      ],
+      "p": 0.9969519762031432
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bgnl",
+      "true": [
+        "K-iba"
+      ],
+      "pick": [
+        "K-iba"
+      ],
+      "p": 0.9595159044884776
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bguv",
+      "true": [
+        "K-bpn"
+      ],
+      "pick": [
+        "K-bpn"
+      ],
+      "p": 0.9974358928760636
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bgyt",
+      "true": [
+        "K-xa"
+      ],
+      "pick": [
+        "K-xa"
+      ],
+      "p": 0.9915395091550382
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhak",
+      "true": [
+        "K-drq"
+      ],
+      "pick": [
+        "K-drq"
+      ],
+      "p": 0.9993257461004681
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhec",
+      "true": [
+        "K-uzm"
+      ],
+      "pick": [
+        "K-uzm"
+      ],
+      "p": 0.99929386687985
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhij",
+      "true": [
+        "K-fae"
+      ],
+      "pick": [
+        "K-fae"
+      ],
+      "p": 0.9961872686556461
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhin",
+      "true": [
+        "K-kpo"
+      ],
+      "pick": [
+        "K-kpo"
+      ],
+      "p": 0.994046132828903
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhju",
+      "true": [
+        "K-wqw"
+      ],
+      "pick": [
+        "K-wqw"
+      ],
+      "p": 0.9991455239416003
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhlh",
+      "true": [],
+      "pick": [],
+      "p": 0.9668789321118593
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhmh",
+      "true": [
+        "K-pol"
+      ],
+      "pick": [
+        "K-pol"
+      ],
+      "p": 0.9994217464634928
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhqf",
+      "true": [
+        "K-mqw"
+      ],
+      "pick": [
+        "K-mqw"
+      ],
+      "p": 0.9940856376180598
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhtp",
+      "true": [],
+      "pick": [],
+      "p": 0.9345392878185136
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhum",
+      "true": [
+        "K-wkg"
+      ],
+      "pick": [
+        "K-wkg"
+      ],
+      "p": 0.994864377730499
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhvz",
+      "true": [
+        "K-le"
+      ],
+      "pick": [
+        "K-le"
+      ],
+      "p": 0.9994286346710574
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhwf",
+      "true": [
+        "K-rzx"
+      ],
+      "pick": [],
+      "p": 0.5791002844907777
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhyj",
+      "true": [
+        "K-emm"
+      ],
+      "pick": [
+        "K-emm"
+      ],
+      "p": 0.9959896451800203
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bhzy",
+      "true": [
+        "K-jrg"
+      ],
+      "pick": [
+        "K-jrg"
+      ],
+      "p": 0.9954876679155598
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bidj",
+      "true": [
+        "K-qpr"
+      ],
+      "pick": [
+        "K-qpr"
+      ],
+      "p": 0.997810110541909
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bifz",
+      "true": [
+        "K-khv"
+      ],
+      "pick": [
+        "K-khv"
+      ],
+      "p": 0.9967738213314294
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-biir",
+      "true": [
+        "K-mpt"
+      ],
+      "pick": [
+        "K-mpt"
+      ],
+      "p": 0.9786353855204403
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-biiz",
+      "true": [
+        "K-qgp"
+      ],
+      "pick": [
+        "K-qgp"
+      ],
+      "p": 0.9946023870754132
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bijr",
+      "true": [
+        "K-gkt"
+      ],
+      "pick": [
+        "K-gkt"
+      ],
+      "p": 0.991143522979391
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bisb",
+      "true": [
+        "K-npr"
+      ],
+      "pick": [
+        "K-npr"
+      ],
+      "p": 0.9872073771224734
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-biso",
+      "true": [
+        "K-fwa"
+      ],
+      "pick": [
+        "K-fwa"
+      ],
+      "p": 0.9812557988726909
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-biup",
+      "true": [
+        "K-nmp"
+      ],
+      "pick": [
+        "K-nmp"
+      ],
+      "p": 0.9959456092481132
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bixu",
+      "true": [
+        "K-upd"
+      ],
+      "pick": [
+        "K-upd"
+      ],
+      "p": 0.9981815946805814
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bizs",
+      "true": [
+        "K-exg"
+      ],
+      "pick": [
+        "K-exg"
+      ],
+      "p": 0.9973917862633772
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bjat",
+      "true": [
+        "K-ufm"
+      ],
+      "pick": [
+        "K-ufm"
+      ],
+      "p": 0.9992914816665314
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bjeo",
+      "true": [
+        "K-sfn"
+      ],
+      "pick": [],
+      "p": 0.9275479941155889
+    },
+    {
+      "case": "usaspending-contracts",
+      "id": "A-bjni",
+      "true": [
+        "K-jhc"
+      ],
+      "pick": [
+        "K-jhc"
+      ],
+      "p": 0.9984592913823218
+    }
+  ]
+}

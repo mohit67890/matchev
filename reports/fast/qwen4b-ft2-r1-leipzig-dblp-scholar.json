@@ -1,0 +1,3613 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "leipzig-dblp-scholar",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "77fd3d7-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "torch",
+    "adapter": "/workspace/out/train/best",
+    "temperature": 1.3133,
+    "rotations": 1,
+    "tokens_per_question": 1391
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 273,
+    "shortlist_recall": 1.0,
+    "accuracy": 0.9533,
+    "accuracy_with_match": 0.9744,
+    "accuracy_no_match": 0.7407,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.9528793927532124,
+      "share_of_matched_records": 0.2601
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.2674,
+        "precision": 0.9863
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.1728,
+    "seconds_per_question": 0.11
+  },
+  "questions": [
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-c",
+      "true": [
+        "R-bhnb",
+        "R-bnff"
+      ],
+      "pick": [
+        "R-bhnb"
+      ],
+      "p": 0.5298112636843779
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-f",
+      "true": [
+        "R-ctek",
+        "R-dlfc"
+      ],
+      "pick": [
+        "R-ctek"
+      ],
+      "p": 0.8405781023684621
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-i",
+      "true": [
+        "R-bfdr",
+        "R-clfx",
+        "R-dx",
+        "R-mkz",
+        "R-vzh"
+      ],
+      "pick": [
+        "R-mkz"
+      ],
+      "p": 0.39715230565457643
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-j",
+      "true": [
+        "R-cmeo"
+      ],
+      "pick": [
+        "R-cmeo"
+      ],
+      "p": 0.8420756376670537
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-z",
+      "true": [
+        "R-bqag",
+        "R-saz"
+      ],
+      "pick": [
+        "R-saz"
+      ],
+      "p": 0.5823175465689975
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bf",
+      "true": [
+        "R-byhw",
+        "R-chsu",
+        "R-coga",
+        "R-mgr"
+      ],
+      "pick": [
+        "R-mgr"
+      ],
+      "p": 0.5241233540919689
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bi",
+      "true": [
+        "R-cfah",
+        "R-chmr"
+      ],
+      "pick": [
+        "R-cfah"
+      ],
+      "p": 0.5988846693168108
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bj",
+      "true": [
+        "R-djbf"
+      ],
+      "pick": [
+        "R-djbf"
+      ],
+      "p": 0.8649775051494489
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bk",
+      "true": [
+        "R-bjo",
+        "R-bjoq",
+        "R-ckhp"
+      ],
+      "pick": [
+        "R-ckhp"
+      ],
+      "p": 0.936339399853251
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cp",
+      "true": [
+        "R-ccax",
+        "R-cloq"
+      ],
+      "pick": [
+        "R-ccax"
+      ],
+      "p": 0.7380457505670822
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cx",
+      "true": [
+        "R-cizi",
+        "R-diib",
+        "R-ixc",
+        "R-qhd",
+        "R-rsz"
+      ],
+      "pick": [
+        "R-diib"
+      ],
+      "p": 0.2876177331237427
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-de",
+      "true": [
+        "R-ciah",
+        "R-dhzy"
+      ],
+      "pick": [
+        "R-ciah"
+      ],
+      "p": 0.7486259810350624
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dp",
+      "true": [
+        "R-dbwj"
+      ],
+      "pick": [
+        "R-dbwj"
+      ],
+      "p": 0.9595047787985876
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ds",
+      "true": [
+        "R-bhea"
+      ],
+      "pick": [
+        "R-bhea"
+      ],
+      "p": 0.9306763828584054
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-du",
+      "true": [
+        "R-ctzg",
+        "R-kvq"
+      ],
+      "pick": [
+        "R-kvq"
+      ],
+      "p": 0.3970350705755509
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dy",
+      "true": [
+        "R-buql",
+        "R-crhj"
+      ],
+      "pick": [
+        "R-buql"
+      ],
+      "p": 0.7832876510056134
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ep",
+      "true": [
+        "R-yvo"
+      ],
+      "pick": [
+        "R-yvo"
+      ],
+      "p": 0.9357547438376063
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ez",
+      "true": [
+        "R-baxb",
+        "R-buhf",
+        "R-cgju"
+      ],
+      "pick": [
+        "R-buhf"
+      ],
+      "p": 0.9235953366446475
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-fj",
+      "true": [],
+      "pick": [
+        "R-dqxx"
+      ],
+      "p": 0.6442784170156578
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-fv",
+      "true": [
+        "R-cbmq"
+      ],
+      "pick": [
+        "R-cbmq"
+      ],
+      "p": 0.9645991086131187
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-fz",
+      "true": [],
+      "pick": [
+        "R-cqaz"
+      ],
+      "p": 0.6072570613272299
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-go",
+      "true": [
+        "R-bibk",
+        "R-bjfc",
+        "R-bwtn",
+        "R-byxy",
+        "R-dnim"
+      ],
+      "pick": [
+        "R-byxy"
+      ],
+      "p": 0.2939320311637447
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-gs",
+      "true": [],
+      "pick": [],
+      "p": 0.9497724426294254
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-hb",
+      "true": [
+        "R-ccqs",
+        "R-clxq",
+        "R-czih"
+      ],
+      "pick": [
+        "R-ccqs"
+      ],
+      "p": 0.7512355719070998
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-hv",
+      "true": [
+        "R-cqhw"
+      ],
+      "pick": [
+        "R-cqhw"
+      ],
+      "p": 0.9787534557830078
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-iy",
+      "true": [
+        "R-cfqp"
+      ],
+      "pick": [
+        "R-cfqp"
+      ],
+      "p": 0.9566074465816098
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-jd",
+      "true": [
+        "R-bhzm",
+        "R-cbrt"
+      ],
+      "pick": [
+        "R-cbrt"
+      ],
+      "p": 0.7471347315301136
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-jh",
+      "true": [
+        "R-cqei"
+      ],
+      "pick": [
+        "R-cqei"
+      ],
+      "p": 0.9676670601093393
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-jk",
+      "true": [
+        "R-bguq"
+      ],
+      "pick": [
+        "R-bguq"
+      ],
+      "p": 0.9480215453199613
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-js",
+      "true": [
+        "R-bomu",
+        "R-pzt"
+      ],
+      "pick": [
+        "R-bomu"
+      ],
+      "p": 0.8766170315298355
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-kv",
+      "true": [
+        "R-fxr"
+      ],
+      "pick": [
+        "R-fxr"
+      ],
+      "p": 0.7534821527188819
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-kz",
+      "true": [
+        "R-vhu"
+      ],
+      "pick": [
+        "R-vhu"
+      ],
+      "p": 0.9560111758353174
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-lo",
+      "true": [
+        "R-bepf",
+        "R-cnnn",
+        "R-dcli",
+        "R-wg"
+      ],
+      "pick": [
+        "R-bepf"
+      ],
+      "p": 0.5665117813549306
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-lv",
+      "true": [
+        "R-daps"
+      ],
+      "pick": [
+        "R-daps"
+      ],
+      "p": 0.9625888838117581
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ma",
+      "true": [
+        "R-czaj"
+      ],
+      "pick": [
+        "R-czaj"
+      ],
+      "p": 0.9479807196332508
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-mp",
+      "true": [
+        "R-dadq"
+      ],
+      "pick": [
+        "R-dadq"
+      ],
+      "p": 0.9884327413946218
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-mz",
+      "true": [
+        "R-bijw",
+        "R-gte"
+      ],
+      "pick": [
+        "R-gte"
+      ],
+      "p": 0.3403518156856283
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-nd",
+      "true": [
+        "R-dbyz"
+      ],
+      "pick": [
+        "R-dbyz"
+      ],
+      "p": 0.9762458584781013
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ne",
+      "true": [
+        "R-czfd"
+      ],
+      "pick": [],
+      "p": 0.7818942352222535
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-nr",
+      "true": [
+        "R-barw",
+        "R-bztc",
+        "R-dih"
+      ],
+      "pick": [
+        "R-barw"
+      ],
+      "p": 0.644160396668491
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-nt",
+      "true": [
+        "R-bhca",
+        "R-bmyu",
+        "R-brxn",
+        "R-buvj",
+        "R-cerw",
+        "R-cmnq"
+      ],
+      "pick": [
+        "R-bhca"
+      ],
+      "p": 0.5897388220863014
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-nw",
+      "true": [
+        "R-dkwr"
+      ],
+      "pick": [
+        "R-dkwr"
+      ],
+      "p": 0.9161304152192499
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-od",
+      "true": [
+        "R-blys",
+        "R-dgld",
+        "R-iyi"
+      ],
+      "pick": [
+        "R-iyi"
+      ],
+      "p": 0.7221686827215235
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ok",
+      "true": [
+        "R-bllv",
+        "R-cceg",
+        "R-cip",
+        "R-coqt",
+        "R-cwtd",
+        "R-dczf",
+        "R-fmh",
+        "R-gbq",
+        "R-gmu",
+        "R-pta",
+        "R-tgg"
+      ],
+      "pick": [
+        "R-bllv"
+      ],
+      "p": 0.4956839310157844
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-oo",
+      "true": [
+        "R-ctng",
+        "R-usk"
+      ],
+      "pick": [
+        "R-usk"
+      ],
+      "p": 0.7616217458093273
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-pg",
+      "true": [
+        "R-bfbm",
+        "R-dbrp"
+      ],
+      "pick": [
+        "R-bfbm"
+      ],
+      "p": 0.6863905846120556
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-pr",
+      "true": [
+        "R-cmtq",
+        "R-dqbt",
+        "R-pxp"
+      ],
+      "pick": [
+        "R-dqbt"
+      ],
+      "p": 0.9537660650176776
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-pw",
+      "true": [
+        "R-bfti"
+      ],
+      "pick": [
+        "R-bfti"
+      ],
+      "p": 0.9798194495793974
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-qx",
+      "true": [
+        "R-fvp"
+      ],
+      "pick": [
+        "R-fvp"
+      ],
+      "p": 0.8891541295665875
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-qz",
+      "true": [],
+      "pick": [],
+      "p": 0.8346634145362989
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-rc",
+      "true": [
+        "R-bjov",
+        "R-cyfz",
+        "R-dcqp"
+      ],
+      "pick": [
+        "R-bjov"
+      ],
+      "p": 0.6052570299225918
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-rd",
+      "true": [
+        "R-cfmn"
+      ],
+      "pick": [
+        "R-cfmn"
+      ],
+      "p": 0.9788104445476989
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ro",
+      "true": [
+        "R-bkqs"
+      ],
+      "pick": [
+        "R-bkqs"
+      ],
+      "p": 0.9446913567603167
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-sb",
+      "true": [],
+      "pick": [],
+      "p": 0.9747193683033212
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-se",
+      "true": [
+        "R-bfdn",
+        "R-blsd",
+        "R-bytv",
+        "R-cfau",
+        "R-cfem",
+        "R-cqox",
+        "R-cxus",
+        "R-dlnx",
+        "R-ofq",
+        "R-snw",
+        "R-xky"
+      ],
+      "pick": [
+        "R-cfau"
+      ],
+      "p": 0.4126452477817145
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-si",
+      "true": [
+        "R-brje"
+      ],
+      "pick": [
+        "R-brje"
+      ],
+      "p": 0.9393699455555395
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-sk",
+      "true": [
+        "R-cmyt",
+        "R-dlnu"
+      ],
+      "pick": [
+        "R-dlnu"
+      ],
+      "p": 0.7064663597110976
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-sm",
+      "true": [
+        "R-doni"
+      ],
+      "pick": [
+        "R-doni"
+      ],
+      "p": 0.9653106063641173
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-sr",
+      "true": [
+        "R-dcuz"
+      ],
+      "pick": [
+        "R-dcuz"
+      ],
+      "p": 0.9639805457773171
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-sv",
+      "true": [
+        "R-bbre",
+        "R-budx",
+        "R-clud",
+        "R-wqa"
+      ],
+      "pick": [
+        "R-clud"
+      ],
+      "p": 0.7921456867296234
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-tg",
+      "true": [],
+      "pick": [],
+      "p": 0.6235558333042434
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-tm",
+      "true": [
+        "R-cbu",
+        "R-lgn"
+      ],
+      "pick": [
+        "R-lgn"
+      ],
+      "p": 0.7080672209725383
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-tw",
+      "true": [
+        "R-mme"
+      ],
+      "pick": [
+        "R-mme"
+      ],
+      "p": 0.940020969073039
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-uv",
+      "true": [
+        "R-dfvm"
+      ],
+      "pick": [
+        "R-dfvm"
+      ],
+      "p": 0.9450955319411689
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-va",
+      "true": [
+        "R-tg"
+      ],
+      "pick": [
+        "R-tg"
+      ],
+      "p": 0.9390177990354039
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-vb",
+      "true": [
+        "R-blue",
+        "R-cxtk",
+        "R-hvf"
+      ],
+      "pick": [
+        "R-blue"
+      ],
+      "p": 0.7301497430837127
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-vf",
+      "true": [
+        "R-bejz"
+      ],
+      "pick": [
+        "R-bejz"
+      ],
+      "p": 0.9223769519825058
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-vg",
+      "true": [
+        "R-mcg"
+      ],
+      "pick": [
+        "R-mcg"
+      ],
+      "p": 0.9497987770719586
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-vi",
+      "true": [
+        "R-cbmv",
+        "R-nsj"
+      ],
+      "pick": [
+        "R-nsj"
+      ],
+      "p": 0.8786302796536692
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-vv",
+      "true": [
+        "R-cwlq",
+        "R-ifl"
+      ],
+      "pick": [
+        "R-ifl"
+      ],
+      "p": 0.7729561035014515
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-wp",
+      "true": [
+        "R-hfv",
+        "R-xfd"
+      ],
+      "pick": [
+        "R-hfv"
+      ],
+      "p": 0.5489386509031559
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-wv",
+      "true": [
+        "R-bbzf",
+        "R-dilk"
+      ],
+      "pick": [
+        "R-bbzf"
+      ],
+      "p": 0.7743994041877937
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-xk",
+      "true": [
+        "R-bqoz",
+        "R-hux"
+      ],
+      "pick": [
+        "R-bqoz"
+      ],
+      "p": 0.7236742144910323
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-xm",
+      "true": [],
+      "pick": [],
+      "p": 0.9058387044020321
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-xp",
+      "true": [
+        "R-bdxq",
+        "R-pxa",
+        "R-vrh"
+      ],
+      "pick": [
+        "R-pxa"
+      ],
+      "p": 0.6209826117335063
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-xx",
+      "true": [
+        "R-cxdd"
+      ],
+      "pick": [
+        "R-cxdd"
+      ],
+      "p": 0.9779613332672551
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-xy",
+      "true": [
+        "R-bucp",
+        "R-dino",
+        "R-pwx"
+      ],
+      "pick": [
+        "R-pwx"
+      ],
+      "p": 0.26700432746942404
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-yl",
+      "true": [
+        "R-bjmm",
+        "R-eme"
+      ],
+      "pick": [
+        "R-bjmm"
+      ],
+      "p": 0.8849929002414031
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-yx",
+      "true": [
+        "R-bstk"
+      ],
+      "pick": [
+        "R-bstk"
+      ],
+      "p": 0.8794191671828211
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ze",
+      "true": [
+        "R-bstr"
+      ],
+      "pick": [
+        "R-bstr"
+      ],
+      "p": 0.8462135302490628
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-zw",
+      "true": [
+        "R-bvek"
+      ],
+      "pick": [
+        "R-bvek"
+      ],
+      "p": 0.9287576537699698
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bak",
+      "true": [
+        "R-yzf"
+      ],
+      "pick": [
+        "R-yzf"
+      ],
+      "p": 0.8808429429596463
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bbx",
+      "true": [
+        "R-bfwe",
+        "R-dapq",
+        "R-dldq"
+      ],
+      "pick": [
+        "R-dapq"
+      ],
+      "p": 0.545697713341634
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bch",
+      "true": [
+        "R-dlht"
+      ],
+      "pick": [
+        "R-dlht"
+      ],
+      "p": 0.9181951905993708
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bct",
+      "true": [],
+      "pick": [],
+      "p": 0.9688594314265938
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bcz",
+      "true": [],
+      "pick": [],
+      "p": 0.9698924702657409
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bdk",
+      "true": [
+        "R-bqeo",
+        "R-ceas",
+        "R-dcvf"
+      ],
+      "pick": [
+        "R-bqeo"
+      ],
+      "p": 0.4571635179849311
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bdo",
+      "true": [
+        "R-boui",
+        "R-bzuq",
+        "R-chup",
+        "R-crnt",
+        "R-cydd"
+      ],
+      "pick": [
+        "R-crnt"
+      ],
+      "p": 0.9660877528021354
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bfi",
+      "true": [],
+      "pick": [
+        "R-chcv"
+      ],
+      "p": 0.9311040016235914
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bfj",
+      "true": [
+        "R-bkft",
+        "R-hnf"
+      ],
+      "pick": [
+        "R-hnf"
+      ],
+      "p": 0.4647294181595332
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bgl",
+      "true": [
+        "R-dtw",
+        "R-vil"
+      ],
+      "pick": [
+        "R-dtw"
+      ],
+      "p": 0.7686042645131803
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bha",
+      "true": [
+        "R-bofc"
+      ],
+      "pick": [
+        "R-bofc"
+      ],
+      "p": 0.9101214469987695
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bhi",
+      "true": [
+        "R-bgjw",
+        "R-jpv"
+      ],
+      "pick": [
+        "R-jpv"
+      ],
+      "p": 0.7996793084943009
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bht",
+      "true": [
+        "R-bkkl",
+        "R-cdta",
+        "R-zmv"
+      ],
+      "pick": [
+        "R-zmv"
+      ],
+      "p": 0.46530978279418683
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bjq",
+      "true": [
+        "R-dgkz",
+        "R-vrx"
+      ],
+      "pick": [
+        "R-vrx"
+      ],
+      "p": 0.5035438115240907
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bjs",
+      "true": [
+        "R-bnpy",
+        "R-ddor"
+      ],
+      "pick": [
+        "R-ddor"
+      ],
+      "p": 0.4352601907160752
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bjv",
+      "true": [
+        "R-bibu",
+        "R-biln",
+        "R-biop",
+        "R-bom",
+        "R-crme",
+        "R-ctpk",
+        "R-czqa",
+        "R-okm",
+        "R-tkv",
+        "R-xnp"
+      ],
+      "pick": [
+        "R-biln"
+      ],
+      "p": 0.42108310187495585
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bjw",
+      "true": [
+        "R-bjcy"
+      ],
+      "pick": [
+        "R-bjcy"
+      ],
+      "p": 0.7453326834570019
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bjx",
+      "true": [
+        "R-dbbg",
+        "R-dcrn"
+      ],
+      "pick": [
+        "R-dcrn"
+      ],
+      "p": 0.5541799802444097
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bkh",
+      "true": [
+        "R-bfrb"
+      ],
+      "pick": [
+        "R-bfrb"
+      ],
+      "p": 0.935937643278452
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bkm",
+      "true": [
+        "R-bqvn",
+        "R-cdew",
+        "R-cdvz",
+        "R-cfyw"
+      ],
+      "pick": [
+        "R-cfyw"
+      ],
+      "p": 0.640335386594439
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bkn",
+      "true": [
+        "R-cjkl",
+        "R-oyd"
+      ],
+      "pick": [
+        "R-oyd"
+      ],
+      "p": 0.9125515252112526
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-blf",
+      "true": [
+        "R-cqcb"
+      ],
+      "pick": [
+        "R-cqcb"
+      ],
+      "p": 0.9548770003289213
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-blg",
+      "true": [
+        "R-bbtn",
+        "R-uzj"
+      ],
+      "pick": [
+        "R-uzj"
+      ],
+      "p": 0.6089688996875969
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bli",
+      "true": [
+        "R-jdn"
+      ],
+      "pick": [
+        "R-jdn"
+      ],
+      "p": 0.9794465448049576
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bls",
+      "true": [
+        "R-wpz"
+      ],
+      "pick": [
+        "R-wpz"
+      ],
+      "p": 0.866366965426744
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bly",
+      "true": [
+        "R-uxx"
+      ],
+      "pick": [
+        "R-uxx"
+      ],
+      "p": 0.9692365847751346
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-blz",
+      "true": [
+        "R-dirx"
+      ],
+      "pick": [
+        "R-dirx"
+      ],
+      "p": 0.9028587532173039
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bmd",
+      "true": [],
+      "pick": [
+        "R-bhbi"
+      ],
+      "p": 0.8620603600097724
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bmt",
+      "true": [],
+      "pick": [],
+      "p": 0.9128140765282347
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bna",
+      "true": [
+        "R-biom",
+        "R-cqfy"
+      ],
+      "pick": [
+        "R-cqfy"
+      ],
+      "p": 0.47264843186349287
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bnq",
+      "true": [
+        "R-burf",
+        "R-cynk"
+      ],
+      "pick": [
+        "R-burf"
+      ],
+      "p": 0.6238372456749981
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bns",
+      "true": [
+        "R-bqax",
+        "R-btoh"
+      ],
+      "pick": [
+        "R-bqax"
+      ],
+      "p": 0.48284632348528495
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bny",
+      "true": [
+        "R-bnfe",
+        "R-cpgh",
+        "R-dtt"
+      ],
+      "pick": [
+        "R-bnfe"
+      ],
+      "p": 0.7268909630578128
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bof",
+      "true": [
+        "R-miw"
+      ],
+      "pick": [
+        "R-miw"
+      ],
+      "p": 0.9758955218879859
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bok",
+      "true": [
+        "R-cbvm",
+        "R-cnfq",
+        "R-cwrq"
+      ],
+      "pick": [
+        "R-cbvm"
+      ],
+      "p": 0.8164300079071191
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bps",
+      "true": [
+        "R-dmkz",
+        "R-fox"
+      ],
+      "pick": [
+        "R-fox"
+      ],
+      "p": 0.788420380415635
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bqa",
+      "true": [
+        "R-csje"
+      ],
+      "pick": [
+        "R-csje"
+      ],
+      "p": 0.9328505443900509
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bqr",
+      "true": [
+        "R-bxed",
+        "R-ciqq",
+        "R-dgyv"
+      ],
+      "pick": [
+        "R-dgyv"
+      ],
+      "p": 0.6683573998135435
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bqv",
+      "true": [
+        "R-dini"
+      ],
+      "pick": [
+        "R-dini"
+      ],
+      "p": 0.9751265713139832
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-brb",
+      "true": [
+        "R-cvic"
+      ],
+      "pick": [
+        "R-cvic"
+      ],
+      "p": 0.9619776556400776
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-brh",
+      "true": [],
+      "pick": [],
+      "p": 0.7071717196453349
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-brr",
+      "true": [],
+      "pick": [],
+      "p": 0.8774158712031949
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-brz",
+      "true": [
+        "R-coqh",
+        "R-cswf"
+      ],
+      "pick": [
+        "R-coqh"
+      ],
+      "p": 0.9594272230457167
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bsa",
+      "true": [
+        "R-cikg",
+        "R-ciqz",
+        "R-cmnt",
+        "R-ddkw",
+        "R-desu",
+        "R-dmhd",
+        "R-dnfi",
+        "R-dqvh",
+        "R-fnj"
+      ],
+      "pick": [
+        "R-ddkw"
+      ],
+      "p": 0.41684451122434896
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bsk",
+      "true": [
+        "R-bmd",
+        "R-buwc",
+        "R-buyf",
+        "R-bvda",
+        "R-bvrw",
+        "R-cbie",
+        "R-cckp",
+        "R-cfng",
+        "R-cnan",
+        "R-cptc",
+        "R-cytb",
+        "R-decg",
+        "R-disi",
+        "R-dlip",
+        "R-dmyv",
+        "R-tso",
+        "R-whc"
+      ],
+      "pick": [
+        "R-whc"
+      ],
+      "p": 0.3379162075888823
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bsz",
+      "true": [
+        "R-bnsg"
+      ],
+      "pick": [
+        "R-bnsg"
+      ],
+      "p": 0.9602391888164006
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-btg",
+      "true": [
+        "R-bkhe"
+      ],
+      "pick": [
+        "R-bkhe"
+      ],
+      "p": 0.9715097816201054
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-btt",
+      "true": [
+        "R-bkvs",
+        "R-bwmi",
+        "R-ckpa",
+        "R-ctrt",
+        "R-dkk",
+        "R-psi",
+        "R-rup",
+        "R-rvb"
+      ],
+      "pick": [
+        "R-ctrt"
+      ],
+      "p": 0.4319615929547706
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bui",
+      "true": [
+        "R-dkrd"
+      ],
+      "pick": [
+        "R-dkrd"
+      ],
+      "p": 0.8203838133142531
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-buj",
+      "true": [
+        "R-bitk",
+        "R-bjrs",
+        "R-buyv",
+        "R-ccis",
+        "R-daot",
+        "R-ubn"
+      ],
+      "pick": [
+        "R-buyv"
+      ],
+      "p": 0.39344079550706607
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bul",
+      "true": [
+        "R-cjht"
+      ],
+      "pick": [
+        "R-cjht"
+      ],
+      "p": 0.9145403045425968
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-buv",
+      "true": [
+        "R-boui",
+        "R-bzuq",
+        "R-chup",
+        "R-crnt",
+        "R-cydd"
+      ],
+      "pick": [
+        "R-cydd"
+      ],
+      "p": 0.4336972503112362
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bvd",
+      "true": [
+        "R-crvu",
+        "R-xfp"
+      ],
+      "pick": [
+        "R-crvu"
+      ],
+      "p": 0.47899708349157394
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bvl",
+      "true": [
+        "R-rox"
+      ],
+      "pick": [
+        "R-rox"
+      ],
+      "p": 0.9740030569360822
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bvm",
+      "true": [
+        "R-cqoo"
+      ],
+      "pick": [
+        "R-cqoo"
+      ],
+      "p": 0.9544977419783156
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bvq",
+      "true": [
+        "R-cgma",
+        "R-cngy",
+        "R-dqmg"
+      ],
+      "pick": [
+        "R-cgma"
+      ],
+      "p": 0.46054685071847024
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bvt",
+      "true": [],
+      "pick": [],
+      "p": 0.8614429098272507
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bwd",
+      "true": [
+        "R-bcti"
+      ],
+      "pick": [
+        "R-cssz"
+      ],
+      "p": 0.9503200003765212
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bwf",
+      "true": [],
+      "pick": [],
+      "p": 0.9412950989005856
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bwn",
+      "true": [
+        "R-cexy"
+      ],
+      "pick": [
+        "R-cexy"
+      ],
+      "p": 0.9536489073881225
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bwy",
+      "true": [
+        "R-nzc"
+      ],
+      "pick": [
+        "R-nzc"
+      ],
+      "p": 0.9486778355539434
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bxl",
+      "true": [
+        "R-blqq",
+        "R-ddka"
+      ],
+      "pick": [
+        "R-ddka"
+      ],
+      "p": 0.5915822170583209
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bxp",
+      "true": [
+        "R-cbdl"
+      ],
+      "pick": [
+        "R-cbdl"
+      ],
+      "p": 0.980277745207845
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bxy",
+      "true": [],
+      "pick": [],
+      "p": 0.6514962417926401
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-byd",
+      "true": [
+        "R-ccix",
+        "R-utd"
+      ],
+      "pick": [
+        "R-utd"
+      ],
+      "p": 0.8701374767250426
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-byy",
+      "true": [
+        "R-bdlj"
+      ],
+      "pick": [
+        "R-bdlj"
+      ],
+      "p": 0.9622408750267883
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bzk",
+      "true": [
+        "R-cofn"
+      ],
+      "pick": [
+        "R-cofn"
+      ],
+      "p": 0.9739010418727105
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bzw",
+      "true": [
+        "R-bnfa",
+        "R-cjjo"
+      ],
+      "pick": [
+        "R-cjjo"
+      ],
+      "p": 0.7023122389672987
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-bzx",
+      "true": [
+        "R-bnfh",
+        "R-busz",
+        "R-fcg"
+      ],
+      "pick": [
+        "R-bnfh"
+      ],
+      "p": 0.6735848706016374
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-can",
+      "true": [
+        "R-iyp"
+      ],
+      "pick": [
+        "R-iyp"
+      ],
+      "p": 0.8188441752014832
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cap",
+      "true": [
+        "R-ddxp"
+      ],
+      "pick": [
+        "R-ddxp"
+      ],
+      "p": 0.9825564981007897
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-caw",
+      "true": [
+        "R-brof"
+      ],
+      "pick": [
+        "R-brof"
+      ],
+      "p": 0.9595303458825813
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cbb",
+      "true": [
+        "R-cbch"
+      ],
+      "pick": [],
+      "p": 0.4624650039021782
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cbf",
+      "true": [
+        "R-bbdt",
+        "R-imf",
+        "R-luh"
+      ],
+      "pick": [
+        "R-bbdt"
+      ],
+      "p": 0.5496273850089559
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cbg",
+      "true": [
+        "R-cttm",
+        "R-ddad",
+        "R-lhn",
+        "R-yvl"
+      ],
+      "pick": [
+        "R-ddad"
+      ],
+      "p": 0.4022385729232002
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cbn",
+      "true": [
+        "R-csxr"
+      ],
+      "pick": [
+        "R-csxr"
+      ],
+      "p": 0.9860812071558853
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cbr",
+      "true": [
+        "R-bybx"
+      ],
+      "pick": [
+        "R-bybx"
+      ],
+      "p": 0.9728503295641063
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ccc",
+      "true": [
+        "R-boqv",
+        "R-cost",
+        "R-czwk",
+        "R-dqpu",
+        "R-vse"
+      ],
+      "pick": [
+        "R-vse"
+      ],
+      "p": 0.597383046083899
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ccp",
+      "true": [
+        "R-bexv",
+        "R-bypg",
+        "R-bzkt",
+        "R-cdbd",
+        "R-cqvk",
+        "R-cwyg",
+        "R-dpiw"
+      ],
+      "pick": [
+        "R-bypg"
+      ],
+      "p": 0.42221912038909803
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ccq",
+      "true": [
+        "R-bhjc",
+        "R-biqe",
+        "R-bpog",
+        "R-bqcx",
+        "R-bsfr",
+        "R-cdcj",
+        "R-chdt",
+        "R-dawv",
+        "R-dedz",
+        "R-gcs",
+        "R-moh"
+      ],
+      "pick": [
+        "R-moh"
+      ],
+      "p": 0.6465865289555803
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cct",
+      "true": [],
+      "pick": [
+        "R-upd"
+      ],
+      "p": 0.6202402959206784
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ccy",
+      "true": [
+        "R-ctdz"
+      ],
+      "pick": [
+        "R-ctdz"
+      ],
+      "p": 0.9358918857996961
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cda",
+      "true": [
+        "R-dqme"
+      ],
+      "pick": [
+        "R-dqme"
+      ],
+      "p": 0.9646846198598611
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cdv",
+      "true": [
+        "R-blpx",
+        "R-ciir",
+        "R-fof"
+      ],
+      "pick": [
+        "R-blpx"
+      ],
+      "p": 0.871646262262609
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ceh",
+      "true": [
+        "R-blwi",
+        "R-civp",
+        "R-dazr",
+        "R-gke",
+        "R-nyc",
+        "R-sfo",
+        "R-tye"
+      ],
+      "pick": [
+        "R-bzar"
+      ],
+      "p": 0.5664361788049203
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cel",
+      "true": [
+        "R-crej"
+      ],
+      "pick": [
+        "R-crej"
+      ],
+      "p": 0.9785718772254609
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cem",
+      "true": [
+        "R-baui"
+      ],
+      "pick": [
+        "R-baui"
+      ],
+      "p": 0.9793082262586634
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cex",
+      "true": [
+        "R-jso"
+      ],
+      "pick": [
+        "R-jso"
+      ],
+      "p": 0.9690960338056881
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cfe",
+      "true": [
+        "R-rkt"
+      ],
+      "pick": [
+        "R-rkt"
+      ],
+      "p": 0.9802264231784342
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cfi",
+      "true": [
+        "R-ccys",
+        "R-ruc"
+      ],
+      "pick": [
+        "R-ruc"
+      ],
+      "p": 0.5841470028648573
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cfv",
+      "true": [
+        "R-bcyh"
+      ],
+      "pick": [
+        "R-bcyh"
+      ],
+      "p": 0.7754505358990622
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cfx",
+      "true": [
+        "R-bwpt",
+        "R-cetw",
+        "R-cgzw",
+        "R-diov",
+        "R-dnnv",
+        "R-hpf",
+        "R-ibp",
+        "R-lov",
+        "R-qjc",
+        "R-trz",
+        "R-wnc"
+      ],
+      "pick": [
+        "R-ibp"
+      ],
+      "p": 0.28808383593589554
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cgh",
+      "true": [
+        "R-bgau"
+      ],
+      "pick": [
+        "R-bgau"
+      ],
+      "p": 0.9434296702836149
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-chi",
+      "true": [
+        "R-dlre",
+        "R-fby",
+        "R-hcz"
+      ],
+      "pick": [
+        "R-dlre"
+      ],
+      "p": 0.6726452210917905
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-chp",
+      "true": [
+        "R-cibj"
+      ],
+      "pick": [
+        "R-cibj"
+      ],
+      "p": 0.9752283126171644
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-chu",
+      "true": [
+        "R-bhfc",
+        "R-cwn"
+      ],
+      "pick": [
+        "R-bhfc"
+      ],
+      "p": 0.4907371494963405
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-chy",
+      "true": [
+        "R-dnbg"
+      ],
+      "pick": [
+        "R-dnbg"
+      ],
+      "p": 0.9771004497974607
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-chz",
+      "true": [
+        "R-bjna",
+        "R-clhj",
+        "R-cnnr",
+        "R-czld",
+        "R-dcwi",
+        "R-ykn"
+      ],
+      "pick": [
+        "R-bjna"
+      ],
+      "p": 0.4166272412238108
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cim",
+      "true": [
+        "R-ckvi"
+      ],
+      "pick": [
+        "R-ckvi"
+      ],
+      "p": 0.9573493847932635
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cin",
+      "true": [
+        "R-cxjb"
+      ],
+      "pick": [
+        "R-cxjb"
+      ],
+      "p": 0.8435836492011826
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cir",
+      "true": [
+        "R-cpxe"
+      ],
+      "pick": [
+        "R-cpxe"
+      ],
+      "p": 0.9778299252736357
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cis",
+      "true": [
+        "R-bdoh"
+      ],
+      "pick": [
+        "R-bdoh"
+      ],
+      "p": 0.9421538965867449
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cjc",
+      "true": [
+        "R-bfax"
+      ],
+      "pick": [
+        "R-bfax"
+      ],
+      "p": 0.9259522570983442
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cje",
+      "true": [
+        "R-bimv"
+      ],
+      "pick": [
+        "R-bimv"
+      ],
+      "p": 0.8958314341683052
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cjf",
+      "true": [
+        "R-bres",
+        "R-hxm"
+      ],
+      "pick": [
+        "R-bres"
+      ],
+      "p": 0.42114721183440995
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cjq",
+      "true": [
+        "R-csju"
+      ],
+      "pick": [
+        "R-csju"
+      ],
+      "p": 0.9813759265314426
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cjr",
+      "true": [
+        "R-casc"
+      ],
+      "pick": [],
+      "p": 0.7065363875465348
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ckn",
+      "true": [
+        "R-bind",
+        "R-jgp"
+      ],
+      "pick": [
+        "R-bind"
+      ],
+      "p": 0.9287719671792144
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ckv",
+      "true": [
+        "R-cfxg"
+      ],
+      "pick": [
+        "R-cfxg"
+      ],
+      "p": 0.854301649429863
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-clc",
+      "true": [
+        "R-bqkt"
+      ],
+      "pick": [
+        "R-bqkt"
+      ],
+      "p": 0.9762760805561445
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cld",
+      "true": [
+        "R-ccrt",
+        "R-loi"
+      ],
+      "pick": [
+        "R-ccrt"
+      ],
+      "p": 0.8107167406594288
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-clm",
+      "true": [
+        "R-bery",
+        "R-gfi",
+        "R-rbr"
+      ],
+      "pick": [
+        "R-bery"
+      ],
+      "p": 0.8899493313451747
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-clq",
+      "true": [
+        "R-bnse",
+        "R-pjx"
+      ],
+      "pick": [
+        "R-pjx"
+      ],
+      "p": 0.5041544265200936
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-clu",
+      "true": [],
+      "pick": [],
+      "p": 0.9012392036866098
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-clw",
+      "true": [],
+      "pick": [],
+      "p": 0.966571187987489
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cmv",
+      "true": [
+        "R-cicy",
+        "R-dmcr"
+      ],
+      "pick": [
+        "R-dmcr"
+      ],
+      "p": 0.8733885621506129
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cnv",
+      "true": [
+        "R-bnng"
+      ],
+      "pick": [
+        "R-bnng"
+      ],
+      "p": 0.9182050811094183
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cnx",
+      "true": [
+        "R-ygn"
+      ],
+      "pick": [
+        "R-ygn"
+      ],
+      "p": 0.9384425795168236
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cob",
+      "true": [
+        "R-bkgn",
+        "R-buvs"
+      ],
+      "pick": [
+        "R-buvs"
+      ],
+      "p": 0.6251131605315863
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cog",
+      "true": [
+        "R-bbpg",
+        "R-ebr"
+      ],
+      "pick": [
+        "R-ebr"
+      ],
+      "p": 0.9209891633705067
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-col",
+      "true": [
+        "R-cdzd"
+      ],
+      "pick": [
+        "R-cdzd"
+      ],
+      "p": 0.9843965853944588
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-coy",
+      "true": [
+        "R-bpvn",
+        "R-dgav",
+        "R-zjd",
+        "R-zjh"
+      ],
+      "pick": [
+        "R-dgav"
+      ],
+      "p": 0.33208114915957276
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cpa",
+      "true": [
+        "R-bvtx",
+        "R-gmt"
+      ],
+      "pick": [
+        "R-bvtx"
+      ],
+      "p": 0.4578999688646929
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cpo",
+      "true": [
+        "R-cnds",
+        "R-dgde"
+      ],
+      "pick": [
+        "R-cnds"
+      ],
+      "p": 0.537032688855598
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cpr",
+      "true": [
+        "R-eva"
+      ],
+      "pick": [
+        "R-eva"
+      ],
+      "p": 0.9751634992047182
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cqc",
+      "true": [
+        "R-bnji"
+      ],
+      "pick": [
+        "R-bnji"
+      ],
+      "p": 0.8769547120974417
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cqd",
+      "true": [
+        "R-derp"
+      ],
+      "pick": [
+        "R-derp"
+      ],
+      "p": 0.9625927774716454
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cqi",
+      "true": [
+        "R-bkno",
+        "R-chjl",
+        "R-cyel",
+        "R-djme"
+      ],
+      "pick": [
+        "R-cyel"
+      ],
+      "p": 0.5692110518378357
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-crg",
+      "true": [
+        "R-bjvh",
+        "R-bldt",
+        "R-bwys",
+        "R-dftz",
+        "R-dggi",
+        "R-dsn",
+        "R-lbv",
+        "R-zrv"
+      ],
+      "pick": [
+        "R-dggi"
+      ],
+      "p": 0.5937585989540047
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-crr",
+      "true": [
+        "R-bcht",
+        "R-dhpy",
+        "R-hqy",
+        "R-tiy"
+      ],
+      "pick": [
+        "R-bcht"
+      ],
+      "p": 0.43062968931803186
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-csb",
+      "true": [
+        "R-bovq",
+        "R-dgnj",
+        "R-dnhy",
+        "R-dpol"
+      ],
+      "pick": [
+        "R-dgnj"
+      ],
+      "p": 0.8768175229284375
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-csd",
+      "true": [
+        "R-beoz",
+        "R-caxw",
+        "R-crqp",
+        "R-cwih",
+        "R-dinf"
+      ],
+      "pick": [
+        "R-beoz"
+      ],
+      "p": 0.6727321213048901
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ctg",
+      "true": [],
+      "pick": [
+        "R-bhbi"
+      ],
+      "p": 0.5379659024466776
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cto",
+      "true": [
+        "R-dcnc"
+      ],
+      "pick": [
+        "R-dcnc"
+      ],
+      "p": 0.9452960909527613
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ctw",
+      "true": [
+        "R-dhzg"
+      ],
+      "pick": [
+        "R-dhzg"
+      ],
+      "p": 0.7782800991541975
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cui",
+      "true": [
+        "R-cshd"
+      ],
+      "pick": [
+        "R-cshd"
+      ],
+      "p": 0.9762489658650849
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cun",
+      "true": [
+        "R-disd"
+      ],
+      "pick": [
+        "R-disd"
+      ],
+      "p": 0.9528793927532124
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cuy",
+      "true": [],
+      "pick": [],
+      "p": 0.8163654055148306
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cvg",
+      "true": [
+        "R-cbst",
+        "R-ciyx",
+        "R-ihf"
+      ],
+      "pick": [
+        "R-ihf"
+      ],
+      "p": 0.672714813490182
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cvi",
+      "true": [
+        "R-bece"
+      ],
+      "pick": [
+        "R-bece"
+      ],
+      "p": 0.9798356057820654
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cvq",
+      "true": [
+        "R-bbwm",
+        "R-cgsf"
+      ],
+      "pick": [
+        "R-bbwm"
+      ],
+      "p": 0.8305930892117585
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cvu",
+      "true": [
+        "R-bjhj",
+        "R-bnnn"
+      ],
+      "pick": [
+        "R-bjhj"
+      ],
+      "p": 0.7031108114589593
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cvv",
+      "true": [
+        "R-bqby",
+        "R-cmfj",
+        "R-ol"
+      ],
+      "pick": [
+        "R-ol"
+      ],
+      "p": 0.8337926221941844
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cwb",
+      "true": [
+        "R-bqdh",
+        "R-cfro",
+        "R-dhtw"
+      ],
+      "pick": [
+        "R-cfro"
+      ],
+      "p": 0.5163957390135162
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cwe",
+      "true": [
+        "R-cxcp",
+        "R-dfau",
+        "R-dokm"
+      ],
+      "pick": [
+        "R-cxcp"
+      ],
+      "p": 0.49508120727597327
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cwl",
+      "true": [
+        "R-cxut"
+      ],
+      "pick": [
+        "R-cxut"
+      ],
+      "p": 0.9329877288317785
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cwq",
+      "true": [
+        "R-bojb",
+        "R-bvrq"
+      ],
+      "pick": [
+        "R-bojb"
+      ],
+      "p": 0.8877200028485719
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cwr",
+      "true": [
+        "R-bhtj",
+        "R-jke"
+      ],
+      "pick": [
+        "R-jke"
+      ],
+      "p": 0.6851482429625517
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cws",
+      "true": [
+        "R-myc"
+      ],
+      "pick": [
+        "R-myc"
+      ],
+      "p": 0.9695425551539643
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cwx",
+      "true": [
+        "R-bjrp",
+        "R-btzl"
+      ],
+      "pick": [
+        "R-bjrp"
+      ],
+      "p": 0.8234145962864504
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cxj",
+      "true": [
+        "R-bczz",
+        "R-bmzf",
+        "R-bywy",
+        "R-csfk",
+        "R-dgex",
+        "R-djvq"
+      ],
+      "pick": [
+        "R-bywy"
+      ],
+      "p": 0.2956908499800967
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cxy",
+      "true": [
+        "R-dlrr"
+      ],
+      "pick": [
+        "R-dlrr"
+      ],
+      "p": 0.9298606817026227
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cya",
+      "true": [
+        "R-crmt",
+        "R-knz"
+      ],
+      "pick": [
+        "R-knz"
+      ],
+      "p": 0.7481030021510554
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cye",
+      "true": [
+        "R-cbgt",
+        "R-dmpt",
+        "R-icq"
+      ],
+      "pick": [
+        "R-dmpt"
+      ],
+      "p": 0.45663645071693987
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-cyw",
+      "true": [
+        "R-bjry",
+        "R-ccql",
+        "R-crzt",
+        "R-dgyn",
+        "R-dhfj"
+      ],
+      "pick": [
+        "R-dgyn"
+      ],
+      "p": 0.6255674641436456
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-czm",
+      "true": [
+        "R-bzff"
+      ],
+      "pick": [
+        "R-bzff"
+      ],
+      "p": 0.9844596693252299
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-czn",
+      "true": [
+        "R-blew"
+      ],
+      "pick": [
+        "R-blew"
+      ],
+      "p": 0.939350427162291
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-czo",
+      "true": [
+        "R-bztu",
+        "R-cwud"
+      ],
+      "pick": [
+        "R-bztu"
+      ],
+      "p": 0.6339834141735253
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dad",
+      "true": [],
+      "pick": [
+        "R-cybr"
+      ],
+      "p": 0.4999071763750409
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dal",
+      "true": [
+        "R-cdfm",
+        "R-hqe"
+      ],
+      "pick": [
+        "R-cdfm"
+      ],
+      "p": 0.6276388688283906
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dav",
+      "true": [
+        "R-bnwm",
+        "R-brrr",
+        "R-dovc",
+        "R-sq",
+        "R-xse"
+      ],
+      "pick": [
+        "R-bnwm"
+      ],
+      "p": 0.4428870791762027
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-daz",
+      "true": [
+        "R-zdt"
+      ],
+      "pick": [
+        "R-zdt"
+      ],
+      "p": 0.9796963537663687
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dbi",
+      "true": [
+        "R-bfbq",
+        "R-bkry",
+        "R-bmft",
+        "R-vay"
+      ],
+      "pick": [
+        "R-bfbq"
+      ],
+      "p": 0.5338084910829872
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dbm",
+      "true": [
+        "R-sfr"
+      ],
+      "pick": [
+        "R-sfr"
+      ],
+      "p": 0.980355831657378
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dbn",
+      "true": [],
+      "pick": [],
+      "p": 0.9742989996571003
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dbs",
+      "true": [
+        "R-chdn"
+      ],
+      "pick": [
+        "R-chdn"
+      ],
+      "p": 0.9082266634263463
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dcf",
+      "true": [
+        "R-dbjc"
+      ],
+      "pick": [
+        "R-dbjc"
+      ],
+      "p": 0.9831676083972886
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dcj",
+      "true": [
+        "R-csvs"
+      ],
+      "pick": [
+        "R-csvs"
+      ],
+      "p": 0.9642178025277769
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ddk",
+      "true": [
+        "R-bevg",
+        "R-bgue",
+        "R-bqjt",
+        "R-cygd"
+      ],
+      "pick": [
+        "R-bqjt"
+      ],
+      "p": 0.5365921884703209
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-ddy",
+      "true": [
+        "R-bear",
+        "R-clgp",
+        "R-clye",
+        "R-dqcq",
+        "R-qat",
+        "R-rdy"
+      ],
+      "pick": [
+        "R-qat"
+      ],
+      "p": 0.6923465372750024
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dek",
+      "true": [
+        "R-baqb",
+        "R-bjac"
+      ],
+      "pick": [
+        "R-baqb"
+      ],
+      "p": 0.6506400700892853
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dep",
+      "true": [
+        "R-bhzr",
+        "R-bqxz",
+        "R-bztg",
+        "R-cwua"
+      ],
+      "pick": [
+        "R-cwua"
+      ],
+      "p": 0.6093703790330972
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dgg",
+      "true": [
+        "R-cfaw"
+      ],
+      "pick": [
+        "R-cfaw"
+      ],
+      "p": 0.9315491093633451
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dgn",
+      "true": [
+        "R-bbjf",
+        "R-bjqz",
+        "R-cbyo",
+        "R-ckdl",
+        "R-crck",
+        "R-dend",
+        "R-eqq",
+        "R-ily",
+        "R-xap"
+      ],
+      "pick": [
+        "R-ily"
+      ],
+      "p": 0.5928308558640949
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dha",
+      "true": [
+        "R-mtl"
+      ],
+      "pick": [
+        "R-mtl"
+      ],
+      "p": 0.9122195670488755
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dhb",
+      "true": [
+        "R-bijn"
+      ],
+      "pick": [
+        "R-bijn"
+      ],
+      "p": 0.9494841348002839
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dhc",
+      "true": [
+        "R-bpvt"
+      ],
+      "pick": [
+        "R-bpvt"
+      ],
+      "p": 0.9500530660469726
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dhv",
+      "true": [
+        "R-clee"
+      ],
+      "pick": [
+        "R-clee"
+      ],
+      "p": 0.9715465779200221
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dia",
+      "true": [
+        "R-bmvf"
+      ],
+      "pick": [
+        "R-bmvf"
+      ],
+      "p": 0.9386807424974569
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dig",
+      "true": [
+        "R-bisy",
+        "R-dad",
+        "R-lwt"
+      ],
+      "pick": [
+        "R-lwt"
+      ],
+      "p": 0.7105758464387475
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dih",
+      "true": [
+        "R-ccwp",
+        "R-cpg"
+      ],
+      "pick": [
+        "R-ccwp"
+      ],
+      "p": 0.8999701671281896
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dil",
+      "true": [
+        "R-zsr"
+      ],
+      "pick": [
+        "R-zsr"
+      ],
+      "p": 0.8397293131876289
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dim",
+      "true": [
+        "R-npw"
+      ],
+      "pick": [
+        "R-npw"
+      ],
+      "p": 0.9799357181650185
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-diu",
+      "true": [
+        "R-btdb",
+        "R-csae",
+        "R-cskr",
+        "R-dnpn",
+        "R-jmp"
+      ],
+      "pick": [
+        "R-btdb"
+      ],
+      "p": 0.4288557499443054
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dje",
+      "true": [
+        "R-cjfb",
+        "R-dnuu"
+      ],
+      "pick": [
+        "R-dnuu"
+      ],
+      "p": 0.7095568028452539
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-djg",
+      "true": [
+        "R-dpgv"
+      ],
+      "pick": [
+        "R-dpgv"
+      ],
+      "p": 0.9625628191279182
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dlf",
+      "true": [
+        "R-ckbx"
+      ],
+      "pick": [
+        "R-ckbx"
+      ],
+      "p": 0.9814522519088911
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dlg",
+      "true": [
+        "R-cpzv"
+      ],
+      "pick": [
+        "R-cpzv"
+      ],
+      "p": 0.9743854910477031
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dlh",
+      "true": [
+        "R-bcyo",
+        "R-bjcs",
+        "R-bkfg",
+        "R-blyo",
+        "R-bvoo",
+        "R-bwuw",
+        "R-cixi",
+        "R-cjav",
+        "R-dodx",
+        "R-ext",
+        "R-kzg",
+        "R-rgb",
+        "R-zkl"
+      ],
+      "pick": [
+        "R-rgb"
+      ],
+      "p": 0.5690009104484417
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dmd",
+      "true": [
+        "R-bawh"
+      ],
+      "pick": [
+        "R-bawh"
+      ],
+      "p": 0.9187279448415872
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dmf",
+      "true": [
+        "R-bwul"
+      ],
+      "pick": [
+        "R-bwul"
+      ],
+      "p": 0.9692648571329935
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dml",
+      "true": [
+        "R-dplx"
+      ],
+      "pick": [
+        "R-dplx"
+      ],
+      "p": 0.9673150301484411
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dna",
+      "true": [
+        "R-bqar",
+        "R-bqzx",
+        "R-bvpd",
+        "R-cppf",
+        "R-sys"
+      ],
+      "pick": [
+        "R-bvpd"
+      ],
+      "p": 0.757927947756547
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dns",
+      "true": [
+        "R-cuyl"
+      ],
+      "pick": [
+        "R-cuyl"
+      ],
+      "p": 0.9569545372749318
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dog",
+      "true": [
+        "R-bmsd",
+        "R-dfah"
+      ],
+      "pick": [
+        "R-bmsd"
+      ],
+      "p": 0.7510087827733568
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dol",
+      "true": [
+        "R-cati"
+      ],
+      "pick": [
+        "R-cati"
+      ],
+      "p": 0.9689382735675992
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dop",
+      "true": [
+        "R-bikc",
+        "R-cypu"
+      ],
+      "pick": [
+        "R-bikc"
+      ],
+      "p": 0.8745645195730931
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dpa",
+      "true": [
+        "R-bnhr"
+      ],
+      "pick": [
+        "R-bnhr"
+      ],
+      "p": 0.9774870116197668
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dpp",
+      "true": [
+        "R-bqog"
+      ],
+      "pick": [
+        "R-bqog"
+      ],
+      "p": 0.9714539446215642
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dpx",
+      "true": [
+        "R-bzvd",
+        "R-chli"
+      ],
+      "pick": [
+        "R-bzvd"
+      ],
+      "p": 0.5858421641424226
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dpy",
+      "true": [
+        "R-ckza",
+        "R-dexl",
+        "R-ogm"
+      ],
+      "pick": [
+        "R-ckza"
+      ],
+      "p": 0.46441790011044204
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dqf",
+      "true": [
+        "R-gwo",
+        "R-iwk"
+      ],
+      "pick": [
+        "R-gwo"
+      ],
+      "p": 0.9023549278095687
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dqp",
+      "true": [],
+      "pick": [],
+      "p": 0.8844015295385037
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dqv",
+      "true": [
+        "R-cvaj",
+        "R-djho",
+        "R-dmir"
+      ],
+      "pick": [
+        "R-djho"
+      ],
+      "p": 0.695964995953534
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dqw",
+      "true": [
+        "R-cmyi"
+      ],
+      "pick": [
+        "R-cmyi"
+      ],
+      "p": 0.9779783931881771
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dre",
+      "true": [
+        "R-dpk"
+      ],
+      "pick": [
+        "R-dpk"
+      ],
+      "p": 0.8811910485746575
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-drh",
+      "true": [],
+      "pick": [],
+      "p": 0.9646296242004323
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dri",
+      "true": [],
+      "pick": [],
+      "p": 0.8633044832107662
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-drk",
+      "true": [
+        "R-byce",
+        "R-dnng",
+        "R-nug",
+        "R-wzl"
+      ],
+      "pick": [
+        "R-wzl"
+      ],
+      "p": 0.7326878008262367
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-drt",
+      "true": [
+        "R-brdb"
+      ],
+      "pick": [],
+      "p": 0.8735979318685673
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dso",
+      "true": [
+        "R-damj",
+        "R-zku"
+      ],
+      "pick": [
+        "R-zku"
+      ],
+      "p": 0.6253099466728224
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dsz",
+      "true": [
+        "R-ccrd"
+      ],
+      "pick": [
+        "R-ccrd"
+      ],
+      "p": 0.945446014766
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dtb",
+      "true": [
+        "R-lss"
+      ],
+      "pick": [
+        "R-lss"
+      ],
+      "p": 0.9403656995530313
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dtz",
+      "true": [
+        "R-cjul"
+      ],
+      "pick": [
+        "R-cjul"
+      ],
+      "p": 0.6844108734123345
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dui",
+      "true": [
+        "R-cbau"
+      ],
+      "pick": [],
+      "p": 0.6271849810077483
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dvv",
+      "true": [
+        "R-bcfv",
+        "R-cnck"
+      ],
+      "pick": [
+        "R-cnck"
+      ],
+      "p": 0.7346828525016464
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dwc",
+      "true": [
+        "R-ctga"
+      ],
+      "pick": [
+        "R-ctga"
+      ],
+      "p": 0.9756602834975996
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dwk",
+      "true": [
+        "R-bhfm",
+        "R-chje",
+        "R-czfr",
+        "R-ddtu",
+        "R-vyr"
+      ],
+      "pick": [
+        "R-chje"
+      ],
+      "p": 0.4105636600676769
+    },
+    {
+      "case": "leipzig-dblp-scholar",
+      "id": "L-dwm",
+      "true": [
+        "R-bkwd",
+        "R-bzis",
+        "R-dejv"
+      ],
+      "pick": [
+        "R-bkwd"
+      ],
+      "p": 0.6942503214985591
+    }
+  ]
+}

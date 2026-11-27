@@ -1,0 +1,94 @@
+{
+  "config": {
+    "kind": "identity",
+    "split": "test",
+    "cases": 3,
+    "seed": 0,
+    "baseline": "rules",
+    "blocking_k": 30,
+    "embed": null,
+    "size": 300,
+    "generator": "gen-0.2.0+companies-house",
+    "heldout_families": [
+      "abbrev",
+      "early_discount",
+      "parent_payer",
+      "sibling"
+    ],
+    "commit": "bf80000-dirty",
+    "records": 2250
+  },
+  "metrics": {
+    "groups_truth": 699,
+    "groups_predicted": 402,
+    "precision": 0.9453,
+    "recall": 0.5436,
+    "f1": 0.6903,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_truth_groups": 0.0
+    },
+    "explanation_accuracy": 1.0,
+    "explanation_type_accuracy": 1.0,
+    "explanation_groups": 380,
+    "ece": 0.0351,
+    "per_family": {
+      "abbrev": {
+        "correct": 51,
+        "total": 103,
+        "accuracy": 0.4951
+      },
+      "case_punct": {
+        "correct": 70,
+        "total": 90,
+        "accuracy": 0.7778
+      },
+      "distinct": {
+        "correct": 441,
+        "total": 450,
+        "accuracy": 0.98
+      },
+      "missing_tax_id": {
+        "correct": 17,
+        "total": 101,
+        "accuracy": 0.1683
+      },
+      "moved": {
+        "correct": 88,
+        "total": 91,
+        "accuracy": 0.967
+      },
+      "rebrand": {
+        "correct": 43,
+        "total": 101,
+        "accuracy": 0.4257
+      },
+      "shared_surname": {
+        "correct": 97,
+        "total": 97,
+        "accuracy": 1.0
+      },
+      "sibling": {
+        "correct": 101,
+        "total": 104,
+        "accuracy": 0.9712
+      },
+      "suffix": {
+        "correct": 56,
+        "total": 102,
+        "accuracy": 0.549
+      },
+      "typo": {
+        "correct": 55,
+        "total": 111,
+        "accuracy": 0.4955
+      }
+    },
+    "blocking_recall": 1.0,
+    "candidates_per_record": 45.8,
+    "violations": 0,
+    "seconds_per_1k_records": 0.2719,
+    "cost_usd": 0.0
+  },
+  "violation_examples": []
+}

@@ -1,0 +1,67 @@
+{
+  "config": {
+    "dataset": "usaspending-contracts",
+    "source": {
+      "url": "https://files.usaspending.gov/award_data_archive/FY2024_014_Contracts_Full_20261106.zip",
+      "sha256": "5754ac323f97b4ebc9eeb52d378f0290d34410f6a15f4fbfc7861dab058e1c23",
+      "licence": "US government work, public domain (17 U.S.C. 105); USAspending API repository is CC0",
+      "attribution": "USAspending.gov award data archive, FY2024 contracts, 2026-11-06 (Interior, NSF, EPA, HUD, Education)",
+      "training_admitted": false,
+      "truth_note": "each action's own contract key, withheld; test half"
+    },
+    "baseline": "rules",
+    "blocking_k": 30,
+    "embed": null,
+    "commit": "0d82f3e-dirty",
+    "records": 40732
+  },
+  "metrics": {
+    "groups_truth": 16529,
+    "groups_predicted": 15989,
+    "precision": 0.8832,
+    "recall": 0.8543,
+    "f1": 0.8685,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_truth_groups": 0.0
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.0523,
+    "per_family": {
+      "multi_action": {
+        "correct": 806,
+        "total": 1040,
+        "accuracy": 0.775
+      },
+      "no_contract": {
+        "correct": 2157,
+        "total": 2401,
+        "accuracy": 0.8984
+      },
+      "single_action": {
+        "correct": 6548,
+        "total": 7563,
+        "accuracy": 0.8658
+      },
+      "vendor_name_differs": {
+        "correct": 2726,
+        "total": 3220,
+        "accuracy": 0.8466
+      },
+      "with_deobligation": {
+        "correct": 4041,
+        "total": 4706,
+        "accuracy": 0.8587
+      }
+    },
+    "blocking_recall": 0.9976,
+    "candidates_per_record": 94.3,
+    "violations": 0,
+    "seconds_per_1k_records": 7.412,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0
+  },
+  "violation_examples": []
+}

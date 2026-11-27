@@ -1,0 +1,2588 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "deepmatcher-walmart-amazon",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "cda9dc1",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "mlx",
+    "adapter": "reports/fast/pod-4b-ft/out/train/best",
+    "temperature": 1.379,
+    "rotations": 1,
+    "tokens_per_question": 1725
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 106,
+    "shortlist_recall": 1.0,
+    "accuracy": 0.8367,
+    "accuracy_with_match": 0.717,
+    "accuracy_no_match": 0.9021,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.8949442951322002,
+      "share_of_matched_records": 0.3113
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.0849,
+        "precision": 1.0
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.0525,
+    "seconds_per_question": 1.176
+  },
+  "questions": [
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-c",
+      "true": [],
+      "pick": [],
+      "p": 0.9305233434492155
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-f",
+      "true": [],
+      "pick": [],
+      "p": 0.9107062737287324
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-i",
+      "true": [],
+      "pick": [],
+      "p": 0.7814443520964408
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-j",
+      "true": [],
+      "pick": [],
+      "p": 0.9567913545636065
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-z",
+      "true": [],
+      "pick": [],
+      "p": 0.8312328081845837
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bf",
+      "true": [
+        "R-bbvs",
+        "R-uhu"
+      ],
+      "pick": [
+        "R-uhu"
+      ],
+      "p": 0.85586586685964
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bi",
+      "true": [
+        "R-uas"
+      ],
+      "pick": [],
+      "p": 0.5231470877931904
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bj",
+      "true": [
+        "R-krd"
+      ],
+      "pick": [
+        "R-krd"
+      ],
+      "p": 0.7456522934400034
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bk",
+      "true": [],
+      "pick": [],
+      "p": 0.9503192444976551
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cp",
+      "true": [],
+      "pick": [],
+      "p": 0.7821586963572331
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cx",
+      "true": [],
+      "pick": [
+        "R-bag"
+      ],
+      "p": 0.8404699243023822
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-de",
+      "true": [],
+      "pick": [],
+      "p": 0.8876166084352078
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dp",
+      "true": [],
+      "pick": [],
+      "p": 0.9624159912450339
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ds",
+      "true": [],
+      "pick": [],
+      "p": 0.9407510311482441
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-du",
+      "true": [
+        "R-bfkx",
+        "R-riy"
+      ],
+      "pick": [
+        "R-riy"
+      ],
+      "p": 0.8385379014853543
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dy",
+      "true": [],
+      "pick": [],
+      "p": 0.6141806613290968
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ep",
+      "true": [],
+      "pick": [],
+      "p": 0.8570367543439664
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ez",
+      "true": [
+        "R-bcqx"
+      ],
+      "pick": [
+        "R-bcqx"
+      ],
+      "p": 0.7982601244980181
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-fj",
+      "true": [],
+      "pick": [],
+      "p": 0.8832677731369198
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-fv",
+      "true": [],
+      "pick": [
+        "R-dnv"
+      ],
+      "p": 0.7259962407890027
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-fz",
+      "true": [
+        "R-glu"
+      ],
+      "pick": [
+        "R-glu"
+      ],
+      "p": 0.9239859259385936
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-go",
+      "true": [],
+      "pick": [],
+      "p": 0.7229952328865862
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-gs",
+      "true": [],
+      "pick": [],
+      "p": 0.7230123003475939
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-hb",
+      "true": [],
+      "pick": [],
+      "p": 0.9272081897655297
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-hv",
+      "true": [],
+      "pick": [],
+      "p": 0.9435684610844433
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-iy",
+      "true": [],
+      "pick": [],
+      "p": 0.9513135283055448
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-jd",
+      "true": [],
+      "pick": [],
+      "p": 0.9061279993911641
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-jh",
+      "true": [],
+      "pick": [],
+      "p": 0.7855523198116773
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-jk",
+      "true": [
+        "R-jph"
+      ],
+      "pick": [
+        "R-jph"
+      ],
+      "p": 0.6817361057432435
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-js",
+      "true": [
+        "R-tfk"
+      ],
+      "pick": [],
+      "p": 0.538974006815644
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-kv",
+      "true": [],
+      "pick": [
+        "R-jeu"
+      ],
+      "p": 0.6743728065249699
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-kz",
+      "true": [
+        "R-wzv"
+      ],
+      "pick": [
+        "R-wzv"
+      ],
+      "p": 0.5254844044631809
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-lo",
+      "true": [
+        "R-dbv"
+      ],
+      "pick": [
+        "R-dbv"
+      ],
+      "p": 0.4820123266432004
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-lv",
+      "true": [
+        "R-rkk"
+      ],
+      "pick": [
+        "R-rkk"
+      ],
+      "p": 0.965386071716024
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ma",
+      "true": [],
+      "pick": [],
+      "p": 0.8888230119352702
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-mp",
+      "true": [],
+      "pick": [
+        "R-noj"
+      ],
+      "p": 0.3134188823419086
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-mz",
+      "true": [],
+      "pick": [
+        "R-bewh"
+      ],
+      "p": 0.7369489155789815
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-nd",
+      "true": [
+        "R-bcko"
+      ],
+      "pick": [
+        "R-bcko"
+      ],
+      "p": 0.9644579695756124
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ne",
+      "true": [],
+      "pick": [],
+      "p": 0.8971517517980392
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-nr",
+      "true": [],
+      "pick": [],
+      "p": 0.9611057471116017
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-nt",
+      "true": [],
+      "pick": [],
+      "p": 0.9507366383881288
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-nw",
+      "true": [
+        "R-nqh"
+      ],
+      "pick": [
+        "R-nqh"
+      ],
+      "p": 0.6591013923836404
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-od",
+      "true": [
+        "R-jyg"
+      ],
+      "pick": [
+        "R-zrg"
+      ],
+      "p": 0.7686480591445501
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ok",
+      "true": [
+        "R-bfcz"
+      ],
+      "pick": [
+        "R-bfcz"
+      ],
+      "p": 0.8750104510448817
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-oo",
+      "true": [
+        "R-rqa"
+      ],
+      "pick": [
+        "R-rqa"
+      ],
+      "p": 0.5309699172094071
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-pg",
+      "true": [
+        "R-ohq"
+      ],
+      "pick": [
+        "R-ohq"
+      ],
+      "p": 0.9001682569150123
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-pr",
+      "true": [],
+      "pick": [
+        "R-zwc"
+      ],
+      "p": 0.672106107334434
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-pw",
+      "true": [],
+      "pick": [],
+      "p": 0.9420962335500425
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-qx",
+      "true": [
+        "R-eig",
+        "R-wby"
+      ],
+      "pick": [
+        "R-wby"
+      ],
+      "p": 0.6259383286126684
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-qz",
+      "true": [],
+      "pick": [],
+      "p": 0.7930502344322579
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-rc",
+      "true": [
+        "R-qim"
+      ],
+      "pick": [
+        "R-qim"
+      ],
+      "p": 0.8203563027740561
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-rd",
+      "true": [],
+      "pick": [],
+      "p": 0.6449290835715052
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ro",
+      "true": [],
+      "pick": [
+        "R-pze"
+      ],
+      "p": 0.5893119902148073
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-sb",
+      "true": [],
+      "pick": [],
+      "p": 0.7573772047870565
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-se",
+      "true": [],
+      "pick": [],
+      "p": 0.9512349165735824
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-si",
+      "true": [],
+      "pick": [],
+      "p": 0.9447893069875982
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-sk",
+      "true": [
+        "R-mke"
+      ],
+      "pick": [
+        "R-mke"
+      ],
+      "p": 0.9487024115928305
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-sm",
+      "true": [],
+      "pick": [],
+      "p": 0.8180252960185649
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-sr",
+      "true": [],
+      "pick": [],
+      "p": 0.6920025194545308
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-sv",
+      "true": [
+        "R-bbiu"
+      ],
+      "pick": [
+        "R-bbiu"
+      ],
+      "p": 0.8017064524308745
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-tg",
+      "true": [],
+      "pick": [],
+      "p": 0.8292959077911397
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-tm",
+      "true": [],
+      "pick": [],
+      "p": 0.9029825979178061
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-tw",
+      "true": [
+        "R-etm"
+      ],
+      "pick": [
+        "R-etm"
+      ],
+      "p": 0.8438407972003749
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-uv",
+      "true": [
+        "R-tph"
+      ],
+      "pick": [],
+      "p": 0.5813650743216494
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-va",
+      "true": [],
+      "pick": [],
+      "p": 0.8707577811850354
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-vb",
+      "true": [],
+      "pick": [],
+      "p": 0.919946103132046
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-vf",
+      "true": [
+        "R-uyu"
+      ],
+      "pick": [
+        "R-uyu"
+      ],
+      "p": 0.7056661615369294
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-vg",
+      "true": [],
+      "pick": [],
+      "p": 0.805415030260253
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-vi",
+      "true": [],
+      "pick": [],
+      "p": 0.9525146418002145
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-vv",
+      "true": [
+        "R-oah"
+      ],
+      "pick": [
+        "R-oah"
+      ],
+      "p": 0.9472167208408243
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-wp",
+      "true": [
+        "R-nbf"
+      ],
+      "pick": [
+        "R-nbf"
+      ],
+      "p": 0.7944439027820811
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-wv",
+      "true": [
+        "R-beyw"
+      ],
+      "pick": [
+        "R-beyw"
+      ],
+      "p": 0.8755285689187355
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-xk",
+      "true": [],
+      "pick": [],
+      "p": 0.9423936954470178
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-xm",
+      "true": [],
+      "pick": [],
+      "p": 0.9098730123874096
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-xp",
+      "true": [],
+      "pick": [],
+      "p": 0.9435653972385477
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-xx",
+      "true": [
+        "R-qme"
+      ],
+      "pick": [
+        "R-qme"
+      ],
+      "p": 0.7077490636522845
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-xy",
+      "true": [],
+      "pick": [],
+      "p": 0.9578299331285413
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-yl",
+      "true": [],
+      "pick": [],
+      "p": 0.9188935652362558
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-yx",
+      "true": [
+        "R-sqq"
+      ],
+      "pick": [],
+      "p": 0.8239828247556739
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ze",
+      "true": [],
+      "pick": [],
+      "p": 0.9091488788725094
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-zw",
+      "true": [],
+      "pick": [],
+      "p": 0.8498246525623464
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bak",
+      "true": [
+        "R-cjr"
+      ],
+      "pick": [
+        "R-cjr"
+      ],
+      "p": 0.8869334626913687
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bbx",
+      "true": [
+        "R-ilh"
+      ],
+      "pick": [
+        "R-ilh"
+      ],
+      "p": 0.9357322836581695
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bch",
+      "true": [
+        "R-vne"
+      ],
+      "pick": [],
+      "p": 0.6778946667868274
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bct",
+      "true": [],
+      "pick": [],
+      "p": 0.9104510823632493
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bcz",
+      "true": [
+        "R-urj"
+      ],
+      "pick": [
+        "R-urj"
+      ],
+      "p": 0.8911446552700737
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bdk",
+      "true": [],
+      "pick": [],
+      "p": 0.6969675090685407
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bdo",
+      "true": [],
+      "pick": [],
+      "p": 0.9238435203086963
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bfi",
+      "true": [
+        "R-iga",
+        "R-ihu"
+      ],
+      "pick": [
+        "R-iga"
+      ],
+      "p": 0.8154310273392259
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bfj",
+      "true": [
+        "R-ein"
+      ],
+      "pick": [
+        "R-ein"
+      ],
+      "p": 0.9196204417759267
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bgl",
+      "true": [],
+      "pick": [],
+      "p": 0.9392786887033293
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bha",
+      "true": [],
+      "pick": [],
+      "p": 0.8962717304664526
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bhi",
+      "true": [
+        "R-ndz",
+        "R-wxs"
+      ],
+      "pick": [],
+      "p": 0.3556249090099542
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bht",
+      "true": [],
+      "pick": [
+        "R-cko"
+      ],
+      "p": 0.5289470005481339
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bjq",
+      "true": [
+        "R-jmw"
+      ],
+      "pick": [
+        "R-jmw"
+      ],
+      "p": 0.8992900048491116
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bjs",
+      "true": [
+        "R-bdvl"
+      ],
+      "pick": [],
+      "p": 0.7144860757616075
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bjv",
+      "true": [],
+      "pick": [],
+      "p": 0.9519099852822037
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bjw",
+      "true": [
+        "R-plv",
+        "R-wqr"
+      ],
+      "pick": [],
+      "p": 0.8365203759293774
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bjx",
+      "true": [
+        "R-rag"
+      ],
+      "pick": [],
+      "p": 0.6235168409416282
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bkh",
+      "true": [],
+      "pick": [],
+      "p": 0.937768511662411
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bkm",
+      "true": [],
+      "pick": [],
+      "p": 0.5991524775228637
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bkn",
+      "true": [],
+      "pick": [],
+      "p": 0.787878280298879
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-blf",
+      "true": [
+        "R-ern"
+      ],
+      "pick": [
+        "R-ern"
+      ],
+      "p": 0.9767695123935607
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-blg",
+      "true": [],
+      "pick": [
+        "R-rcm"
+      ],
+      "p": 0.8179431764118724
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bli",
+      "true": [],
+      "pick": [],
+      "p": 0.45952963836794153
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bls",
+      "true": [],
+      "pick": [],
+      "p": 0.9450071455052743
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bly",
+      "true": [],
+      "pick": [],
+      "p": 0.8540194350575316
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-blz",
+      "true": [],
+      "pick": [],
+      "p": 0.94208729787239
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bmd",
+      "true": [
+        "R-djr"
+      ],
+      "pick": [
+        "R-djr"
+      ],
+      "p": 0.9061511420259014
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bmt",
+      "true": [],
+      "pick": [],
+      "p": 0.7322993140196087
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bna",
+      "true": [],
+      "pick": [],
+      "p": 0.8975375375323019
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bnq",
+      "true": [],
+      "pick": [],
+      "p": 0.9233458575086182
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bns",
+      "true": [],
+      "pick": [],
+      "p": 0.9427842470731935
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bny",
+      "true": [],
+      "pick": [],
+      "p": 0.8848916161446775
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bof",
+      "true": [
+        "R-evb"
+      ],
+      "pick": [
+        "R-evb"
+      ],
+      "p": 0.6047381140215086
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bok",
+      "true": [
+        "R-jjh"
+      ],
+      "pick": [
+        "R-jjh"
+      ],
+      "p": 0.8053048829314838
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bps",
+      "true": [
+        "R-djf"
+      ],
+      "pick": [
+        "R-djf"
+      ],
+      "p": 0.8155093246672006
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bqa",
+      "true": [],
+      "pick": [],
+      "p": 0.8940168053078601
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bqr",
+      "true": [],
+      "pick": [],
+      "p": 0.9177345992770102
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bqv",
+      "true": [
+        "R-bfpz"
+      ],
+      "pick": [
+        "R-bfpz"
+      ],
+      "p": 0.7245850651714003
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-brb",
+      "true": [
+        "R-tpn"
+      ],
+      "pick": [],
+      "p": 0.759699937693304
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-brh",
+      "true": [],
+      "pick": [],
+      "p": 0.9483596723784753
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-brr",
+      "true": [],
+      "pick": [],
+      "p": 0.8394628959040767
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-brz",
+      "true": [
+        "R-iqf"
+      ],
+      "pick": [
+        "R-iqf"
+      ],
+      "p": 0.9617114682434629
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bsa",
+      "true": [
+        "R-bcaw",
+        "R-bfqd"
+      ],
+      "pick": [],
+      "p": 0.7283440901898385
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bse",
+      "true": [],
+      "pick": [],
+      "p": 0.858607583668142
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bsk",
+      "true": [],
+      "pick": [],
+      "p": 0.8516962320532979
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bsz",
+      "true": [],
+      "pick": [],
+      "p": 0.8114149885167542
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-btg",
+      "true": [],
+      "pick": [],
+      "p": 0.816670326446278
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-btt",
+      "true": [
+        "R-fpt"
+      ],
+      "pick": [],
+      "p": 0.549841397264022
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bui",
+      "true": [],
+      "pick": [],
+      "p": 0.9423111176171838
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-buj",
+      "true": [],
+      "pick": [],
+      "p": 0.8728065448455521
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bul",
+      "true": [
+        "R-vxw"
+      ],
+      "pick": [
+        "R-vxw"
+      ],
+      "p": 0.6000041434377865
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-buv",
+      "true": [],
+      "pick": [],
+      "p": 0.9447800628373014
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bvd",
+      "true": [
+        "R-bfn"
+      ],
+      "pick": [
+        "R-bfn"
+      ],
+      "p": 0.9341706534337008
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bvl",
+      "true": [
+        "R-bbsg"
+      ],
+      "pick": [],
+      "p": 0.7867502416834472
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bvm",
+      "true": [
+        "R-vqd"
+      ],
+      "pick": [
+        "R-vqd"
+      ],
+      "p": 0.9114124275839814
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bvq",
+      "true": [],
+      "pick": [],
+      "p": 0.9097693509593615
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bvt",
+      "true": [],
+      "pick": [
+        "R-vil"
+      ],
+      "p": 0.5336182245339992
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bwd",
+      "true": [],
+      "pick": [
+        "R-skw"
+      ],
+      "p": 0.726724113457919
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bwf",
+      "true": [],
+      "pick": [],
+      "p": 0.9559301254057152
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bwn",
+      "true": [],
+      "pick": [],
+      "p": 0.8171656752469402
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bwy",
+      "true": [
+        "R-bfhz",
+        "R-jpb"
+      ],
+      "pick": [],
+      "p": 0.4091316572876926
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bxl",
+      "true": [],
+      "pick": [],
+      "p": 0.9299712606843301
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bxp",
+      "true": [],
+      "pick": [],
+      "p": 0.9538928236290591
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bxy",
+      "true": [],
+      "pick": [],
+      "p": 0.913811313601334
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bxz",
+      "true": [],
+      "pick": [],
+      "p": 0.7362310380463685
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-byd",
+      "true": [],
+      "pick": [],
+      "p": 0.954410131623726
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-byy",
+      "true": [],
+      "pick": [],
+      "p": 0.9410155727612234
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bzk",
+      "true": [
+        "R-bfzj",
+        "R-yag"
+      ],
+      "pick": [
+        "R-yag"
+      ],
+      "p": 0.48351001559009665
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bzw",
+      "true": [],
+      "pick": [],
+      "p": 0.9328031158577353
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-bzx",
+      "true": [],
+      "pick": [],
+      "p": 0.7787708209139084
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-can",
+      "true": [
+        "R-uco"
+      ],
+      "pick": [],
+      "p": 0.858166278252693
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cap",
+      "true": [],
+      "pick": [],
+      "p": 0.8213667908281997
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-caw",
+      "true": [],
+      "pick": [],
+      "p": 0.931893866605505
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cbb",
+      "true": [],
+      "pick": [],
+      "p": 0.9573849576628835
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cbf",
+      "true": [
+        "R-bftj"
+      ],
+      "pick": [
+        "R-bftj"
+      ],
+      "p": 0.9217124730630369
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cbg",
+      "true": [
+        "R-jks"
+      ],
+      "pick": [],
+      "p": 0.7073168197101105
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cbn",
+      "true": [],
+      "pick": [],
+      "p": 0.8301395774695179
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cbr",
+      "true": [
+        "R-npl"
+      ],
+      "pick": [
+        "R-npl"
+      ],
+      "p": 0.8407856716226771
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ccc",
+      "true": [
+        "R-uae"
+      ],
+      "pick": [
+        "R-uae"
+      ],
+      "p": 0.934626310421164
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ccp",
+      "true": [
+        "R-bazc",
+        "R-dcf"
+      ],
+      "pick": [
+        "R-bazc"
+      ],
+      "p": 0.9094466219112409
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ccq",
+      "true": [],
+      "pick": [
+        "R-bdtq"
+      ],
+      "p": 0.4046946828679044
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cct",
+      "true": [],
+      "pick": [],
+      "p": 0.9444421986664263
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ccy",
+      "true": [],
+      "pick": [],
+      "p": 0.8594980983119683
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cda",
+      "true": [],
+      "pick": [],
+      "p": 0.8128235206439506
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cdv",
+      "true": [],
+      "pick": [
+        "R-myw"
+      ],
+      "p": 0.8020523850380015
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ceh",
+      "true": [
+        "R-bawx",
+        "R-hwf"
+      ],
+      "pick": [
+        "R-bawx"
+      ],
+      "p": 0.9004683851595136
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cel",
+      "true": [],
+      "pick": [],
+      "p": 0.9291071646318364
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cem",
+      "true": [],
+      "pick": [],
+      "p": 0.9607540538405144
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cex",
+      "true": [
+        "R-ihr",
+        "R-pkv"
+      ],
+      "pick": [
+        "R-ihr"
+      ],
+      "p": 0.46187418793817303
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cfe",
+      "true": [
+        "R-pka"
+      ],
+      "pick": [
+        "R-pka"
+      ],
+      "p": 0.7624537566469138
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cfi",
+      "true": [],
+      "pick": [],
+      "p": 0.9493980790343401
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cfv",
+      "true": [
+        "R-mch"
+      ],
+      "pick": [
+        "R-mch"
+      ],
+      "p": 0.5748895940035703
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cfx",
+      "true": [
+        "R-gkq"
+      ],
+      "pick": [
+        "R-gkq"
+      ],
+      "p": 0.7678163342229293
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cgh",
+      "true": [
+        "R-bera"
+      ],
+      "pick": [],
+      "p": 0.5151054142555026
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cgq",
+      "true": [
+        "R-hqc"
+      ],
+      "pick": [
+        "R-hqc"
+      ],
+      "p": 0.9425377691203664
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-chi",
+      "true": [],
+      "pick": [],
+      "p": 0.8885649666333207
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-chp",
+      "true": [],
+      "pick": [],
+      "p": 0.9421591740568989
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-chu",
+      "true": [],
+      "pick": [],
+      "p": 0.8640761574879666
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-chy",
+      "true": [],
+      "pick": [],
+      "p": 0.8740595176461499
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-chz",
+      "true": [],
+      "pick": [],
+      "p": 0.9432281579396561
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cim",
+      "true": [
+        "R-oyu"
+      ],
+      "pick": [
+        "R-oyu"
+      ],
+      "p": 0.7436347117279969
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cin",
+      "true": [],
+      "pick": [],
+      "p": 0.9115676968656268
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cir",
+      "true": [],
+      "pick": [],
+      "p": 0.9490647347220452
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cis",
+      "true": [],
+      "pick": [],
+      "p": 0.7907482936991633
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cjc",
+      "true": [
+        "R-swj"
+      ],
+      "pick": [
+        "R-swj"
+      ],
+      "p": 0.7528900170301931
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cje",
+      "true": [],
+      "pick": [],
+      "p": 0.8553844942182502
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cjf",
+      "true": [
+        "R-s"
+      ],
+      "pick": [],
+      "p": 0.6191686209777768
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cjq",
+      "true": [
+        "R-yzk",
+        "R-zmy"
+      ],
+      "pick": [],
+      "p": 0.5701961754054213
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cjr",
+      "true": [],
+      "pick": [],
+      "p": 0.6476939481395153
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ckn",
+      "true": [],
+      "pick": [
+        "R-eck"
+      ],
+      "p": 0.8487645431841262
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ckv",
+      "true": [],
+      "pick": [],
+      "p": 0.9456474528375476
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-clc",
+      "true": [],
+      "pick": [],
+      "p": 0.8375692783064629
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cld",
+      "true": [],
+      "pick": [],
+      "p": 0.8411921410379447
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-clm",
+      "true": [],
+      "pick": [],
+      "p": 0.9263632500863386
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-clq",
+      "true": [
+        "R-jzv"
+      ],
+      "pick": [],
+      "p": 0.868617091916534
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-clu",
+      "true": [
+        "R-vfh"
+      ],
+      "pick": [
+        "R-vfh"
+      ],
+      "p": 0.9360858861077322
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-clw",
+      "true": [
+        "R-hew",
+        "R-hmm",
+        "R-uop"
+      ],
+      "pick": [],
+      "p": 0.45054394073895443
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cmv",
+      "true": [],
+      "pick": [
+        "R-zie"
+      ],
+      "p": 0.8568905175268915
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cnv",
+      "true": [],
+      "pick": [],
+      "p": 0.9526412108994446
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cnx",
+      "true": [],
+      "pick": [],
+      "p": 0.9335084485320843
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cob",
+      "true": [
+        "R-lwm"
+      ],
+      "pick": [
+        "R-lwm"
+      ],
+      "p": 0.925719897424146
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cog",
+      "true": [],
+      "pick": [],
+      "p": 0.8965155248791498
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-col",
+      "true": [
+        "R-cti",
+        "R-ffp"
+      ],
+      "pick": [
+        "R-ffp"
+      ],
+      "p": 0.8772506046743854
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-coo",
+      "true": [],
+      "pick": [],
+      "p": 0.8274857323235413
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-coy",
+      "true": [],
+      "pick": [
+        "R-bfq"
+      ],
+      "p": 0.8926526488319253
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cpa",
+      "true": [],
+      "pick": [],
+      "p": 0.9151739521194592
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cpo",
+      "true": [
+        "R-oex"
+      ],
+      "pick": [],
+      "p": 0.4970733258658818
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cpr",
+      "true": [],
+      "pick": [],
+      "p": 0.9604860540487365
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cqc",
+      "true": [
+        "R-bdwb"
+      ],
+      "pick": [],
+      "p": 0.6292422112439043
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cqd",
+      "true": [],
+      "pick": [],
+      "p": 0.9544592362179675
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cqi",
+      "true": [],
+      "pick": [],
+      "p": 0.8987803323860704
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-crg",
+      "true": [],
+      "pick": [],
+      "p": 0.931297301739193
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-crr",
+      "true": [],
+      "pick": [],
+      "p": 0.9406800916608642
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-csb",
+      "true": [],
+      "pick": [],
+      "p": 0.8981969545354138
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-csd",
+      "true": [],
+      "pick": [],
+      "p": 0.9395452791319393
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ctg",
+      "true": [],
+      "pick": [],
+      "p": 0.9413154805000508
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cto",
+      "true": [],
+      "pick": [],
+      "p": 0.9206492113452368
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ctw",
+      "true": [],
+      "pick": [],
+      "p": 0.8332066292891125
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cui",
+      "true": [],
+      "pick": [],
+      "p": 0.8521210412664172
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cun",
+      "true": [],
+      "pick": [],
+      "p": 0.8459330106842545
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cuy",
+      "true": [],
+      "pick": [],
+      "p": 0.9491069448916053
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cvg",
+      "true": [],
+      "pick": [],
+      "p": 0.8775158738174074
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cvi",
+      "true": [],
+      "pick": [],
+      "p": 0.8881067034683222
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cvq",
+      "true": [
+        "R-qvn"
+      ],
+      "pick": [
+        "R-qvn"
+      ],
+      "p": 0.9527004375881376
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cvu",
+      "true": [
+        "R-ncl"
+      ],
+      "pick": [
+        "R-ncl"
+      ],
+      "p": 0.9693173863942921
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cvv",
+      "true": [],
+      "pick": [
+        "R-bank"
+      ],
+      "p": 0.7766775893766527
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cwb",
+      "true": [],
+      "pick": [],
+      "p": 0.9563023571319872
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cwe",
+      "true": [],
+      "pick": [],
+      "p": 0.9258797623741966
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cwl",
+      "true": [],
+      "pick": [],
+      "p": 0.9436144266164941
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cwq",
+      "true": [],
+      "pick": [],
+      "p": 0.9016998964875577
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cwr",
+      "true": [],
+      "pick": [],
+      "p": 0.9383941050496867
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cws",
+      "true": [
+        "R-bdwv",
+        "R-tfs"
+      ],
+      "pick": [
+        "R-tfs"
+      ],
+      "p": 0.6196924261620456
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cwx",
+      "true": [],
+      "pick": [],
+      "p": 0.8623849686937552
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cxj",
+      "true": [],
+      "pick": [],
+      "p": 0.814974985212488
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cxy",
+      "true": [],
+      "pick": [],
+      "p": 0.9267548029356336
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cya",
+      "true": [],
+      "pick": [],
+      "p": 0.854386295734597
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cye",
+      "true": [],
+      "pick": [],
+      "p": 0.8858090517047553
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-cyw",
+      "true": [
+        "R-bfvj"
+      ],
+      "pick": [
+        "R-bfvj"
+      ],
+      "p": 0.9660040059550229
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-czm",
+      "true": [
+        "R-lsz"
+      ],
+      "pick": [
+        "R-lsz"
+      ],
+      "p": 0.9418962222246466
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-czn",
+      "true": [],
+      "pick": [],
+      "p": 0.9532800055871414
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-czo",
+      "true": [],
+      "pick": [
+        "R-bgt"
+      ],
+      "p": 0.8186820815052737
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dad",
+      "true": [
+        "R-mwi"
+      ],
+      "pick": [
+        "R-mwi"
+      ],
+      "p": 0.8920673884744807
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dal",
+      "true": [
+        "R-szu"
+      ],
+      "pick": [
+        "R-szu"
+      ],
+      "p": 0.8573674254773886
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dav",
+      "true": [],
+      "pick": [],
+      "p": 0.953777454979938
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-daz",
+      "true": [],
+      "pick": [],
+      "p": 0.7672315021607469
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dbi",
+      "true": [],
+      "pick": [],
+      "p": 0.7937320627796468
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dbm",
+      "true": [
+        "R-ufn"
+      ],
+      "pick": [
+        "R-ufn"
+      ],
+      "p": 0.7205680135192888
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dbn",
+      "true": [
+        "R-zko"
+      ],
+      "pick": [
+        "R-zko"
+      ],
+      "p": 0.4854406517403375
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dbs",
+      "true": [],
+      "pick": [],
+      "p": 0.8716658910426573
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dcf",
+      "true": [],
+      "pick": [],
+      "p": 0.9433377171117998
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dcj",
+      "true": [],
+      "pick": [],
+      "p": 0.9113897499425778
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ddk",
+      "true": [],
+      "pick": [],
+      "p": 0.9486903517575561
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-ddy",
+      "true": [],
+      "pick": [],
+      "p": 0.670340402432046
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dek",
+      "true": [],
+      "pick": [],
+      "p": 0.9378695793736035
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dep",
+      "true": [],
+      "pick": [],
+      "p": 0.912697131799355
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dgg",
+      "true": [],
+      "pick": [],
+      "p": 0.8971997933707634
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dgn",
+      "true": [
+        "R-barc"
+      ],
+      "pick": [
+        "R-iyg"
+      ],
+      "p": 0.8573530683607383
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dha",
+      "true": [],
+      "pick": [],
+      "p": 0.949300277860295
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dhb",
+      "true": [],
+      "pick": [],
+      "p": 0.8811610960882021
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dhc",
+      "true": [],
+      "pick": [],
+      "p": 0.9591443257562231
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dhq",
+      "true": [
+        "R-qzc"
+      ],
+      "pick": [
+        "R-qzc"
+      ],
+      "p": 0.8949442951322002
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dhv",
+      "true": [],
+      "pick": [],
+      "p": 0.9231149794632154
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dia",
+      "true": [
+        "R-lbz"
+      ],
+      "pick": [
+        "R-lbz"
+      ],
+      "p": 0.9208977579230484
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dig",
+      "true": [],
+      "pick": [],
+      "p": 0.9168810465475595
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dih",
+      "true": [
+        "R-fso"
+      ],
+      "pick": [
+        "R-fso"
+      ],
+      "p": 0.9378680437682669
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dil",
+      "true": [
+        "R-gmd"
+      ],
+      "pick": [
+        "R-gmd"
+      ],
+      "p": 0.9025083611693493
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dim",
+      "true": [
+        "R-wil"
+      ],
+      "pick": [
+        "R-wil"
+      ],
+      "p": 0.9645961051119093
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-diu",
+      "true": [],
+      "pick": [],
+      "p": 0.9440923107731464
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dje",
+      "true": [],
+      "pick": [],
+      "p": 0.957653317932967
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-djg",
+      "true": [],
+      "pick": [],
+      "p": 0.922041153842
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dlf",
+      "true": [
+        "R-snj"
+      ],
+      "pick": [
+        "R-snj"
+      ],
+      "p": 0.903399298598877
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dlg",
+      "true": [],
+      "pick": [],
+      "p": 0.6075729950714501
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dlh",
+      "true": [
+        "R-uus",
+        "R-xf"
+      ],
+      "pick": [
+        "R-xf"
+      ],
+      "p": 0.956794231716273
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dmd",
+      "true": [],
+      "pick": [],
+      "p": 0.895291929637973
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dmf",
+      "true": [],
+      "pick": [],
+      "p": 0.8774336255854697
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dml",
+      "true": [],
+      "pick": [],
+      "p": 0.849945774617403
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dna",
+      "true": [],
+      "pick": [],
+      "p": 0.9195043924682453
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dns",
+      "true": [],
+      "pick": [],
+      "p": 0.8154893759402159
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dog",
+      "true": [],
+      "pick": [],
+      "p": 0.9225950313277689
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dol",
+      "true": [],
+      "pick": [],
+      "p": 0.6083456643515968
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dop",
+      "true": [
+        "R-iyc"
+      ],
+      "pick": [
+        "R-iyc"
+      ],
+      "p": 0.7842857342249393
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dpa",
+      "true": [
+        "R-bfxn"
+      ],
+      "pick": [],
+      "p": 0.5361310418471065
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dpp",
+      "true": [],
+      "pick": [],
+      "p": 0.9221190099662053
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dpx",
+      "true": [],
+      "pick": [],
+      "p": 0.8915699550383727
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dpy",
+      "true": [],
+      "pick": [],
+      "p": 0.738204780503522
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dqf",
+      "true": [],
+      "pick": [],
+      "p": 0.9547123707813869
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dqp",
+      "true": [],
+      "pick": [],
+      "p": 0.8494707795083953
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dqv",
+      "true": [
+        "R-zth"
+      ],
+      "pick": [
+        "R-zth"
+      ],
+      "p": 0.6688990372926439
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dqw",
+      "true": [
+        "R-bbbi"
+      ],
+      "pick": [],
+      "p": 0.6760803662773218
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dre",
+      "true": [],
+      "pick": [],
+      "p": 0.948331241072006
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-drh",
+      "true": [
+        "R-gud",
+        "R-tji",
+        "R-ybs"
+      ],
+      "pick": [
+        "R-tji"
+      ],
+      "p": 0.3901672924158755
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dri",
+      "true": [],
+      "pick": [],
+      "p": 0.9465315681548355
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-drk",
+      "true": [
+        "R-wlh"
+      ],
+      "pick": [
+        "R-fst"
+      ],
+      "p": 0.44436797397525574
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-drt",
+      "true": [
+        "R-ija"
+      ],
+      "pick": [],
+      "p": 0.5166869995683265
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dso",
+      "true": [
+        "R-bbgt"
+      ],
+      "pick": [
+        "R-bbgt"
+      ],
+      "p": 0.9471692478569648
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dsz",
+      "true": [],
+      "pick": [],
+      "p": 0.8691109900854656
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dtb",
+      "true": [
+        "R-lcu"
+      ],
+      "pick": [
+        "R-yqp"
+      ],
+      "p": 0.5408260612691214
+    },
+    {
+      "case": "deepmatcher-walmart-amazon",
+      "id": "L-dtz",
+      "true": [],
+      "pick": [
+        "R-iii"
+      ],
+      "p": 0.5953603922146073
+    }
+  ]
+}

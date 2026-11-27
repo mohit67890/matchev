@@ -1,0 +1,2704 @@
+{
+  "config": {
+    "chooser": "rules",
+    "dataset": "gleif-duplicates",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": null,
+    "commit": "0d82f3e-dirty"
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 165,
+    "shortlist_recall": 0.9636,
+    "accuracy": 0.8,
+    "accuracy_with_match": 0.6424,
+    "accuracy_no_match": 0.9926,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_matched_records": 0.0
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.4303,
+        "precision": 0.9577
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.1023,
+    "seconds_per_question": 0.029
+  },
+  "questions": [
+    {
+      "case": "gleif-duplicates",
+      "id": "E-i",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-v",
+      "true": [
+        "E-iqr"
+      ],
+      "pick": [
+        "E-iqr"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bk",
+      "true": [
+        "E-dac"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dz",
+      "true": [
+        "E-olb"
+      ],
+      "pick": [
+        "E-olb"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ev",
+      "true": [
+        "E-euc"
+      ],
+      "pick": [
+        "E-euc"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fh",
+      "true": [
+        "E-pcj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fl",
+      "true": [
+        "E-dhn"
+      ],
+      "pick": [
+        "E-dhn",
+        "E-ksq"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kj",
+      "true": [
+        "E-mry"
+      ],
+      "pick": [
+        "E-mry"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lo",
+      "true": [
+        "E-exo"
+      ],
+      "pick": [
+        "E-exo"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mr",
+      "true": [
+        "E-bdn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ol",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ov",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-sl",
+      "true": [
+        "E-mpw"
+      ],
+      "pick": [
+        "E-mpw"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-tw",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-vl",
+      "true": [
+        "E-ghg"
+      ],
+      "pick": [
+        "E-ghg"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-xj",
+      "true": [
+        "E-mzl"
+      ],
+      "pick": [
+        "E-mzl"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-xx",
+      "true": [
+        "E-jqi"
+      ],
+      "pick": [
+        "E-jqi"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-baf",
+      "true": [
+        "E-dcs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bav",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bch",
+      "true": [
+        "E-hhv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bfi",
+      "true": [
+        "E-fwm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bjt",
+      "true": [
+        "E-ojy"
+      ],
+      "pick": [
+        "E-ojy"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bkn",
+      "true": [
+        "E-frf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bkp",
+      "true": [
+        "E-nfv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bld",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-blq",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bmu",
+      "true": [
+        "E-obu"
+      ],
+      "pick": [
+        "E-obu"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-brg",
+      "true": [
+        "E-ign"
+      ],
+      "pick": [
+        "E-ign"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-brw",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bue",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bug",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bvh",
+      "true": [
+        "E-igi"
+      ],
+      "pick": [
+        "E-igi"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bwa",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-byi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-bzy",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cam",
+      "true": [
+        "E-mfu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cat",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ccr",
+      "true": [
+        "E-ht"
+      ],
+      "pick": [
+        "E-ht"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ccy",
+      "true": [
+        "E-doq"
+      ],
+      "pick": [
+        "E-doq"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cdn",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cem",
+      "true": [
+        "E-mzt"
+      ],
+      "pick": [
+        "E-mzt"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cfq",
+      "true": [
+        "E-bgz"
+      ],
+      "pick": [
+        "E-bgz"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cgf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ckr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cln",
+      "true": [
+        "E-mvr"
+      ],
+      "pick": [
+        "E-mvr"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cpr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cpx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cqk",
+      "true": [
+        "E-mtr"
+      ],
+      "pick": [
+        "E-mtr"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cqm",
+      "true": [
+        "E-ftb"
+      ],
+      "pick": [
+        "E-ftb"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cqp",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-csf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cug",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cus",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cvi",
+      "true": [
+        "E-iei"
+      ],
+      "pick": [
+        "E-iei"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cvr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cvx",
+      "true": [
+        "E-xw"
+      ],
+      "pick": [
+        "E-xw"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cwr",
+      "true": [
+        "E-hqm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-cyy",
+      "true": [
+        "E-ols"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-czz",
+      "true": [
+        "E-khq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dbl",
+      "true": [
+        "E-jke"
+      ],
+      "pick": [
+        "E-jke"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dbm",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dfg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dge",
+      "true": [
+        "E-krf"
+      ],
+      "pick": [
+        "E-krf"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dgw",
+      "true": [
+        "E-men"
+      ],
+      "pick": [
+        "E-men"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dhb",
+      "true": [
+        "E-cox"
+      ],
+      "pick": [
+        "E-cox"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dhg",
+      "true": [
+        "E-bbw"
+      ],
+      "pick": [
+        "E-bbw"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dhi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-djh",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dmi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dml",
+      "true": [
+        "E-hgw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dpr",
+      "true": [
+        "E-dmw"
+      ],
+      "pick": [
+        "E-dmw"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dpy",
+      "true": [
+        "E-opr"
+      ],
+      "pick": [
+        "E-opr"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dqj",
+      "true": [
+        "E-egz"
+      ],
+      "pick": [
+        "E-egz"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-drr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dws",
+      "true": [
+        "E-bft"
+      ],
+      "pick": [
+        "E-bft"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-dzn",
+      "true": [
+        "E-jph"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ebq",
+      "true": [
+        "E-fmb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-eho",
+      "true": [
+        "E-ioa"
+      ],
+      "pick": [
+        "E-ioa"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-eky",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-elx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-enr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-eoh",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-evj",
+      "true": [
+        "E-nff"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-evm",
+      "true": [
+        "E-ojh"
+      ],
+      "pick": [
+        "E-ojh"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ezv",
+      "true": [
+        "E-eng"
+      ],
+      "pick": [
+        "E-eng"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fcd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fdi",
+      "true": [
+        "E-bqk"
+      ],
+      "pick": [
+        "E-bqk"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fez",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fmn",
+      "true": [
+        "E-jgt"
+      ],
+      "pick": [
+        "E-jgt"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fmu",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fnh",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fnn",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fnp",
+      "true": [
+        "E-pbb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fpy",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fqc",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fsx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ftb",
+      "true": [
+        "E-cqm"
+      ],
+      "pick": [
+        "E-cqm"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ftj",
+      "true": [
+        "E-hlb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fuu",
+      "true": [
+        "E-bgq"
+      ],
+      "pick": [
+        "E-bgq"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fvs",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fvx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fwn",
+      "true": [
+        "E-gwz"
+      ],
+      "pick": [
+        "E-gwz"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-fza",
+      "true": [
+        "E-had"
+      ],
+      "pick": [
+        "E-had"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gac",
+      "true": [
+        "E-nys",
+        "E-pbn"
+      ],
+      "pick": [
+        "E-pbn"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gcn",
+      "true": [
+        "E-gpz"
+      ],
+      "pick": [
+        "E-gpz"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gdt",
+      "true": [
+        "E-jew"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gew",
+      "true": [
+        "E-pch"
+      ],
+      "pick": [
+        "E-pch"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gfq",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gkv",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gmc",
+      "true": [
+        "E-jit"
+      ],
+      "pick": [
+        "E-jit"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gos",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gpi",
+      "true": [
+        "E-gse"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gqg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gss",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gtx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gud",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gvo",
+      "true": [
+        "E-pyb"
+      ],
+      "pick": [
+        "E-pyb"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gxx",
+      "true": [
+        "E-ntw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-gyz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hba",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hdi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hdm",
+      "true": [
+        "E-bku"
+      ],
+      "pick": [
+        "E-bku"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hdu",
+      "true": [
+        "E-mbl"
+      ],
+      "pick": [
+        "E-mbl"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hfg",
+      "true": [
+        "E-iqy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hgo",
+      "true": [
+        "E-kto"
+      ],
+      "pick": [
+        "E-kto"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hhu",
+      "true": [
+        "E-hkx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hhz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-him",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hiz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hkn",
+      "true": [
+        "E-lqh"
+      ],
+      "pick": [
+        "E-lqh"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hku",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hkw",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hnv",
+      "true": [
+        "E-guo"
+      ],
+      "pick": [
+        "E-guo"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hpv",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hql",
+      "true": [
+        "E-vy"
+      ],
+      "pick": [
+        "E-vy"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hru",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hvs",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hxo",
+      "true": [
+        "E-ehk"
+      ],
+      "pick": [
+        "E-ehk"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hzm",
+      "true": [
+        "E-eox"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-hzp",
+      "true": [
+        "E-cke"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-icd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ick",
+      "true": [
+        "E-fso"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ieg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ieu",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ifb",
+      "true": [
+        "E-fgw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-igd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-igq",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-iij",
+      "true": [
+        "E-cxp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ikk",
+      "true": [
+        "E-qpd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ikm",
+      "true": [
+        "E-ovh"
+      ],
+      "pick": [
+        "E-ovh"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ila",
+      "true": [
+        "E-qjm"
+      ],
+      "pick": [
+        "E-qjm"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ilu",
+      "true": [
+        "E-kks"
+      ],
+      "pick": [
+        "E-kks"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-imb",
+      "true": [
+        "E-mzz"
+      ],
+      "pick": [
+        "E-mzz"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-iph",
+      "true": [
+        "E-col"
+      ],
+      "pick": [
+        "E-col"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ird",
+      "true": [
+        "E-jpl"
+      ],
+      "pick": [
+        "E-jpl"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-irt",
+      "true": [
+        "E-mrv"
+      ],
+      "pick": [
+        "E-mrv"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-irw",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-itq",
+      "true": [
+        "E-ftl"
+      ],
+      "pick": [
+        "E-ftl"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-iuq",
+      "true": [
+        "E-nvo"
+      ],
+      "pick": [
+        "E-nvo"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ivi",
+      "true": [
+        "E-nda"
+      ],
+      "pick": [
+        "E-nda"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ixh",
+      "true": [
+        "E-hrx"
+      ],
+      "pick": [
+        "E-hrx"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ixq",
+      "true": [
+        "E-kxx"
+      ],
+      "pick": [
+        "E-kxx"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-izf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jdj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jei",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jfc",
+      "true": [
+        "E-edk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jfu",
+      "true": [
+        "E-boz"
+      ],
+      "pick": [
+        "E-boz"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jfx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jhw",
+      "true": [
+        "E-ppk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jit",
+      "true": [
+        "E-gmc"
+      ],
+      "pick": [
+        "E-gmc"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jiv",
+      "true": [
+        "E-jra"
+      ],
+      "pick": [
+        "E-jra"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jkj",
+      "true": [
+        "E-jin"
+      ],
+      "pick": [
+        "E-jin"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jkk",
+      "true": [
+        "E-lup"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jks",
+      "true": [
+        "E-dpl"
+      ],
+      "pick": [
+        "E-dpl"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jkw",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jmm",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jmq",
+      "true": [
+        "E-luv"
+      ],
+      "pick": [
+        "E-luv"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jqa",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jri",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jsn",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jtw",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jup",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jve",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jvk",
+      "true": [
+        "E-maq"
+      ],
+      "pick": [
+        "E-maq"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-jzj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kdj",
+      "true": [
+        "E-dpz"
+      ],
+      "pick": [
+        "E-dpz"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kdo",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kfv",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-khv",
+      "true": [
+        "E-mfc"
+      ],
+      "pick": [
+        "E-mfc"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kkg",
+      "true": [
+        "E-lyw"
+      ],
+      "pick": [
+        "E-lyw"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kks",
+      "true": [
+        "E-ilu"
+      ],
+      "pick": [
+        "E-ilu"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kmi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kng",
+      "true": [
+        "E-hrw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kra",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ksq",
+      "true": [],
+      "pick": [
+        "E-dhn",
+        "E-fl"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kuf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kuo",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-kyz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-laf",
+      "true": [
+        "E-eze"
+      ],
+      "pick": [
+        "E-eze"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lbm",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ldj",
+      "true": [
+        "E-ozb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lec",
+      "true": [
+        "E-pxi"
+      ],
+      "pick": [
+        "E-pxi"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lft",
+      "true": [
+        "E-nml"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lhi",
+      "true": [
+        "E-ftr"
+      ],
+      "pick": [
+        "E-ftr"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lin",
+      "true": [
+        "E-qqi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ljc",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ljj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lkh",
+      "true": [
+        "E-otn"
+      ],
+      "pick": [
+        "E-otn"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lkq",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-llt",
+      "true": [
+        "E-ghn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lmp",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lmq",
+      "true": [
+        "E-dst"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lmu",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lnp",
+      "true": [
+        "E-grz"
+      ],
+      "pick": [
+        "E-grz"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lpk",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lru",
+      "true": [
+        "E-jog"
+      ],
+      "pick": [
+        "E-jog"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lsb",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lsr",
+      "true": [
+        "E-exi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lvl",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lxy",
+      "true": [
+        "E-bvm"
+      ],
+      "pick": [
+        "E-bvm"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lxz",
+      "true": [
+        "E-vn"
+      ],
+      "pick": [
+        "E-puq"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lyc",
+      "true": [
+        "E-ntj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-lye",
+      "true": [
+        "E-qft"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-man",
+      "true": [
+        "E-nla"
+      ],
+      "pick": [
+        "E-nla"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mbu",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mdg",
+      "true": [
+        "E-cxn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mdw",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mfg",
+      "true": [
+        "E-jqx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mfz",
+      "true": [
+        "E-pjo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mga",
+      "true": [
+        "E-dwa"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mgv",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-miu",
+      "true": [
+        "E-mwc"
+      ],
+      "pick": [
+        "E-mwc"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mjm",
+      "true": [
+        "E-jjr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mps",
+      "true": [
+        "E-lax"
+      ],
+      "pick": [
+        "E-lax"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-mro",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-myz",
+      "true": [
+        "E-fqy"
+      ],
+      "pick": [
+        "E-fqy"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nac",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ncc",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ncf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nci",
+      "true": [
+        "E-faq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nfh",
+      "true": [
+        "E-nmf"
+      ],
+      "pick": [
+        "E-nmf"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nfj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nga",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nhd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nhv",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nhx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-njd",
+      "true": [
+        "E-hh"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nkq",
+      "true": [
+        "E-jdk"
+      ],
+      "pick": [
+        "E-jdk"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nla",
+      "true": [
+        "E-man"
+      ],
+      "pick": [
+        "E-man"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ntd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nwo",
+      "true": [
+        "E-ojv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nwu",
+      "true": [
+        "E-dsv"
+      ],
+      "pick": [
+        "E-dsv"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-nxt",
+      "true": [
+        "E-gyy"
+      ],
+      "pick": [
+        "E-gyy"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-oaa",
+      "true": [
+        "E-dok"
+      ],
+      "pick": [
+        "E-dok"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ocv",
+      "true": [
+        "E-bze"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-oey",
+      "true": [
+        "E-fuq"
+      ],
+      "pick": [
+        "E-fuq"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ofs",
+      "true": [
+        "E-dpn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-oid",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-okj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-olp",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ols",
+      "true": [
+        "E-cyy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ooj",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-opi",
+      "true": [
+        "E-ptv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-opm",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-oqt",
+      "true": [
+        "E-ksp"
+      ],
+      "pick": [
+        "E-ksp"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ord",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-orr",
+      "true": [
+        "E-pgw"
+      ],
+      "pick": [
+        "E-pgw"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ota",
+      "true": [
+        "E-lzu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-owg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-oxy",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-oyh",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pbx",
+      "true": [
+        "E-quc"
+      ],
+      "pick": [
+        "E-quc"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pdj",
+      "true": [
+        "E-ng"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pjg",
+      "true": [
+        "E-bnq"
+      ],
+      "pick": [
+        "E-bnq"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pkk",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-plr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ply",
+      "true": [
+        "E-kaz"
+      ],
+      "pick": [
+        "E-kaz"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-ppf",
+      "true": [
+        "E-ffd"
+      ],
+      "pick": [
+        "E-ffd"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pqr",
+      "true": [
+        "E-hwu",
+        "E-ir",
+        "E-iye"
+      ],
+      "pick": [
+        "E-iye"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pqt",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pui",
+      "true": [
+        "E-kmy"
+      ],
+      "pick": [
+        "E-kmy"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pyp",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-pyu",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qdn",
+      "true": [
+        "E-edc"
+      ],
+      "pick": [
+        "E-edc"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qgp",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qgs",
+      "true": [
+        "E-ocj"
+      ],
+      "pick": [
+        "E-jho",
+        "E-ocj"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qjr",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qkk",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qmj",
+      "true": [
+        "E-dfl"
+      ],
+      "pick": [
+        "E-dfl"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qnf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qpb",
+      "true": [
+        "E-dka"
+      ],
+      "pick": [
+        "E-dka"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qre",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qrg",
+      "true": [
+        "E-pid"
+      ],
+      "pick": [
+        "E-pid"
+      ],
+      "p": 0.7
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qrx",
+      "true": [
+        "E-cdv"
+      ],
+      "pick": [
+        "E-cdv"
+      ],
+      "p": 0.95
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qsq",
+      "true": [
+        "E-qsc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qtd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "gleif-duplicates",
+      "id": "E-qti",
+      "true": [],
+      "pick": [],
+      "p": null
+    }
+  ]
+}

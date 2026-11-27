@@ -1,0 +1,2751 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "wdc-shoes",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "77fd3d7-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "torch",
+    "adapter": "/workspace/out/train/best",
+    "temperature": 1.3133,
+    "rotations": 1,
+    "tokens_per_question": 2236
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 200,
+    "shortlist_recall": 0.78,
+    "accuracy": 0.3133,
+    "accuracy_with_match": 0.1,
+    "accuracy_no_match": 0.74,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.7035275833875897,
+      "share_of_matched_records": 0.005
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.0,
+        "precision": null
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.2273,
+    "seconds_per_question": 0.183
+  },
+  "questions": [
+    {
+      "case": "wdc-shoes",
+      "id": "L-a",
+      "true": [],
+      "pick": [],
+      "p": 0.5256118176067831
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-b",
+      "true": [
+        "R-bdy",
+        "R-sq"
+      ],
+      "pick": [
+        "R-sq"
+      ],
+      "p": 0.401342897382847
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-c",
+      "true": [
+        "R-hq"
+      ],
+      "pick": [],
+      "p": 0.7824151318924821
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-e",
+      "true": [],
+      "pick": [],
+      "p": 0.5592244395034311
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-f",
+      "true": [],
+      "pick": [
+        "R-gl"
+      ],
+      "p": 0.3888564864374893
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-g",
+      "true": [
+        "R-bhb"
+      ],
+      "pick": [],
+      "p": 0.8780306166771413
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-h",
+      "true": [
+        "R-bfb"
+      ],
+      "pick": [],
+      "p": 0.6487703272671086
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-i",
+      "true": [
+        "R-bbx"
+      ],
+      "pick": [],
+      "p": 0.6954441075348748
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-j",
+      "true": [
+        "R-wa"
+      ],
+      "pick": [
+        "R-zf"
+      ],
+      "p": 0.46120715839123516
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-k",
+      "true": [
+        "R-bhe"
+      ],
+      "pick": [],
+      "p": 0.9337470443986845
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-l",
+      "true": [],
+      "pick": [],
+      "p": 0.4787280588036095
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-m",
+      "true": [
+        "R-ik"
+      ],
+      "pick": [],
+      "p": 0.5326420034353323
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-o",
+      "true": [
+        "R-pv"
+      ],
+      "pick": [
+        "R-pv"
+      ],
+      "p": 0.5517848384489541
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-p",
+      "true": [
+        "R-fq"
+      ],
+      "pick": [],
+      "p": 0.8767316991500781
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-r",
+      "true": [
+        "R-bah",
+        "R-bax"
+      ],
+      "pick": [],
+      "p": 0.4942098368596772
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-s",
+      "true": [
+        "R-biq",
+        "R-jj"
+      ],
+      "pick": [
+        "R-bba"
+      ],
+      "p": 0.29097899460069465
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-t",
+      "true": [
+        "R-eu"
+      ],
+      "pick": [
+        "R-bhb"
+      ],
+      "p": 0.25659145312695397
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-v",
+      "true": [
+        "R-xn"
+      ],
+      "pick": [],
+      "p": 0.7399418941131418
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-w",
+      "true": [
+        "R-bej"
+      ],
+      "pick": [],
+      "p": 0.7738769391516273
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-z",
+      "true": [],
+      "pick": [],
+      "p": 0.5797963970803075
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bb",
+      "true": [
+        "R-fh"
+      ],
+      "pick": [],
+      "p": 0.29674222022038166
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bd",
+      "true": [
+        "R-mm"
+      ],
+      "pick": [],
+      "p": 0.37514168866032555
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-be",
+      "true": [],
+      "pick": [
+        "R-bdo"
+      ],
+      "p": 0.5344456601577444
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bf",
+      "true": [
+        "R-bhq"
+      ],
+      "pick": [
+        "R-pp"
+      ],
+      "p": 0.40534852876237
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bi",
+      "true": [
+        "R-om"
+      ],
+      "pick": [
+        "R-om"
+      ],
+      "p": 0.35319279311858165
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bj",
+      "true": [
+        "R-bdq"
+      ],
+      "pick": [],
+      "p": 0.5274699891205418
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bk",
+      "true": [
+        "R-jr",
+        "R-lu"
+      ],
+      "pick": [],
+      "p": 0.6263140963311628
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bl",
+      "true": [
+        "R-zq"
+      ],
+      "pick": [],
+      "p": 0.4425397633193923
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bm",
+      "true": [],
+      "pick": [
+        "R-xs"
+      ],
+      "p": 0.48460655160273564
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bn",
+      "true": [
+        "R-ov"
+      ],
+      "pick": [],
+      "p": 0.504464632777841
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bo",
+      "true": [],
+      "pick": [],
+      "p": 0.8311301978291941
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bp",
+      "true": [],
+      "pick": [],
+      "p": 0.5499744669318379
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bq",
+      "true": [],
+      "pick": [],
+      "p": 0.8123465435718168
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-br",
+      "true": [
+        "R-fl",
+        "R-ge"
+      ],
+      "pick": [],
+      "p": 0.5172356807668551
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bs",
+      "true": [
+        "R-pb"
+      ],
+      "pick": [],
+      "p": 0.5907593162453774
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bt",
+      "true": [
+        "R-bbc"
+      ],
+      "pick": [],
+      "p": 0.5225519695703912
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bu",
+      "true": [
+        "R-co"
+      ],
+      "pick": [],
+      "p": 0.6097188956888953
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bv",
+      "true": [
+        "R-gg",
+        "R-mp"
+      ],
+      "pick": [],
+      "p": 0.43283198463535516
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bw",
+      "true": [
+        "R-mo"
+      ],
+      "pick": [],
+      "p": 0.43344138329465504
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bx",
+      "true": [
+        "R-eb"
+      ],
+      "pick": [
+        "R-vb"
+      ],
+      "p": 0.5783215480104557
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-by",
+      "true": [
+        "R-qg"
+      ],
+      "pick": [
+        "R-hw"
+      ],
+      "p": 0.36445252008211454
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-bz",
+      "true": [
+        "R-bfx"
+      ],
+      "pick": [],
+      "p": 0.663400670256244
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cb",
+      "true": [],
+      "pick": [],
+      "p": 0.4311279103700492
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cc",
+      "true": [],
+      "pick": [],
+      "p": 0.5485118546987716
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cd",
+      "true": [],
+      "pick": [
+        "R-bij"
+      ],
+      "p": 0.2844474793233458
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cf",
+      "true": [
+        "R-bca",
+        "R-hh"
+      ],
+      "pick": [],
+      "p": 0.5045299618405403
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cg",
+      "true": [
+        "R-rg"
+      ],
+      "pick": [],
+      "p": 0.4798846378288172
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ch",
+      "true": [
+        "R-bin"
+      ],
+      "pick": [],
+      "p": 0.7537141694672197
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ci",
+      "true": [],
+      "pick": [],
+      "p": 0.6305219961263575
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cj",
+      "true": [
+        "R-cg"
+      ],
+      "pick": [],
+      "p": 0.6079683312235237
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ck",
+      "true": [],
+      "pick": [],
+      "p": 0.367537899137054
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cl",
+      "true": [],
+      "pick": [],
+      "p": 0.41396493221829617
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cm",
+      "true": [
+        "R-qv",
+        "R-uw"
+      ],
+      "pick": [],
+      "p": 0.32915502180882283
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cn",
+      "true": [],
+      "pick": [
+        "R-ur"
+      ],
+      "p": 0.5030925528705537
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cp",
+      "true": [
+        "R-iz",
+        "R-kp"
+      ],
+      "pick": [],
+      "p": 0.34287025859332965
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cq",
+      "true": [
+        "R-ob",
+        "R-zg"
+      ],
+      "pick": [
+        "R-zg"
+      ],
+      "p": 0.36755616483958753
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cr",
+      "true": [],
+      "pick": [],
+      "p": 0.5819271285521253
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cs",
+      "true": [
+        "R-jg"
+      ],
+      "pick": [
+        "R-jg"
+      ],
+      "p": 0.5435354639527158
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cu",
+      "true": [
+        "R-nl"
+      ],
+      "pick": [],
+      "p": 0.44123831613978304
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cv",
+      "true": [
+        "R-bep"
+      ],
+      "pick": [],
+      "p": 0.6228034427643058
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cw",
+      "true": [
+        "R-ig"
+      ],
+      "pick": [],
+      "p": 0.8026711565481538
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cx",
+      "true": [
+        "R-bhv"
+      ],
+      "pick": [],
+      "p": 0.589204986649202
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cy",
+      "true": [],
+      "pick": [],
+      "p": 0.4516080106611978
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-cz",
+      "true": [],
+      "pick": [],
+      "p": 0.7742183660518889
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-da",
+      "true": [
+        "R-bcc",
+        "R-cs"
+      ],
+      "pick": [],
+      "p": 0.4055372629173806
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-db",
+      "true": [],
+      "pick": [],
+      "p": 0.4969078734546671
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dc",
+      "true": [
+        "R-qb"
+      ],
+      "pick": [],
+      "p": 0.6151213105989651
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dd",
+      "true": [],
+      "pick": [],
+      "p": 0.2886436901807521
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-de",
+      "true": [
+        "R-xn"
+      ],
+      "pick": [],
+      "p": 0.5223492405483847
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dg",
+      "true": [],
+      "pick": [],
+      "p": 0.2890223795425142
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dh",
+      "true": [
+        "R-yj"
+      ],
+      "pick": [
+        "R-wf"
+      ],
+      "p": 0.40564271824533016
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dj",
+      "true": [
+        "R-bgk"
+      ],
+      "pick": [
+        "R-qw"
+      ],
+      "p": 0.4063213173225627
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dk",
+      "true": [
+        "R-bfz",
+        "R-ys"
+      ],
+      "pick": [
+        "R-cx"
+      ],
+      "p": 0.3072525568945583
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dl",
+      "true": [
+        "R-biw"
+      ],
+      "pick": [],
+      "p": 0.9291158997933212
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dm",
+      "true": [
+        "R-vo"
+      ],
+      "pick": [],
+      "p": 0.3992263237264581
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dn",
+      "true": [],
+      "pick": [],
+      "p": 0.6007548900275522
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-do",
+      "true": [
+        "R-qa"
+      ],
+      "pick": [],
+      "p": 0.6514244847797561
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dp",
+      "true": [
+        "R-rq"
+      ],
+      "pick": [],
+      "p": 0.8150646253305974
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dq",
+      "true": [
+        "R-bif",
+        "R-v"
+      ],
+      "pick": [],
+      "p": 0.3921192753859507
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dv",
+      "true": [],
+      "pick": [],
+      "p": 0.49819040196994857
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dw",
+      "true": [],
+      "pick": [],
+      "p": 0.5123363080625098
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dy",
+      "true": [
+        "R-bfd",
+        "R-tn"
+      ],
+      "pick": [],
+      "p": 0.5539234377383463
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-dz",
+      "true": [
+        "R-bis"
+      ],
+      "pick": [],
+      "p": 0.8587828409627323
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-eb",
+      "true": [
+        "R-cl",
+        "R-ud"
+      ],
+      "pick": [
+        "R-cl"
+      ],
+      "p": 0.3849905004484865
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ec",
+      "true": [
+        "R-bgo",
+        "R-te"
+      ],
+      "pick": [],
+      "p": 0.42743827806072027
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ed",
+      "true": [
+        "R-ji"
+      ],
+      "pick": [],
+      "p": 0.8599347028190946
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ee",
+      "true": [],
+      "pick": [
+        "R-ou"
+      ],
+      "p": 0.37494365083248027
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ef",
+      "true": [
+        "R-bbu"
+      ],
+      "pick": [],
+      "p": 0.7799037425405357
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-eg",
+      "true": [
+        "R-hq"
+      ],
+      "pick": [],
+      "p": 0.5179589181605638
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-eh",
+      "true": [
+        "R-bbg"
+      ],
+      "pick": [],
+      "p": 0.4768239669792672
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ei",
+      "true": [
+        "R-bao",
+        "R-bdd"
+      ],
+      "pick": [],
+      "p": 0.4787786004776082
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ej",
+      "true": [
+        "R-la"
+      ],
+      "pick": [
+        "R-ws"
+      ],
+      "p": 0.31118531369719366
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ek",
+      "true": [
+        "R-il",
+        "R-vu"
+      ],
+      "pick": [
+        "R-wd"
+      ],
+      "p": 0.32908979605649435
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-el",
+      "true": [
+        "R-bhq"
+      ],
+      "pick": [
+        "R-bhq"
+      ],
+      "p": 0.36143225206056034
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-em",
+      "true": [
+        "R-zm"
+      ],
+      "pick": [],
+      "p": 0.5390439921217115
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-en",
+      "true": [
+        "R-mc"
+      ],
+      "pick": [
+        "R-mc"
+      ],
+      "p": 0.45447794988656437
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-eo",
+      "true": [],
+      "pick": [],
+      "p": 0.9369406660190439
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ep",
+      "true": [
+        "R-pm",
+        "R-xx"
+      ],
+      "pick": [],
+      "p": 0.4751907682574017
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-eq",
+      "true": [],
+      "pick": [],
+      "p": 0.37726557136556793
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-er",
+      "true": [],
+      "pick": [],
+      "p": 0.7578381353113067
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-et",
+      "true": [
+        "R-in",
+        "R-ut"
+      ],
+      "pick": [
+        "R-ut"
+      ],
+      "p": 0.7035275833875897
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ev",
+      "true": [
+        "R-zo"
+      ],
+      "pick": [],
+      "p": 0.7525500049624485
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ew",
+      "true": [
+        "R-uo"
+      ],
+      "pick": [],
+      "p": 0.5707329566925629
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ey",
+      "true": [
+        "R-jw"
+      ],
+      "pick": [],
+      "p": 0.504534956742626
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ez",
+      "true": [
+        "R-bh",
+        "R-wb"
+      ],
+      "pick": [],
+      "p": 0.5776002383605456
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fa",
+      "true": [],
+      "pick": [],
+      "p": 0.8017771847847653
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fb",
+      "true": [
+        "R-cn"
+      ],
+      "pick": [],
+      "p": 0.8316961446507478
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fd",
+      "true": [],
+      "pick": [
+        "R-bbb"
+      ],
+      "p": 0.4305143879314911
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fe",
+      "true": [],
+      "pick": [],
+      "p": 0.4015252080984194
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fg",
+      "true": [],
+      "pick": [],
+      "p": 0.5873446096494919
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fi",
+      "true": [
+        "R-bbf"
+      ],
+      "pick": [],
+      "p": 0.5754041308328562
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fj",
+      "true": [
+        "R-ti"
+      ],
+      "pick": [],
+      "p": 0.5014255700796172
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fk",
+      "true": [
+        "R-pg"
+      ],
+      "pick": [],
+      "p": 0.6730382399695665
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fl",
+      "true": [
+        "R-bbx"
+      ],
+      "pick": [],
+      "p": 0.5033274761887526
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fm",
+      "true": [
+        "R-kb"
+      ],
+      "pick": [],
+      "p": 0.6371311386358335
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fn",
+      "true": [
+        "R-cp"
+      ],
+      "pick": [],
+      "p": 0.7967205013800345
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fq",
+      "true": [],
+      "pick": [],
+      "p": 0.42300953296986793
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fr",
+      "true": [
+        "R-tc"
+      ],
+      "pick": [],
+      "p": 0.38537800526351834
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fs",
+      "true": [
+        "R-ma"
+      ],
+      "pick": [],
+      "p": 0.39331396298138305
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fu",
+      "true": [
+        "R-bhx"
+      ],
+      "pick": [],
+      "p": 0.7106871710901186
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fv",
+      "true": [
+        "R-bia"
+      ],
+      "pick": [],
+      "p": 0.5635221485469337
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fw",
+      "true": [
+        "R-mb",
+        "R-um"
+      ],
+      "pick": [],
+      "p": 0.41060299651050647
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fx",
+      "true": [
+        "R-mx"
+      ],
+      "pick": [],
+      "p": 0.6354877801026857
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fy",
+      "true": [],
+      "pick": [
+        "R-il"
+      ],
+      "p": 0.3721033936382433
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-fz",
+      "true": [],
+      "pick": [],
+      "p": 0.7094203255830546
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ga",
+      "true": [
+        "R-bet"
+      ],
+      "pick": [],
+      "p": 0.7318257470969872
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gb",
+      "true": [
+        "R-cc"
+      ],
+      "pick": [],
+      "p": 0.5346215905855177
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gd",
+      "true": [],
+      "pick": [
+        "R-vj"
+      ],
+      "p": 0.3932423662322791
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ge",
+      "true": [],
+      "pick": [],
+      "p": 0.5613522136384778
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gg",
+      "true": [],
+      "pick": [
+        "R-ys"
+      ],
+      "p": 0.4085529557504373
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gh",
+      "true": [
+        "R-cd"
+      ],
+      "pick": [],
+      "p": 0.47492816233464197
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gi",
+      "true": [],
+      "pick": [
+        "R-hx"
+      ],
+      "p": 0.25870593165957956
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gj",
+      "true": [],
+      "pick": [],
+      "p": 0.6096078571006577
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gl",
+      "true": [
+        "R-ib"
+      ],
+      "pick": [],
+      "p": 0.596254378368502
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gm",
+      "true": [
+        "R-fu"
+      ],
+      "pick": [],
+      "p": 0.5986548771831571
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gn",
+      "true": [
+        "R-ee",
+        "R-vc"
+      ],
+      "pick": [],
+      "p": 0.7903845349196368
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-go",
+      "true": [],
+      "pick": [
+        "R-kr"
+      ],
+      "p": 0.5131712879427567
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gp",
+      "true": [
+        "R-beb",
+        "R-hv"
+      ],
+      "pick": [],
+      "p": 0.4230876363509484
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gq",
+      "true": [
+        "R-yk"
+      ],
+      "pick": [],
+      "p": 0.5806792060750131
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gr",
+      "true": [
+        "R-yq"
+      ],
+      "pick": [],
+      "p": 0.42858516067901586
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gt",
+      "true": [
+        "R-zu"
+      ],
+      "pick": [],
+      "p": 0.4892095734546849
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gu",
+      "true": [
+        "R-bdf"
+      ],
+      "pick": [],
+      "p": 0.7907631590439248
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gv",
+      "true": [
+        "R-zt"
+      ],
+      "pick": [],
+      "p": 0.4604301437404379
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gw",
+      "true": [],
+      "pick": [],
+      "p": 0.5441699574600307
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gx",
+      "true": [
+        "R-baf",
+        "R-xb"
+      ],
+      "pick": [
+        "R-xb"
+      ],
+      "p": 0.368597156309108
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gy",
+      "true": [],
+      "pick": [],
+      "p": 0.40926610275493136
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-gz",
+      "true": [
+        "R-bbw"
+      ],
+      "pick": [
+        "R-bbw"
+      ],
+      "p": 0.40594310517903387
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ha",
+      "true": [],
+      "pick": [],
+      "p": 0.9353799724248312
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hb",
+      "true": [
+        "R-lp"
+      ],
+      "pick": [],
+      "p": 0.5245189924113828
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hc",
+      "true": [],
+      "pick": [],
+      "p": 0.6255849680516326
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hd",
+      "true": [],
+      "pick": [],
+      "p": 0.41647096079450835
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hf",
+      "true": [
+        "R-bak",
+        "R-mv"
+      ],
+      "pick": [],
+      "p": 0.5690628003568845
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hg",
+      "true": [
+        "R-bio"
+      ],
+      "pick": [
+        "R-yq"
+      ],
+      "p": 0.43230722345044403
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hh",
+      "true": [],
+      "pick": [],
+      "p": 0.44733079013204224
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hi",
+      "true": [
+        "R-kc"
+      ],
+      "pick": [],
+      "p": 0.5312652835370608
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hk",
+      "true": [],
+      "pick": [],
+      "p": 0.8033542308897255
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hl",
+      "true": [],
+      "pick": [],
+      "p": 0.3241109876982934
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hm",
+      "true": [
+        "R-mg"
+      ],
+      "pick": [
+        "R-mg"
+      ],
+      "p": 0.4620897411920853
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hn",
+      "true": [
+        "R-bfo",
+        "R-qx"
+      ],
+      "pick": [],
+      "p": 0.48648999993809894
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ho",
+      "true": [
+        "R-jk",
+        "R-x"
+      ],
+      "pick": [
+        "R-mp"
+      ],
+      "p": 0.389182935460609
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hp",
+      "true": [],
+      "pick": [],
+      "p": 0.29592275291291625
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hq",
+      "true": [],
+      "pick": [],
+      "p": 0.3686444230145385
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hr",
+      "true": [
+        "R-ua",
+        "R-yl"
+      ],
+      "pick": [],
+      "p": 0.34203318668408067
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hs",
+      "true": [],
+      "pick": [],
+      "p": 0.8072651932685997
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ht",
+      "true": [
+        "R-beg"
+      ],
+      "pick": [],
+      "p": 0.42415473690638444
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hv",
+      "true": [
+        "R-bbb",
+        "R-bib"
+      ],
+      "pick": [
+        "R-bbb"
+      ],
+      "p": 0.37303450520642223
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hw",
+      "true": [],
+      "pick": [],
+      "p": 0.6336448846267086
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hx",
+      "true": [
+        "R-bhf"
+      ],
+      "pick": [],
+      "p": 0.540861897241606
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hy",
+      "true": [
+        "R-bdh"
+      ],
+      "pick": [
+        "R-bgq"
+      ],
+      "p": 0.3138191205315555
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-hz",
+      "true": [
+        "R-yp"
+      ],
+      "pick": [],
+      "p": 0.4575424491902589
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ia",
+      "true": [
+        "R-ban",
+        "R-wk"
+      ],
+      "pick": [],
+      "p": 0.366836625316399
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ic",
+      "true": [],
+      "pick": [
+        "R-ds"
+      ],
+      "p": 0.6720669745820751
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-id",
+      "true": [
+        "R-p"
+      ],
+      "pick": [],
+      "p": 0.33465351112320485
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ie",
+      "true": [],
+      "pick": [
+        "R-sl"
+      ],
+      "p": 0.2683470729765308
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-if",
+      "true": [],
+      "pick": [],
+      "p": 0.6512622459424036
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ig",
+      "true": [
+        "R-io",
+        "R-ty"
+      ],
+      "pick": [],
+      "p": 0.6940809153303632
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ih",
+      "true": [
+        "R-vl"
+      ],
+      "pick": [],
+      "p": 0.6043256589250025
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ii",
+      "true": [],
+      "pick": [
+        "R-bi"
+      ],
+      "p": 0.3930815431095556
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ij",
+      "true": [],
+      "pick": [],
+      "p": 0.302372094900812
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-il",
+      "true": [
+        "R-gk"
+      ],
+      "pick": [],
+      "p": 0.7778450515483718
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-im",
+      "true": [
+        "R-nn",
+        "R-st"
+      ],
+      "pick": [],
+      "p": 0.6422648989277542
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-in",
+      "true": [
+        "R-me"
+      ],
+      "pick": [],
+      "p": 0.8149612086952267
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-io",
+      "true": [
+        "R-nq"
+      ],
+      "pick": [],
+      "p": 0.31989139419929713
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ip",
+      "true": [],
+      "pick": [],
+      "p": 0.5039201333830343
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-iq",
+      "true": [
+        "R-bad"
+      ],
+      "pick": [],
+      "p": 0.5729017297988297
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ir",
+      "true": [
+        "R-ht",
+        "R-re"
+      ],
+      "pick": [],
+      "p": 0.39643450855705703
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-is",
+      "true": [],
+      "pick": [
+        "R-hx"
+      ],
+      "p": 0.2584710621518024
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-it",
+      "true": [
+        "R-bbp"
+      ],
+      "pick": [
+        "R-bbp"
+      ],
+      "p": 0.43358488657026456
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-iv",
+      "true": [
+        "R-by",
+        "R-vg"
+      ],
+      "pick": [],
+      "p": 0.5893424090613031
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-iw",
+      "true": [
+        "R-bcp",
+        "R-xz"
+      ],
+      "pick": [
+        "R-lm"
+      ],
+      "p": 0.48799442367516
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ix",
+      "true": [
+        "R-bhe"
+      ],
+      "pick": [],
+      "p": 0.7614733360657322
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-iy",
+      "true": [],
+      "pick": [],
+      "p": 0.41345839687573643
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-iz",
+      "true": [
+        "R-bad"
+      ],
+      "pick": [],
+      "p": 0.695264972875254
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ja",
+      "true": [],
+      "pick": [
+        "R-zg"
+      ],
+      "p": 0.36784653151040136
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jb",
+      "true": [
+        "R-tb"
+      ],
+      "pick": [],
+      "p": 0.5774124712067294
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jc",
+      "true": [
+        "R-bek",
+        "R-rr"
+      ],
+      "pick": [],
+      "p": 0.6589456050855692
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jd",
+      "true": [
+        "R-cu"
+      ],
+      "pick": [],
+      "p": 0.8875286563621285
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-je",
+      "true": [
+        "R-lt"
+      ],
+      "pick": [],
+      "p": 0.5900925489096889
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jf",
+      "true": [
+        "R-yp"
+      ],
+      "pick": [],
+      "p": 0.5781898995213374
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jg",
+      "true": [
+        "R-yr"
+      ],
+      "pick": [
+        "R-yi"
+      ],
+      "p": 0.4551686246213603
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jh",
+      "true": [
+        "R-biw"
+      ],
+      "pick": [],
+      "p": 0.8181487666811205
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ji",
+      "true": [],
+      "pick": [],
+      "p": 0.33441199142663347
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jj",
+      "true": [],
+      "pick": [],
+      "p": 0.4154630547427304
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jk",
+      "true": [
+        "R-j"
+      ],
+      "pick": [
+        "R-j"
+      ],
+      "p": 0.29665741359492276
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jl",
+      "true": [
+        "R-vk"
+      ],
+      "pick": [],
+      "p": 0.5440586723232755
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jm",
+      "true": [],
+      "pick": [],
+      "p": 0.6550588499584998
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jn",
+      "true": [
+        "R-im"
+      ],
+      "pick": [],
+      "p": 0.6351606823522511
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jo",
+      "true": [
+        "R-bbv"
+      ],
+      "pick": [
+        "R-bbv"
+      ],
+      "p": 0.48906346281463875
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jp",
+      "true": [
+        "R-lv"
+      ],
+      "pick": [],
+      "p": 0.8705240341379409
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jr",
+      "true": [
+        "R-bgq"
+      ],
+      "pick": [
+        "R-bgq"
+      ],
+      "p": 0.5255303046684312
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-js",
+      "true": [
+        "R-bea"
+      ],
+      "pick": [
+        "R-og"
+      ],
+      "p": 0.4692343492394774
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jt",
+      "true": [
+        "R-fy"
+      ],
+      "pick": [],
+      "p": 0.5455790329986363
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ju",
+      "true": [
+        "R-pg"
+      ],
+      "pick": [
+        "R-bij"
+      ],
+      "p": 0.28188491849034025
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jv",
+      "true": [],
+      "pick": [
+        "R-fx"
+      ],
+      "p": 0.2792862773021311
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jw",
+      "true": [
+        "R-kb"
+      ],
+      "pick": [],
+      "p": 0.8003097100496227
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jx",
+      "true": [],
+      "pick": [
+        "R-nm"
+      ],
+      "p": 0.3170963535929007
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jy",
+      "true": [],
+      "pick": [],
+      "p": 0.7597091505959196
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-jz",
+      "true": [
+        "R-bhc"
+      ],
+      "pick": [
+        "R-wa"
+      ],
+      "p": 0.37009076409645486
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ka",
+      "true": [
+        "R-di"
+      ],
+      "pick": [],
+      "p": 0.710465308842428
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kb",
+      "true": [
+        "R-tj"
+      ],
+      "pick": [
+        "R-ws"
+      ],
+      "p": 0.3139448300294483
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kc",
+      "true": [
+        "R-lz"
+      ],
+      "pick": [],
+      "p": 0.6032781657092109
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kd",
+      "true": [
+        "R-tm"
+      ],
+      "pick": [],
+      "p": 0.3214662045671872
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kg",
+      "true": [],
+      "pick": [],
+      "p": 0.7250645905986562
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kh",
+      "true": [
+        "R-bau"
+      ],
+      "pick": [],
+      "p": 0.4271884352000835
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ki",
+      "true": [
+        "R-bai",
+        "R-f"
+      ],
+      "pick": [],
+      "p": 0.7882029341127202
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kk",
+      "true": [],
+      "pick": [],
+      "p": 0.4091678261458235
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kl",
+      "true": [],
+      "pick": [
+        "R-ud"
+      ],
+      "p": 0.46794209596350594
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-km",
+      "true": [
+        "R-qa"
+      ],
+      "pick": [
+        "R-qa"
+      ],
+      "p": 0.46490304336576666
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kn",
+      "true": [
+        "R-bcm"
+      ],
+      "pick": [],
+      "p": 0.5100957021405103
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ko",
+      "true": [],
+      "pick": [
+        "R-if"
+      ],
+      "p": 0.49730154193226317
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kp",
+      "true": [
+        "R-pr"
+      ],
+      "pick": [],
+      "p": 0.9270724947113366
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kq",
+      "true": [
+        "R-eg",
+        "R-hd"
+      ],
+      "pick": [],
+      "p": 0.7645260432491897
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ku",
+      "true": [],
+      "pick": [],
+      "p": 0.5695297130682246
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kx",
+      "true": [
+        "R-bav"
+      ],
+      "pick": [],
+      "p": 0.8069342611609029
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ky",
+      "true": [
+        "R-rq"
+      ],
+      "pick": [],
+      "p": 0.8533432538413007
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-kz",
+      "true": [
+        "R-ov"
+      ],
+      "pick": [],
+      "p": 0.40846416869782015
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-la",
+      "true": [
+        "R-fd"
+      ],
+      "pick": [],
+      "p": 0.4557374001380021
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lc",
+      "true": [
+        "R-le"
+      ],
+      "pick": [],
+      "p": 0.9322067954967861
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ld",
+      "true": [],
+      "pick": [],
+      "p": 0.5313874045519822
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-le",
+      "true": [
+        "R-dx"
+      ],
+      "pick": [
+        "R-bbv"
+      ],
+      "p": 0.40930251302162174
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lf",
+      "true": [
+        "R-xj"
+      ],
+      "pick": [],
+      "p": 0.6226113872365417
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lg",
+      "true": [
+        "R-jy",
+        "R-ly"
+      ],
+      "pick": [
+        "R-nr"
+      ],
+      "p": 0.4706118080006035
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lh",
+      "true": [
+        "R-bis"
+      ],
+      "pick": [],
+      "p": 0.7153711621363166
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-li",
+      "true": [
+        "R-baq",
+        "R-bhz"
+      ],
+      "pick": [
+        "R-baq"
+      ],
+      "p": 0.33302507416639526
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lj",
+      "true": [
+        "R-m"
+      ],
+      "pick": [],
+      "p": 0.4839949789143889
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lk",
+      "true": [
+        "R-pu"
+      ],
+      "pick": [],
+      "p": 0.5655765798795149
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ll",
+      "true": [
+        "R-cc"
+      ],
+      "pick": [],
+      "p": 0.5852885922712965
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lm",
+      "true": [
+        "R-jx"
+      ],
+      "pick": [
+        "R-bfs"
+      ],
+      "p": 0.3342747491738271
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ln",
+      "true": [],
+      "pick": [],
+      "p": 0.5779270490984539
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lo",
+      "true": [],
+      "pick": [],
+      "p": 0.4008772248438893
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lp",
+      "true": [
+        "R-bj"
+      ],
+      "pick": [],
+      "p": 0.5825809268657024
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lq",
+      "true": [
+        "R-bbt",
+        "R-uv"
+      ],
+      "pick": [],
+      "p": 0.35623494646466003
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lr",
+      "true": [
+        "R-ec"
+      ],
+      "pick": [],
+      "p": 0.5213836253557091
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ls",
+      "true": [],
+      "pick": [
+        "R-vy"
+      ],
+      "p": 0.3510597677394987
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lt",
+      "true": [],
+      "pick": [
+        "R-n"
+      ],
+      "p": 0.477914853369469
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lu",
+      "true": [],
+      "pick": [],
+      "p": 0.5865080074609743
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lw",
+      "true": [
+        "R-nv"
+      ],
+      "pick": [
+        "R-xy"
+      ],
+      "p": 0.3081854521179795
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lx",
+      "true": [],
+      "pick": [],
+      "p": 0.5988356627196773
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-lz",
+      "true": [
+        "R-yi"
+      ],
+      "pick": [],
+      "p": 0.3256155810597204
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mb",
+      "true": [
+        "R-wj"
+      ],
+      "pick": [
+        "R-qt"
+      ],
+      "p": 0.35258230150062647
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-md",
+      "true": [],
+      "pick": [
+        "R-dz"
+      ],
+      "p": 0.5298300443164156
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-me",
+      "true": [],
+      "pick": [],
+      "p": 0.40008678997318964
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mf",
+      "true": [
+        "R-bgz",
+        "R-qq"
+      ],
+      "pick": [],
+      "p": 0.5328580506320257
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mh",
+      "true": [],
+      "pick": [],
+      "p": 0.5145178930591889
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mi",
+      "true": [
+        "R-wx"
+      ],
+      "pick": [
+        "R-wx"
+      ],
+      "p": 0.4292836561796233
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mj",
+      "true": [
+        "R-bap",
+        "R-ml"
+      ],
+      "pick": [],
+      "p": 0.5395268264730858
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mk",
+      "true": [],
+      "pick": [],
+      "p": 0.8510930536593064
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ml",
+      "true": [],
+      "pick": [
+        "R-bil"
+      ],
+      "p": 0.35236121095142875
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mn",
+      "true": [
+        "R-wz"
+      ],
+      "pick": [],
+      "p": 0.4935507658690387
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mo",
+      "true": [],
+      "pick": [],
+      "p": 0.4256425819848619
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mp",
+      "true": [],
+      "pick": [],
+      "p": 0.8360645838524904
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mq",
+      "true": [],
+      "pick": [],
+      "p": 0.6198607108275571
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mr",
+      "true": [
+        "R-bdj"
+      ],
+      "pick": [],
+      "p": 0.4914112318564759
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ms",
+      "true": [
+        "R-tp",
+        "R-vx"
+      ],
+      "pick": [],
+      "p": 0.4668940126681854
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mt",
+      "true": [
+        "R-bfr"
+      ],
+      "pick": [],
+      "p": 0.7067628044703604
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mu",
+      "true": [],
+      "pick": [],
+      "p": 0.47003449556415394
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mv",
+      "true": [
+        "R-cu"
+      ],
+      "pick": [],
+      "p": 0.886559212777627
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mw",
+      "true": [
+        "R-ic"
+      ],
+      "pick": [],
+      "p": 0.587256019125561
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-mx",
+      "true": [
+        "R-hm"
+      ],
+      "pick": [],
+      "p": 0.5142366515898235
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-my",
+      "true": [],
+      "pick": [],
+      "p": 0.41888905331624166
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-na",
+      "true": [
+        "R-ue"
+      ],
+      "pick": [],
+      "p": 0.3325366508103741
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nc",
+      "true": [
+        "R-mi"
+      ],
+      "pick": [
+        "R-he"
+      ],
+      "p": 0.35603375407834276
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nd",
+      "true": [],
+      "pick": [],
+      "p": 0.7587761945332907
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ne",
+      "true": [
+        "R-ec"
+      ],
+      "pick": [],
+      "p": 0.9417561118309706
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nf",
+      "true": [],
+      "pick": [],
+      "p": 0.9219529557789566
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ng",
+      "true": [
+        "R-he"
+      ],
+      "pick": [],
+      "p": 0.44269787407529376
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nh",
+      "true": [
+        "R-nh"
+      ],
+      "pick": [],
+      "p": 0.6998974328962566
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nj",
+      "true": [
+        "R-th"
+      ],
+      "pick": [],
+      "p": 0.48322009951673445
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nk",
+      "true": [
+        "R-bff"
+      ],
+      "pick": [
+        "R-xy"
+      ],
+      "p": 0.3940603608287784
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nl",
+      "true": [
+        "R-bik"
+      ],
+      "pick": [],
+      "p": 0.3791624083120618
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nm",
+      "true": [
+        "R-bar",
+        "R-tx"
+      ],
+      "pick": [],
+      "p": 0.8599730348496253
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nn",
+      "true": [],
+      "pick": [],
+      "p": 0.6297397768339362
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-no",
+      "true": [
+        "R-gf",
+        "R-u"
+      ],
+      "pick": [],
+      "p": 0.5022201060009277
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-np",
+      "true": [
+        "R-bfx"
+      ],
+      "pick": [],
+      "p": 0.7801667580326274
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nr",
+      "true": [
+        "R-js"
+      ],
+      "pick": [],
+      "p": 0.5182302078104459
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-ns",
+      "true": [],
+      "pick": [],
+      "p": 0.5272247591617165
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nt",
+      "true": [],
+      "pick": [],
+      "p": 0.5738960033982436
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nu",
+      "true": [],
+      "pick": [
+        "R-wx"
+      ],
+      "p": 0.3545495508933931
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nv",
+      "true": [],
+      "pick": [],
+      "p": 0.7885755831905379
+    },
+    {
+      "case": "wdc-shoes",
+      "id": "L-nx",
+      "true": [],
+      "pick": [],
+      "p": 0.4467087238483804
+    }
+  ]
+}

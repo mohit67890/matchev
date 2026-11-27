@@ -1,0 +1,94 @@
+{
+  "config": {
+    "kind": "identity",
+    "split": "test",
+    "cases": 3,
+    "seed": 0,
+    "baseline": "splink",
+    "blocking_k": 30,
+    "embed": null,
+    "size": 300,
+    "generator": "gen-0.2.0+companies-house",
+    "heldout_families": [
+      "abbrev",
+      "early_discount",
+      "parent_payer",
+      "sibling"
+    ],
+    "commit": "bf80000-dirty",
+    "records": 2250
+  },
+  "metrics": {
+    "groups_truth": 699,
+    "groups_predicted": 487,
+    "precision": 0.9363,
+    "recall": 0.6524,
+    "f1": 0.769,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.5573819730854466,
+      "share_of_truth_groups": 0.4993
+    },
+    "explanation_accuracy": 1.0,
+    "explanation_type_accuracy": 1.0,
+    "explanation_groups": 456,
+    "ece": 0.248,
+    "per_family": {
+      "abbrev": {
+        "correct": 87,
+        "total": 103,
+        "accuracy": 0.8447
+      },
+      "case_punct": {
+        "correct": 62,
+        "total": 90,
+        "accuracy": 0.6889
+      },
+      "distinct": {
+        "correct": 449,
+        "total": 450,
+        "accuracy": 0.9978
+      },
+      "missing_tax_id": {
+        "correct": 63,
+        "total": 101,
+        "accuracy": 0.6238
+      },
+      "moved": {
+        "correct": 5,
+        "total": 91,
+        "accuracy": 0.0549
+      },
+      "rebrand": {
+        "correct": 51,
+        "total": 101,
+        "accuracy": 0.505
+      },
+      "shared_surname": {
+        "correct": 97,
+        "total": 97,
+        "accuracy": 1.0
+      },
+      "sibling": {
+        "correct": 74,
+        "total": 104,
+        "accuracy": 0.7115
+      },
+      "suffix": {
+        "correct": 95,
+        "total": 102,
+        "accuracy": 0.9314
+      },
+      "typo": {
+        "correct": 93,
+        "total": 111,
+        "accuracy": 0.8378
+      }
+    },
+    "blocking_recall": 1.0,
+    "candidates_per_record": 45.8,
+    "violations": 0,
+    "seconds_per_1k_records": 4.2996,
+    "cost_usd": 0.0
+  },
+  "violation_examples": []
+}

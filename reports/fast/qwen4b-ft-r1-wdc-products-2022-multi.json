@@ -1,0 +1,5316 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "wdc-products-2022-multi",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "cda9dc1",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "mlx",
+    "adapter": "reports/fast/pod-4b-ft/out/train/best",
+    "temperature": 1.379,
+    "rotations": 1,
+    "tokens_per_question": 2153
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 300,
+    "shortlist_recall": 0.9867,
+    "accuracy": 0.6733,
+    "accuracy_with_match": 0.6733,
+    "accuracy_no_match": null,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.17621248774600257,
+      "share_of_matched_records": 0.6733
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.0,
+        "precision": null
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.368,
+    "seconds_per_question": 1.354
+  },
+  "questions": [
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-i",
+      "true": [
+        "O-dgp",
+        "O-ekc",
+        "O-ivn",
+        "O-kdn",
+        "O-kjd",
+        "O-ooz",
+        "O-owe"
+      ],
+      "pick": [
+        "O-ekc"
+      ],
+      "p": 0.38717961129424
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-v",
+      "true": [
+        "O-bpu",
+        "O-cov",
+        "O-efv",
+        "O-fhr",
+        "O-iln",
+        "O-mib",
+        "O-oct",
+        "O-pcc",
+        "O-ug",
+        "O-yh"
+      ],
+      "pick": [
+        "O-oct"
+      ],
+      "p": 0.40795589324355924
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bj",
+      "true": [
+        "O-cav",
+        "O-go",
+        "O-gwu",
+        "O-izj",
+        "O-jid",
+        "O-ojb"
+      ],
+      "pick": [
+        "O-jid"
+      ],
+      "p": 0.4523326026266787
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bk",
+      "true": [
+        "O-kqc",
+        "O-mjg"
+      ],
+      "pick": [],
+      "p": 0.6945595927667465
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dz",
+      "true": [
+        "O-glw"
+      ],
+      "pick": [
+        "O-oxk"
+      ],
+      "p": 0.424218443660395
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ev",
+      "true": [
+        "O-cya",
+        "O-dvb",
+        "O-lgg"
+      ],
+      "pick": [
+        "O-cya"
+      ],
+      "p": 0.48801816106158724
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fh",
+      "true": [
+        "O-bcq",
+        "O-bdp",
+        "O-cyw",
+        "O-dmy",
+        "O-dos",
+        "O-ixc",
+        "O-lyf"
+      ],
+      "pick": [
+        "O-bcq"
+      ],
+      "p": 0.3964387001029935
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fl",
+      "true": [
+        "O-dlc",
+        "O-iiz",
+        "O-iyu",
+        "O-kfd",
+        "O-lwp",
+        "O-pat"
+      ],
+      "pick": [],
+      "p": 0.26241363640434545
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fq",
+      "true": [
+        "O-beh",
+        "O-emr",
+        "O-fcq",
+        "O-glv",
+        "O-ipt",
+        "O-kvr",
+        "O-ooj",
+        "O-pjo"
+      ],
+      "pick": [
+        "O-beh"
+      ],
+      "p": 0.3345661976014089
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fr",
+      "true": [
+        "O-fly",
+        "O-hka",
+        "O-jiq"
+      ],
+      "pick": [],
+      "p": 0.35331677124791766
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kj",
+      "true": [
+        "O-boc",
+        "O-cjl",
+        "O-dqi",
+        "O-fbn",
+        "O-gt",
+        "O-iaw",
+        "O-idn",
+        "O-jtc",
+        "O-lal",
+        "O-mhy",
+        "O-nma",
+        "O-ojj",
+        "O-olk",
+        "O-owy",
+        "O-zq"
+      ],
+      "pick": [
+        "O-gt"
+      ],
+      "p": 0.3765175999174854
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lo",
+      "true": [
+        "O-bba",
+        "O-bxo",
+        "O-dtu",
+        "O-dvg",
+        "O-esx",
+        "O-hta",
+        "O-ifl",
+        "O-kmu",
+        "O-lvn",
+        "O-oav"
+      ],
+      "pick": [
+        "O-bxo"
+      ],
+      "p": 0.22226999466723668
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mr",
+      "true": [
+        "O-cxg",
+        "O-hly",
+        "O-hpf",
+        "O-msh",
+        "O-nuh",
+        "O-ows",
+        "O-pei"
+      ],
+      "pick": [],
+      "p": 0.6501399962019668
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ol",
+      "true": [
+        "O-glx",
+        "O-kob",
+        "O-lcf",
+        "O-mrj",
+        "O-mzw",
+        "O-nze",
+        "O-ocl"
+      ],
+      "pick": [
+        "O-mzw"
+      ],
+      "p": 0.5041886585713922
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ov",
+      "true": [
+        "O-bty",
+        "O-dsn",
+        "O-dxf",
+        "O-fal",
+        "O-fdr",
+        "O-irr",
+        "O-oed",
+        "O-qn"
+      ],
+      "pick": [
+        "O-dxf"
+      ],
+      "p": 0.3689841391607454
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-pd",
+      "true": [
+        "O-cve",
+        "O-dwl",
+        "O-dxw",
+        "O-lby",
+        "O-mml",
+        "O-nau",
+        "O-nzr",
+        "O-nzv"
+      ],
+      "pick": [
+        "O-lby"
+      ],
+      "p": 0.42095608713815963
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-pv",
+      "true": [
+        "O-bhm",
+        "O-bip",
+        "O-dpz",
+        "O-dwe",
+        "O-efk",
+        "O-gdp",
+        "O-hoj",
+        "O-imo",
+        "O-jvh",
+        "O-lmu",
+        "O-noc",
+        "O-ofc",
+        "O-onk",
+        "O-pbq"
+      ],
+      "pick": [
+        "O-hoj"
+      ],
+      "p": 0.2517028812677131
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-sl",
+      "true": [
+        "O-bln",
+        "O-epl",
+        "O-eps",
+        "O-feu",
+        "O-gqh",
+        "O-iye",
+        "O-jyr",
+        "O-kwh",
+        "O-mzq",
+        "O-ntp",
+        "O-nwz",
+        "O-ojr"
+      ],
+      "pick": [
+        "O-ojr"
+      ],
+      "p": 0.21239750692005863
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-tw",
+      "true": [
+        "O-bao",
+        "O-ctk",
+        "O-ic",
+        "O-iwj"
+      ],
+      "pick": [
+        "O-ic"
+      ],
+      "p": 0.3416611981791565
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-tx",
+      "true": [
+        "O-cos",
+        "O-dce",
+        "O-idb",
+        "O-kni",
+        "O-krk",
+        "O-mxz",
+        "O-opn",
+        "O-oyv",
+        "O-ozi",
+        "O-paz"
+      ],
+      "pick": [
+        "O-dce"
+      ],
+      "p": 0.38610507174987824
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-vl",
+      "true": [
+        "O-bef",
+        "O-cst",
+        "O-fxb",
+        "O-jrm",
+        "O-ohk",
+        "O-pjw",
+        "O-vc"
+      ],
+      "pick": [],
+      "p": 0.7926254119022607
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-xj",
+      "true": [
+        "O-bys",
+        "O-fdc",
+        "O-fza",
+        "O-hyz",
+        "O-jkg",
+        "O-jyb",
+        "O-loy",
+        "O-njz",
+        "O-ofu",
+        "O-vk",
+        "O-wn"
+      ],
+      "pick": [
+        "O-vk"
+      ],
+      "p": 0.19442949156002512
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-xx",
+      "true": [
+        "O-mgs",
+        "O-msr",
+        "O-ogf"
+      ],
+      "pick": [
+        "O-ogf"
+      ],
+      "p": 0.4265622977421104
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-baf",
+      "true": [
+        "O-hzj",
+        "O-jzd"
+      ],
+      "pick": [
+        "O-hzj"
+      ],
+      "p": 0.5996339711431995
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bav",
+      "true": [
+        "O-ent",
+        "O-faz",
+        "O-god",
+        "O-lba",
+        "O-mmh",
+        "O-npb"
+      ],
+      "pick": [
+        "O-god"
+      ],
+      "p": 0.5207341499993987
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bch",
+      "true": [
+        "O-dnj",
+        "O-hej",
+        "O-hoa",
+        "O-hza",
+        "O-mbc",
+        "O-mxt",
+        "O-ozq",
+        "O-st"
+      ],
+      "pick": [
+        "O-hej"
+      ],
+      "p": 0.3227107096286516
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bfi",
+      "true": [
+        "O-cih",
+        "O-cqu",
+        "O-esq",
+        "O-hie",
+        "O-hzs",
+        "O-jzm",
+        "O-kww",
+        "O-muf",
+        "O-nqp"
+      ],
+      "pick": [
+        "O-cqu"
+      ],
+      "p": 0.5828423300995462
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bjt",
+      "true": [
+        "O-fgw",
+        "O-flh",
+        "O-hko",
+        "O-ilt",
+        "O-jbs",
+        "O-lfn",
+        "O-mb",
+        "O-nnv",
+        "O-nqq",
+        "O-ohu",
+        "O-ozx",
+        "O-ped",
+        "O-vy",
+        "O-wc"
+      ],
+      "pick": [
+        "O-mb"
+      ],
+      "p": 0.25708410067358445
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bkn",
+      "true": [
+        "O-jet",
+        "O-wt"
+      ],
+      "pick": [],
+      "p": 0.4950742294914804
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bkp",
+      "true": [
+        "O-cqn"
+      ],
+      "pick": [],
+      "p": 0.7620626456411191
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bld",
+      "true": [
+        "O-cct",
+        "O-cwg",
+        "O-cyx",
+        "O-gon",
+        "O-hkl",
+        "O-iih",
+        "O-nqf",
+        "O-oex",
+        "O-opj",
+        "O-qt"
+      ],
+      "pick": [],
+      "p": 0.49018029700011084
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-blq",
+      "true": [
+        "O-ban",
+        "O-bpb",
+        "O-dbd",
+        "O-dvl",
+        "O-ibr",
+        "O-mti"
+      ],
+      "pick": [],
+      "p": 0.6562916583495393
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bmu",
+      "true": [
+        "O-bqz",
+        "O-dpc",
+        "O-dyd",
+        "O-edb",
+        "O-epd",
+        "O-etx",
+        "O-gbc",
+        "O-hlo",
+        "O-hnv",
+        "O-jxb",
+        "O-kae",
+        "O-kzs",
+        "O-ldt",
+        "O-owa"
+      ],
+      "pick": [
+        "O-gbc"
+      ],
+      "p": 0.35942666357928976
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-brg",
+      "true": [
+        "O-bol",
+        "O-cfs",
+        "O-cla",
+        "O-ejw",
+        "O-luj",
+        "O-lvy",
+        "O-mqr",
+        "O-msd",
+        "O-oh",
+        "O-ovs"
+      ],
+      "pick": [
+        "O-luj"
+      ],
+      "p": 0.24355957092714162
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-brw",
+      "true": [
+        "O-bnb",
+        "O-dqh",
+        "O-eao",
+        "O-fun",
+        "O-hb",
+        "O-hfc",
+        "O-hlj",
+        "O-ikm",
+        "O-jyz",
+        "O-ou"
+      ],
+      "pick": [
+        "O-hb"
+      ],
+      "p": 0.305503028385745
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bue",
+      "true": [
+        "O-fky",
+        "O-hov",
+        "O-ift",
+        "O-iho",
+        "O-jhn",
+        "O-jzp"
+      ],
+      "pick": [],
+      "p": 0.28691340316835745
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bug",
+      "true": [
+        "O-bmk",
+        "O-cx",
+        "O-jov",
+        "O-nmy",
+        "O-ofs",
+        "O-okz",
+        "O-olc",
+        "O-oyn"
+      ],
+      "pick": [],
+      "p": 0.7300808622728507
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bvh",
+      "true": [
+        "O-cwq",
+        "O-etr",
+        "O-gmj",
+        "O-hvd",
+        "O-iew",
+        "O-ihi",
+        "O-iuk",
+        "O-jfl",
+        "O-kcd",
+        "O-kfl",
+        "O-kqu",
+        "O-kxq",
+        "O-kyd",
+        "O-lmv",
+        "O-mvz",
+        "O-nfm",
+        "O-nxn",
+        "O-nym",
+        "O-odp",
+        "O-omi"
+      ],
+      "pick": [],
+      "p": 0.5258056578124166
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bwa",
+      "true": [
+        "O-fmw",
+        "O-iqe",
+        "O-jdy",
+        "O-kxo",
+        "O-lxc",
+        "O-mzk",
+        "O-pdw"
+      ],
+      "pick": [
+        "O-jdy"
+      ],
+      "p": 0.3346723657556428
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-byi",
+      "true": [
+        "O-bsq",
+        "O-clb",
+        "O-fwp",
+        "O-izv",
+        "O-jzs",
+        "O-npk"
+      ],
+      "pick": [],
+      "p": 0.46327984998814326
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-bzy",
+      "true": [
+        "O-eys",
+        "O-fdv",
+        "O-flf",
+        "O-fmz",
+        "O-gnu",
+        "O-lpt"
+      ],
+      "pick": [
+        "O-eys"
+      ],
+      "p": 0.3508122018753476
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cam",
+      "true": [
+        "O-fip",
+        "O-iia"
+      ],
+      "pick": [
+        "O-dmj"
+      ],
+      "p": 0.46998599308674327
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cat",
+      "true": [
+        "O-blp",
+        "O-drm",
+        "O-dvv",
+        "O-ejl",
+        "O-epz",
+        "O-gfc",
+        "O-hah",
+        "O-hkh",
+        "O-mqc"
+      ],
+      "pick": [
+        "O-gfc"
+      ],
+      "p": 0.4139905151044604
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ccr",
+      "true": [
+        "O-koi"
+      ],
+      "pick": [],
+      "p": 0.6120803952975913
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ccy",
+      "true": [
+        "O-gsq",
+        "O-kpa",
+        "O-lju",
+        "O-lss"
+      ],
+      "pick": [],
+      "p": 0.31379318512184284
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cdn",
+      "true": [
+        "O-buw",
+        "O-cwc",
+        "O-drz",
+        "O-dyu",
+        "O-eqw",
+        "O-fkt",
+        "O-hvk",
+        "O-jdl",
+        "O-lue",
+        "O-mcf",
+        "O-mny",
+        "O-omf",
+        "O-pee",
+        "O-pht"
+      ],
+      "pick": [
+        "O-fkt"
+      ],
+      "p": 0.3745604909257549
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cem",
+      "true": [
+        "O-eux",
+        "O-gav",
+        "O-lti",
+        "O-ly",
+        "O-obt",
+        "O-oya",
+        "O-yp"
+      ],
+      "pick": [
+        "O-ly"
+      ],
+      "p": 0.3548294170133701
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cfq",
+      "true": [
+        "O-bzu",
+        "O-chm",
+        "O-evb",
+        "O-eve",
+        "O-exy"
+      ],
+      "pick": [
+        "O-exy"
+      ],
+      "p": 0.39503500524240187
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cgf",
+      "true": [
+        "O-cgz",
+        "O-crt",
+        "O-dhr",
+        "O-dqu",
+        "O-igs",
+        "O-ism",
+        "O-lwf",
+        "O-md"
+      ],
+      "pick": [
+        "O-dqu"
+      ],
+      "p": 0.33101241398233033
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ciz",
+      "true": [
+        "O-cia",
+        "O-hjj",
+        "O-jhg",
+        "O-jri",
+        "O-kbw",
+        "O-mfb"
+      ],
+      "pick": [
+        "O-kbw"
+      ],
+      "p": 0.26101265051155836
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ckr",
+      "true": [
+        "O-byu",
+        "O-ean",
+        "O-hos",
+        "O-kxt",
+        "O-odo",
+        "O-ogp"
+      ],
+      "pick": [
+        "O-odo"
+      ],
+      "p": 0.3267668759767191
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cln",
+      "true": [
+        "O-sw"
+      ],
+      "pick": [],
+      "p": 0.9273229842995343
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cpr",
+      "true": [
+        "O-bqi",
+        "O-gdv",
+        "O-hzk",
+        "O-koz",
+        "O-ldo",
+        "O-nyg",
+        "O-oiw"
+      ],
+      "pick": [
+        "O-gdv"
+      ],
+      "p": 0.34236941000228294
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cpx",
+      "true": [
+        "O-dfs",
+        "O-mdt"
+      ],
+      "pick": [
+        "O-mdt"
+      ],
+      "p": 0.5930443651506069
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cqk",
+      "true": [
+        "O-cmw",
+        "O-dxq",
+        "O-dxu",
+        "O-kwo",
+        "O-mea",
+        "O-muj"
+      ],
+      "pick": [],
+      "p": 0.5631091138726937
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cqm",
+      "true": [
+        "O-caf",
+        "O-czd",
+        "O-glh",
+        "O-gwl",
+        "O-kbd",
+        "O-mfv",
+        "O-nhc"
+      ],
+      "pick": [],
+      "p": 0.6098644106287814
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cqp",
+      "true": [
+        "O-hlu",
+        "O-len",
+        "O-pfn"
+      ],
+      "pick": [
+        "O-hlu"
+      ],
+      "p": 0.37670213305071343
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-csf",
+      "true": [
+        "O-dul",
+        "O-gyl",
+        "O-ihf",
+        "O-kds",
+        "O-kk",
+        "O-mre"
+      ],
+      "pick": [],
+      "p": 0.737482699608911
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cug",
+      "true": [
+        "O-ef",
+        "O-gkq",
+        "O-gkv",
+        "O-iad",
+        "O-ida",
+        "O-ixh",
+        "O-jfd",
+        "O-jue",
+        "O-nyq"
+      ],
+      "pick": [
+        "O-nyq"
+      ],
+      "p": 0.383439657775175
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cus",
+      "true": [
+        "O-jtk",
+        "O-old"
+      ],
+      "pick": [
+        "O-jtk"
+      ],
+      "p": 0.6334272341092813
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cvi",
+      "true": [
+        "O-bdz",
+        "O-hvu",
+        "O-iva",
+        "O-jou",
+        "O-kke",
+        "O-lta",
+        "O-mdc",
+        "O-wp"
+      ],
+      "pick": [
+        "O-kke"
+      ],
+      "p": 0.44520277410901427
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cvr",
+      "true": [
+        "O-bbn",
+        "O-bex",
+        "O-bqu",
+        "O-dov",
+        "O-dzx",
+        "O-ipj",
+        "O-jtr",
+        "O-laj",
+        "O-lhs",
+        "O-lks",
+        "O-mmi",
+        "O-mpk",
+        "O-ndh",
+        "O-nhg"
+      ],
+      "pick": [],
+      "p": 0.7145200751958386
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cvx",
+      "true": [
+        "O-gaq",
+        "O-gkf",
+        "O-hgh",
+        "O-jsx",
+        "O-kre",
+        "O-pcr"
+      ],
+      "pick": [
+        "O-gaq"
+      ],
+      "p": 0.2587646771658682
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cwr",
+      "true": [
+        "O-bad",
+        "O-cm",
+        "O-dyi",
+        "O-eaq",
+        "O-ge",
+        "O-jpr",
+        "O-mip",
+        "O-odv",
+        "O-osp",
+        "O-pah"
+      ],
+      "pick": [],
+      "p": 0.259921425477976
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cxg",
+      "true": [
+        "O-hly",
+        "O-hpf",
+        "O-mr",
+        "O-msh",
+        "O-nuh",
+        "O-ows",
+        "O-pei"
+      ],
+      "pick": [
+        "O-pei"
+      ],
+      "p": 0.3863404078875032
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-cyy",
+      "true": [
+        "O-bdu",
+        "O-ecc",
+        "O-fam",
+        "O-gmi",
+        "O-lne",
+        "O-lxm",
+        "O-nxg",
+        "O-ud"
+      ],
+      "pick": [
+        "O-fam"
+      ],
+      "p": 0.39244842291999593
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-czz",
+      "true": [
+        "O-bde",
+        "O-cva",
+        "O-due",
+        "O-gpg",
+        "O-hvf",
+        "O-iep",
+        "O-kjn"
+      ],
+      "pick": [],
+      "p": 0.38187734773161874
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dbl",
+      "true": [
+        "O-bdm",
+        "O-guj",
+        "O-gvm",
+        "O-izh",
+        "O-lnx",
+        "O-mfr",
+        "O-ojm",
+        "O-oym",
+        "O-vj"
+      ],
+      "pick": [
+        "O-ojm"
+      ],
+      "p": 0.3503966767129847
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dbm",
+      "true": [
+        "O-bof",
+        "O-bxl",
+        "O-cdb",
+        "O-cof",
+        "O-fwo",
+        "O-gcr",
+        "O-gxi",
+        "O-hlg",
+        "O-ibk",
+        "O-iur",
+        "O-jfw",
+        "O-jiz",
+        "O-kps",
+        "O-kvw",
+        "O-nyy",
+        "O-pfi"
+      ],
+      "pick": [
+        "O-gcr"
+      ],
+      "p": 0.3199120592901051
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dfg",
+      "true": [
+        "O-chd",
+        "O-djd",
+        "O-dkj",
+        "O-gzj",
+        "O-huj",
+        "O-tz"
+      ],
+      "pick": [
+        "O-djd"
+      ],
+      "p": 0.35075552000161175
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dge",
+      "true": [
+        "O-isj",
+        "O-ixi",
+        "O-lyu"
+      ],
+      "pick": [],
+      "p": 0.4468008437102318
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dgw",
+      "true": [
+        "O-dgh",
+        "O-dpe",
+        "O-hda",
+        "O-hsq",
+        "O-kdp",
+        "O-kr",
+        "O-nfo",
+        "O-pbl"
+      ],
+      "pick": [
+        "O-kdp"
+      ],
+      "p": 0.3575364207873396
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dhb",
+      "true": [
+        "O-hbt",
+        "O-oqd",
+        "O-otm"
+      ],
+      "pick": [
+        "O-hbt"
+      ],
+      "p": 0.4079143649353141
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dhg",
+      "true": [
+        "O-hem"
+      ],
+      "pick": [],
+      "p": 0.8942263565437801
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dhi",
+      "true": [
+        "O-dsv",
+        "O-fjt",
+        "O-fmu",
+        "O-jxp",
+        "O-lrv",
+        "O-ma",
+        "O-oxq",
+        "O-oyl",
+        "O-pbe"
+      ],
+      "pick": [
+        "O-oxq"
+      ],
+      "p": 0.23257331342068327
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-djh",
+      "true": [
+        "O-cin",
+        "O-fuu",
+        "O-fzy",
+        "O-gvl",
+        "O-ifs",
+        "O-ils",
+        "O-lvd"
+      ],
+      "pick": [],
+      "p": 0.29457125632653314
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dmi",
+      "true": [
+        "O-drf",
+        "O-icu",
+        "O-jsm",
+        "O-llj",
+        "O-mlc",
+        "O-owh"
+      ],
+      "pick": [
+        "O-drf"
+      ],
+      "p": 0.2123714041619418
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dml",
+      "true": [
+        "O-ees",
+        "O-fhx",
+        "O-kcc",
+        "O-ldb",
+        "O-lvo",
+        "O-rt"
+      ],
+      "pick": [],
+      "p": 0.4028398378029132
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dnh",
+      "true": [
+        "O-cdo",
+        "O-cry",
+        "O-fad",
+        "O-fsh",
+        "O-hps",
+        "O-hsn",
+        "O-lcu",
+        "O-oqc"
+      ],
+      "pick": [
+        "O-fsh"
+      ],
+      "p": 0.33760498867354183
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dpr",
+      "true": [
+        "O-dcf",
+        "O-fij",
+        "O-ica",
+        "O-mec",
+        "O-nul",
+        "O-uw",
+        "O-z"
+      ],
+      "pick": [
+        "O-mec"
+      ],
+      "p": 0.2512921364914801
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dpy",
+      "true": [
+        "O-fbz",
+        "O-fzi",
+        "O-mru",
+        "O-nht",
+        "O-ow",
+        "O-qd"
+      ],
+      "pick": [],
+      "p": 0.4091736203149301
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dqj",
+      "true": [
+        "O-bpa",
+        "O-dtj",
+        "O-dvh",
+        "O-eou",
+        "O-fyc",
+        "O-irq",
+        "O-iwr",
+        "O-jfb",
+        "O-npm",
+        "O-oun"
+      ],
+      "pick": [],
+      "p": 0.2598100780125195
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-drr",
+      "true": [
+        "O-jic",
+        "O-mft"
+      ],
+      "pick": [
+        "O-jic"
+      ],
+      "p": 0.39899763359587614
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dtv",
+      "true": [
+        "O-cdw",
+        "O-iaf",
+        "O-lyq"
+      ],
+      "pick": [],
+      "p": 0.34062611754719513
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dws",
+      "true": [
+        "O-evh",
+        "O-gak",
+        "O-kyu",
+        "O-ok"
+      ],
+      "pick": [],
+      "p": 0.7817978444637516
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-dzn",
+      "true": [
+        "O-bfa",
+        "O-cqv",
+        "O-dgb",
+        "O-dif",
+        "O-ejf",
+        "O-erb",
+        "O-evx",
+        "O-fsn",
+        "O-gsc",
+        "O-hvs",
+        "O-kky",
+        "O-nam",
+        "O-nik",
+        "O-nxz",
+        "O-nzo",
+        "O-th"
+      ],
+      "pick": [
+        "O-nik"
+      ],
+      "p": 0.35570864378791434
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ebq",
+      "true": [
+        "O-ggp",
+        "O-kcm",
+        "O-mgu",
+        "O-owc"
+      ],
+      "pick": [],
+      "p": 0.2808165994945687
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-eho",
+      "true": [
+        "O-bxw",
+        "O-cop",
+        "O-ebk",
+        "O-egd",
+        "O-fzk",
+        "O-ixk",
+        "O-jmg",
+        "O-ncv",
+        "O-oap"
+      ],
+      "pick": [
+        "O-fzk"
+      ],
+      "p": 0.35871635459370405
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-eje",
+      "true": [
+        "O-bim",
+        "O-cge",
+        "O-dba",
+        "O-ewd",
+        "O-hvj",
+        "O-jea",
+        "O-krx",
+        "O-mae",
+        "O-nuo",
+        "O-owi",
+        "O-wb",
+        "O-zz"
+      ],
+      "pick": [
+        "O-owi"
+      ],
+      "p": 0.4554283003592336
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-eky",
+      "true": [
+        "O-byl",
+        "O-fxc",
+        "O-gua",
+        "O-hpr",
+        "O-ito",
+        "O-jcv",
+        "O-ool"
+      ],
+      "pick": [
+        "O-hpr"
+      ],
+      "p": 0.27298018982850825
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-elx",
+      "true": [
+        "O-bzv",
+        "O-cpl",
+        "O-flb",
+        "O-job",
+        "O-kld",
+        "O-kxk",
+        "O-lsj",
+        "O-zl",
+        "O-zv"
+      ],
+      "pick": [],
+      "p": 0.39488246193602555
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-enr",
+      "true": [
+        "O-jls",
+        "O-jy",
+        "O-mp"
+      ],
+      "pick": [],
+      "p": 0.3584788882344604
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-eoh",
+      "true": [
+        "O-gcg",
+        "O-gzh",
+        "O-hcl",
+        "O-hna",
+        "O-jcr",
+        "O-jgs",
+        "O-jmr",
+        "O-kic",
+        "O-lji",
+        "O-mgo",
+        "O-mkx",
+        "O-nhs",
+        "O-nzw",
+        "O-pfb",
+        "O-tr"
+      ],
+      "pick": [
+        "O-nhs"
+      ],
+      "p": 0.2273529962829853
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-evj",
+      "true": [
+        "O-bia",
+        "O-bly",
+        "O-cpm",
+        "O-don",
+        "O-kav",
+        "O-kvl",
+        "O-mdf",
+        "O-nbm",
+        "O-opd"
+      ],
+      "pick": [],
+      "p": 0.32104690983417733
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-evm",
+      "true": [
+        "O-cal",
+        "O-cdu",
+        "O-cwa",
+        "O-err",
+        "O-fum",
+        "O-fwn",
+        "O-mhk",
+        "O-tt"
+      ],
+      "pick": [
+        "O-fwn"
+      ],
+      "p": 0.27982657101093267
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ezv",
+      "true": [
+        "O-bdf",
+        "O-hzz",
+        "O-jae",
+        "O-lvk",
+        "O-mld",
+        "O-nfq",
+        "O-nhy",
+        "O-php",
+        "O-qv"
+      ],
+      "pick": [],
+      "p": 0.41425551770872016
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fcd",
+      "true": [
+        "O-cbt",
+        "O-chz",
+        "O-cks",
+        "O-ec",
+        "O-fsc",
+        "O-fxf",
+        "O-hwo",
+        "O-ind",
+        "O-mh",
+        "O-ndu",
+        "O-nye"
+      ],
+      "pick": [],
+      "p": 0.575392883404982
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fdi",
+      "true": [
+        "O-bwb",
+        "O-con",
+        "O-edz",
+        "O-ffo",
+        "O-fqv",
+        "O-jfv"
+      ],
+      "pick": [
+        "O-bwb"
+      ],
+      "p": 0.3005118521051044
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fez",
+      "true": [
+        "O-bjg",
+        "O-dcx",
+        "O-dkd",
+        "O-esi",
+        "O-exm",
+        "O-eyv",
+        "O-fkm",
+        "O-gjc",
+        "O-gqv",
+        "O-jmt",
+        "O-kok",
+        "O-lgh",
+        "O-np",
+        "O-obl",
+        "O-okd",
+        "O-orr"
+      ],
+      "pick": [],
+      "p": 0.2720084290326304
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fmn",
+      "true": [
+        "O-cv",
+        "O-dhy",
+        "O-dua",
+        "O-eoj",
+        "O-fdm",
+        "O-ftd",
+        "O-ghm",
+        "O-gqy",
+        "O-htd",
+        "O-jsr",
+        "O-kyk",
+        "O-let",
+        "O-lhk"
+      ],
+      "pick": [
+        "O-jsr"
+      ],
+      "p": 0.5762348994744534
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fmu",
+      "true": [
+        "O-dhi",
+        "O-dsv",
+        "O-fjt",
+        "O-jxp",
+        "O-lrv",
+        "O-ma",
+        "O-oxq",
+        "O-oyl",
+        "O-pbe"
+      ],
+      "pick": [
+        "O-fjt"
+      ],
+      "p": 0.42774596352175104
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fnh",
+      "true": [
+        "O-lwk",
+        "O-pdk"
+      ],
+      "pick": [
+        "O-pdk"
+      ],
+      "p": 0.5069934979898354
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fnn",
+      "true": [
+        "O-bpf",
+        "O-dcy",
+        "O-gku",
+        "O-ja",
+        "O-jwf",
+        "O-pfw"
+      ],
+      "pick": [
+        "O-jwf"
+      ],
+      "p": 0.4733629388618987
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fnp",
+      "true": [
+        "O-bci",
+        "O-cjm",
+        "O-iqm",
+        "O-jcf",
+        "O-kfg",
+        "O-mxh",
+        "O-ngs",
+        "O-nnb"
+      ],
+      "pick": [
+        "O-mxh"
+      ],
+      "p": 0.4902151161878694
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fpd",
+      "true": [
+        "O-bdk",
+        "O-bfh",
+        "O-bfl",
+        "O-bjc",
+        "O-cbl",
+        "O-cwb",
+        "O-cxj",
+        "O-eu",
+        "O-gkr",
+        "O-hxy",
+        "O-ifa",
+        "O-imb",
+        "O-jum",
+        "O-lpw",
+        "O-neb"
+      ],
+      "pick": [
+        "O-cwb"
+      ],
+      "p": 0.7543041475606729
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fpy",
+      "true": [
+        "O-bqv",
+        "O-bvf",
+        "O-fea",
+        "O-ftw",
+        "O-hj",
+        "O-ifd",
+        "O-kge",
+        "O-kgz",
+        "O-nid",
+        "O-nij",
+        "O-nte",
+        "O-ntl",
+        "O-pt"
+      ],
+      "pick": [
+        "O-ftw"
+      ],
+      "p": 0.3001844983831025
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fqc",
+      "true": [
+        "O-ct",
+        "O-hfh",
+        "O-jqd",
+        "O-jwl",
+        "O-kxr",
+        "O-liw",
+        "O-nxh",
+        "O-ogd"
+      ],
+      "pick": [],
+      "p": 0.4484091139684331
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fsx",
+      "true": [
+        "O-dgv",
+        "O-ksh",
+        "O-npc"
+      ],
+      "pick": [
+        "O-npc"
+      ],
+      "p": 0.5358762253634397
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ftb",
+      "true": [
+        "O-bkd",
+        "O-cog",
+        "O-hun",
+        "O-ikf",
+        "O-ioy",
+        "O-kb",
+        "O-nmj"
+      ],
+      "pick": [],
+      "p": 0.3016936603115227
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ftj",
+      "true": [
+        "O-bxa",
+        "O-c",
+        "O-cpi",
+        "O-dbt",
+        "O-dta",
+        "O-egz",
+        "O-fry",
+        "O-hjq",
+        "O-ihh",
+        "O-ipk",
+        "O-irl",
+        "O-itm",
+        "O-jkz",
+        "O-jrt",
+        "O-jsp",
+        "O-jxv",
+        "O-lj",
+        "O-mjn",
+        "O-mkq",
+        "O-nai",
+        "O-qi",
+        "O-tp"
+      ],
+      "pick": [],
+      "p": 0.3003325331943051
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fuu",
+      "true": [
+        "O-cin",
+        "O-djh",
+        "O-fzy",
+        "O-gvl",
+        "O-ifs",
+        "O-ils",
+        "O-lvd"
+      ],
+      "pick": [
+        "O-djh"
+      ],
+      "p": 0.2654894909571264
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fvs",
+      "true": [
+        "O-ckb",
+        "O-ech",
+        "O-eod",
+        "O-fel",
+        "O-fui",
+        "O-gjr",
+        "O-gmy",
+        "O-jdv",
+        "O-jye",
+        "O-kgg",
+        "O-phn"
+      ],
+      "pick": [
+        "O-phn"
+      ],
+      "p": 0.465730480697427
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fvx",
+      "true": [
+        "O-bdr",
+        "O-elp",
+        "O-lfw"
+      ],
+      "pick": [],
+      "p": 0.39808312182668626
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fwn",
+      "true": [
+        "O-cal",
+        "O-cdu",
+        "O-cwa",
+        "O-err",
+        "O-evm",
+        "O-fum",
+        "O-mhk",
+        "O-tt"
+      ],
+      "pick": [
+        "O-evm"
+      ],
+      "p": 0.31218872542074
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-fza",
+      "true": [
+        "O-bys",
+        "O-fdc",
+        "O-hyz",
+        "O-jkg",
+        "O-jyb",
+        "O-loy",
+        "O-njz",
+        "O-ofu",
+        "O-vk",
+        "O-wn",
+        "O-xj"
+      ],
+      "pick": [],
+      "p": 0.18763527748160255
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gac",
+      "true": [
+        "O-dnx",
+        "O-gih",
+        "O-ixr",
+        "O-jrh",
+        "O-koy",
+        "O-lpb",
+        "O-mmr",
+        "O-nzu"
+      ],
+      "pick": [
+        "O-gih"
+      ],
+      "p": 0.3557559563801019
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gcn",
+      "true": [
+        "O-bvo",
+        "O-euy",
+        "O-fja",
+        "O-hjh",
+        "O-iuu",
+        "O-lmq",
+        "O-miu"
+      ],
+      "pick": [
+        "O-hjh"
+      ],
+      "p": 0.43620360000485736
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gcu",
+      "true": [
+        "O-bky",
+        "O-bpi",
+        "O-dcc",
+        "O-fxt",
+        "O-gpa",
+        "O-ibf",
+        "O-iwz",
+        "O-jlk",
+        "O-jom",
+        "O-jtf",
+        "O-kbf",
+        "O-ocn"
+      ],
+      "pick": [
+        "O-dcc"
+      ],
+      "p": 0.3507394488276396
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gdt",
+      "true": [
+        "O-cd",
+        "O-dhv",
+        "O-ecl",
+        "O-fiq",
+        "O-hqf",
+        "O-kbr",
+        "O-mqp",
+        "O-nem",
+        "O-oxr"
+      ],
+      "pick": [
+        "O-mqp"
+      ],
+      "p": 0.3639035663712582
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gew",
+      "true": [
+        "O-dnn",
+        "O-eff",
+        "O-oni",
+        "O-osx"
+      ],
+      "pick": [
+        "O-dnn"
+      ],
+      "p": 0.27641011340820876
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gfq",
+      "true": [
+        "O-gjs",
+        "O-hei",
+        "O-hqc",
+        "O-jht",
+        "O-jmi",
+        "O-lul",
+        "O-ojc"
+      ],
+      "pick": [
+        "O-gjs"
+      ],
+      "p": 0.5636452208821954
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gkv",
+      "true": [
+        "O-cug",
+        "O-ef",
+        "O-gkq",
+        "O-iad",
+        "O-ida",
+        "O-ixh",
+        "O-jfd",
+        "O-jue",
+        "O-nyq"
+      ],
+      "pick": [
+        "O-jfd"
+      ],
+      "p": 0.46069888001192716
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gmc",
+      "true": [
+        "O-fau"
+      ],
+      "pick": [],
+      "p": 0.7866706038957286
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gos",
+      "true": [
+        "O-buc",
+        "O-jms",
+        "O-lgu",
+        "O-lps",
+        "O-mwk",
+        "O-neq",
+        "O-oib"
+      ],
+      "pick": [
+        "O-mwk"
+      ],
+      "p": 0.3434535110039223
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gpi",
+      "true": [
+        "O-fy",
+        "O-jpl"
+      ],
+      "pick": [
+        "O-jpl"
+      ],
+      "p": 0.4491694153447158
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gqg",
+      "true": [
+        "O-bga",
+        "O-bst",
+        "O-but",
+        "O-dom",
+        "O-eox",
+        "O-ghc",
+        "O-hpd",
+        "O-ing",
+        "O-iyg",
+        "O-njj",
+        "O-nlb",
+        "O-nsu",
+        "O-one"
+      ],
+      "pick": [
+        "O-one"
+      ],
+      "p": 0.38266491650350765
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-grf",
+      "true": [
+        "O-bod",
+        "O-gka",
+        "O-gnp",
+        "O-gzz",
+        "O-otr",
+        "O-phk",
+        "O-pia"
+      ],
+      "pick": [
+        "O-otr"
+      ],
+      "p": 0.26963597600477035
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gss",
+      "true": [
+        "O-cee",
+        "O-dud",
+        "O-enw",
+        "O-esu",
+        "O-eti",
+        "O-fvz",
+        "O-fzn",
+        "O-jlu",
+        "O-jod",
+        "O-kwc",
+        "O-kyt",
+        "O-ldm",
+        "O-lkb",
+        "O-lkn",
+        "O-luw",
+        "O-mka",
+        "O-npr",
+        "O-nrp"
+      ],
+      "pick": [],
+      "p": 0.3166395902465905
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gtx",
+      "true": [
+        "O-bd",
+        "O-cfd",
+        "O-dor",
+        "O-ffm",
+        "O-kex",
+        "O-mjb"
+      ],
+      "pick": [
+        "O-kex"
+      ],
+      "p": 0.5221349065905425
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gud",
+      "true": [
+        "O-chl",
+        "O-dje",
+        "O-emk",
+        "O-gum",
+        "O-hox",
+        "O-igk",
+        "O-ilh",
+        "O-jej",
+        "O-lgy",
+        "O-nqo",
+        "O-nzk"
+      ],
+      "pick": [
+        "O-hox"
+      ],
+      "p": 0.21750180788216478
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gvo",
+      "true": [
+        "O-bsc",
+        "O-clm",
+        "O-omc",
+        "O-orz"
+      ],
+      "pick": [],
+      "p": 0.3795803046222594
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gxx",
+      "true": [
+        "O-cit",
+        "O-ebf",
+        "O-enf",
+        "O-fan",
+        "O-gzl",
+        "O-kao",
+        "O-mgm",
+        "O-mig",
+        "O-nqn"
+      ],
+      "pick": [],
+      "p": 0.4609534342914083
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-gyz",
+      "true": [
+        "O-bje",
+        "O-bjm",
+        "O-buo",
+        "O-clt",
+        "O-eme",
+        "O-gir",
+        "O-iot",
+        "O-iug",
+        "O-iut",
+        "O-jds",
+        "O-jiu",
+        "O-kfu",
+        "O-los",
+        "O-ltq",
+        "O-lwr",
+        "O-nnu",
+        "O-okg"
+      ],
+      "pick": [
+        "O-iot"
+      ],
+      "p": 0.35787189093047295
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hba",
+      "true": [
+        "O-ejg",
+        "O-ese",
+        "O-imh",
+        "O-juu",
+        "O-lsc",
+        "O-mwf",
+        "O-mwh"
+      ],
+      "pick": [
+        "O-imh"
+      ],
+      "p": 0.5773885731061911
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hdi",
+      "true": [
+        "O-bey",
+        "O-bve",
+        "O-dtc",
+        "O-gbt",
+        "O-ljr",
+        "O-nwo",
+        "O-xd"
+      ],
+      "pick": [],
+      "p": 0.43771848834439464
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hdm",
+      "true": [
+        "O-bfx",
+        "O-bws",
+        "O-cbu",
+        "O-cqo",
+        "O-csc",
+        "O-fcm",
+        "O-fpo",
+        "O-gop",
+        "O-hay",
+        "O-hsp",
+        "O-jon",
+        "O-jqq",
+        "O-lcr",
+        "O-moq",
+        "O-mtd",
+        "O-mtl",
+        "O-oia",
+        "O-pef"
+      ],
+      "pick": [
+        "O-cqo"
+      ],
+      "p": 0.5247633687055194
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hdu",
+      "true": [
+        "O-bih",
+        "O-bjf",
+        "O-bra",
+        "O-cme",
+        "O-csz",
+        "O-dxs",
+        "O-ecn",
+        "O-ekk",
+        "O-eow",
+        "O-gnf",
+        "O-gxf",
+        "O-iik",
+        "O-jlj",
+        "O-kbx",
+        "O-mbj",
+        "O-nxu",
+        "O-ozk"
+      ],
+      "pick": [
+        "O-csz"
+      ],
+      "p": 0.19537929993160466
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hfg",
+      "true": [
+        "O-lqy",
+        "O-ltg"
+      ],
+      "pick": [],
+      "p": 0.44091501288019574
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hgo",
+      "true": [
+        "O-bbi",
+        "O-eil",
+        "O-gid",
+        "O-jur",
+        "O-mms",
+        "O-mts",
+        "O-nvc",
+        "O-oka"
+      ],
+      "pick": [],
+      "p": 0.41725967001017006
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hhu",
+      "true": [
+        "O-ene",
+        "O-fdq",
+        "O-gnj",
+        "O-hzn",
+        "O-kse",
+        "O-ldf",
+        "O-lth",
+        "O-mkm",
+        "O-ra"
+      ],
+      "pick": [
+        "O-ra"
+      ],
+      "p": 0.41267221597496234
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hhz",
+      "true": [
+        "O-bbu",
+        "O-cjg",
+        "O-cnk",
+        "O-dsx",
+        "O-gfj",
+        "O-giw",
+        "O-mut",
+        "O-ogx"
+      ],
+      "pick": [],
+      "p": 0.6160094912649473
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-him",
+      "true": [
+        "O-bfj",
+        "O-gvv",
+        "O-kyf",
+        "O-lja",
+        "O-moj",
+        "O-per"
+      ],
+      "pick": [
+        "O-gvv"
+      ],
+      "p": 0.4340183466100192
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hiz",
+      "true": [
+        "O-csr",
+        "O-fuj",
+        "O-kcj",
+        "O-kdw"
+      ],
+      "pick": [
+        "O-csr"
+      ],
+      "p": 0.32102230232948903
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hkn",
+      "true": [
+        "O-btj",
+        "O-eup",
+        "O-ewk",
+        "O-exq",
+        "O-isy",
+        "O-luv"
+      ],
+      "pick": [
+        "O-btj"
+      ],
+      "p": 0.3112477506658953
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hku",
+      "true": [
+        "O-fby",
+        "O-gzo",
+        "O-htp",
+        "O-if",
+        "O-ild",
+        "O-irv",
+        "O-nkx"
+      ],
+      "pick": [
+        "O-fby"
+      ],
+      "p": 0.3147893927483282
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hkw",
+      "true": [
+        "O-bdx",
+        "O-cck",
+        "O-dva",
+        "O-dzg",
+        "O-hki",
+        "O-ihn",
+        "O-jmk",
+        "O-jvo",
+        "O-kpq",
+        "O-ngw",
+        "O-oix"
+      ],
+      "pick": [
+        "O-ihn"
+      ],
+      "p": 0.35258619759565135
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hma",
+      "true": [
+        "O-hkj",
+        "O-ieo",
+        "O-ora"
+      ],
+      "pick": [
+        "O-ora"
+      ],
+      "p": 0.5123442160414212
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hnv",
+      "true": [
+        "O-bmu",
+        "O-bqz",
+        "O-dpc",
+        "O-dyd",
+        "O-edb",
+        "O-epd",
+        "O-etx",
+        "O-gbc",
+        "O-hlo",
+        "O-jxb",
+        "O-kae",
+        "O-kzs",
+        "O-ldt",
+        "O-owa"
+      ],
+      "pick": [
+        "O-edb"
+      ],
+      "p": 0.6485002276887768
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hpv",
+      "true": [
+        "O-ccs",
+        "O-dnz",
+        "O-fgd",
+        "O-git",
+        "O-gqd",
+        "O-guh",
+        "O-hnj",
+        "O-hqn",
+        "O-jkn",
+        "O-jzy",
+        "O-kam",
+        "O-kgm",
+        "O-kki",
+        "O-ljj",
+        "O-lyv",
+        "O-onh",
+        "O-sm",
+        "O-tl"
+      ],
+      "pick": [
+        "O-ccs"
+      ],
+      "p": 0.25314261103124247
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hql",
+      "true": [
+        "O-bio",
+        "O-eir",
+        "O-ejh",
+        "O-gjt",
+        "O-gvq",
+        "O-hvp",
+        "O-jop",
+        "O-lbr",
+        "O-ljy",
+        "O-ln",
+        "O-nde",
+        "O-oys"
+      ],
+      "pick": [
+        "O-hvp"
+      ],
+      "p": 0.3597348543872947
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hru",
+      "true": [
+        "O-dhe",
+        "O-esz",
+        "O-ewp",
+        "O-hdr",
+        "O-hmb",
+        "O-icn",
+        "O-iuq",
+        "O-jhw",
+        "O-kvq",
+        "O-mho",
+        "O-nfp",
+        "O-nlw",
+        "O-oz",
+        "O-tb"
+      ],
+      "pick": [],
+      "p": 0.5160504493257635
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hsp",
+      "true": [
+        "O-bfx",
+        "O-bws",
+        "O-cbu",
+        "O-cqo",
+        "O-csc",
+        "O-fcm",
+        "O-fpo",
+        "O-gop",
+        "O-hay",
+        "O-hdm",
+        "O-jon",
+        "O-jqq",
+        "O-lcr",
+        "O-moq",
+        "O-mtd",
+        "O-mtl",
+        "O-oia",
+        "O-pef"
+      ],
+      "pick": [],
+      "p": 0.7885915651926511
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hvs",
+      "true": [
+        "O-bfa",
+        "O-cqv",
+        "O-dgb",
+        "O-dif",
+        "O-dzn",
+        "O-ejf",
+        "O-erb",
+        "O-evx",
+        "O-fsn",
+        "O-gsc",
+        "O-kky",
+        "O-nam",
+        "O-nik",
+        "O-nxz",
+        "O-nzo",
+        "O-th"
+      ],
+      "pick": [
+        "O-nik"
+      ],
+      "p": 0.2547536462634479
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hxo",
+      "true": [
+        "O-dzq",
+        "O-fiy",
+        "O-ht",
+        "O-kur",
+        "O-lvw",
+        "O-nwm",
+        "O-nxm",
+        "O-peg"
+      ],
+      "pick": [],
+      "p": 0.6585190264108269
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hzm",
+      "true": [
+        "O-bev",
+        "O-bos",
+        "O-dex",
+        "O-gas",
+        "O-iax",
+        "O-jzx",
+        "O-lox"
+      ],
+      "pick": [
+        "O-lox"
+      ],
+      "p": 0.2647108921516388
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-hzp",
+      "true": [
+        "O-dnt"
+      ],
+      "pick": [],
+      "p": 0.5389126969338188
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-icd",
+      "true": [
+        "O-bor",
+        "O-jnu",
+        "O-jox",
+        "O-kuj",
+        "O-loo",
+        "O-mmm",
+        "O-nrv"
+      ],
+      "pick": [
+        "O-mmm"
+      ],
+      "p": 0.3457256310124253
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ick",
+      "true": [
+        "O-ckh",
+        "O-em",
+        "O-eol",
+        "O-fmf",
+        "O-gsx",
+        "O-jrc",
+        "O-kmy",
+        "O-lxd",
+        "O-lxq",
+        "O-mva",
+        "O-ntk",
+        "O-ocu",
+        "O-pbc"
+      ],
+      "pick": [
+        "O-mva"
+      ],
+      "p": 0.35767999533685446
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-idk",
+      "true": [
+        "O-cab",
+        "O-myg"
+      ],
+      "pick": [
+        "O-myg"
+      ],
+      "p": 0.7702481837263202
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ieg",
+      "true": [
+        "O-bgn",
+        "O-czx",
+        "O-dlq",
+        "O-egt",
+        "O-hyt",
+        "O-isk",
+        "O-ita",
+        "O-kdd",
+        "O-kjj",
+        "O-lcg",
+        "O-nlz",
+        "O-nva",
+        "O-ono",
+        "O-opy"
+      ],
+      "pick": [
+        "O-kdd"
+      ],
+      "p": 0.5821743689921772
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ieu",
+      "true": [
+        "O-fjy",
+        "O-fkz",
+        "O-hlc",
+        "O-igm",
+        "O-kkm",
+        "O-kxd",
+        "O-myr"
+      ],
+      "pick": [
+        "O-fjy"
+      ],
+      "p": 0.3126606350366797
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ifb",
+      "true": [
+        "O-bus",
+        "O-dmd",
+        "O-hqj",
+        "O-jbi",
+        "O-jzz",
+        "O-kxn",
+        "O-lin",
+        "O-lon",
+        "O-lpd",
+        "O-lxp",
+        "O-lyl",
+        "O-njy",
+        "O-opm",
+        "O-um"
+      ],
+      "pick": [
+        "O-jbi"
+      ],
+      "p": 0.23807967793430232
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-igd",
+      "true": [
+        "O-brf",
+        "O-cac",
+        "O-cxp",
+        "O-jwp",
+        "O-klz",
+        "O-kot",
+        "O-nrk",
+        "O-nto",
+        "O-pgy"
+      ],
+      "pick": [
+        "O-nto"
+      ],
+      "p": 0.43184848860953595
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-igq",
+      "true": [
+        "O-bfq",
+        "O-ckl",
+        "O-ezn",
+        "O-gpo",
+        "O-ieh",
+        "O-ioc",
+        "O-jfj",
+        "O-jld",
+        "O-jrs",
+        "O-lcd",
+        "O-lkh",
+        "O-mlr",
+        "O-mow",
+        "O-nfd",
+        "O-nv",
+        "O-oxh"
+      ],
+      "pick": [
+        "O-nv"
+      ],
+      "p": 0.247649769146585
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-iij",
+      "true": [
+        "O-bfd",
+        "O-dhk",
+        "O-gmd",
+        "O-hfl",
+        "O-ik",
+        "O-jbt",
+        "O-mki",
+        "O-nwn"
+      ],
+      "pick": [
+        "O-gmd"
+      ],
+      "p": 0.2922195841845361
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ikk",
+      "true": [
+        "O-fcj",
+        "O-gui",
+        "O-hi",
+        "O-khd",
+        "O-nml",
+        "O-pcu"
+      ],
+      "pick": [
+        "O-nml"
+      ],
+      "p": 0.35707922530931974
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ikm",
+      "true": [
+        "O-bnb",
+        "O-brw",
+        "O-dqh",
+        "O-eao",
+        "O-fun",
+        "O-hb",
+        "O-hfc",
+        "O-hlj",
+        "O-jyz",
+        "O-ou"
+      ],
+      "pick": [
+        "O-dqh"
+      ],
+      "p": 0.24440594587641376
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ila",
+      "true": [
+        "O-exg",
+        "O-oep",
+        "O-ovh"
+      ],
+      "pick": [
+        "O-ovh"
+      ],
+      "p": 0.41745127265177434
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ilu",
+      "true": [
+        "O-bb",
+        "O-bxr",
+        "O-da",
+        "O-dih",
+        "O-eag",
+        "O-evi",
+        "O-fda",
+        "O-hui",
+        "O-lie",
+        "O-nvj",
+        "O-oft",
+        "O-ozo",
+        "O-pfe",
+        "O-sh"
+      ],
+      "pick": [
+        "O-bxr"
+      ],
+      "p": 0.3401243246957451
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-imb",
+      "true": [
+        "O-bdk",
+        "O-bfh",
+        "O-bfl",
+        "O-bjc",
+        "O-cbl",
+        "O-cwb",
+        "O-cxj",
+        "O-eu",
+        "O-fpd",
+        "O-gkr",
+        "O-hxy",
+        "O-ifa",
+        "O-jum",
+        "O-lpw",
+        "O-neb"
+      ],
+      "pick": [],
+      "p": 0.39862715085607575
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-iph",
+      "true": [
+        "O-bxs",
+        "O-ckp",
+        "O-coy",
+        "O-hng",
+        "O-kkp",
+        "O-lid",
+        "O-mjf",
+        "O-pjk"
+      ],
+      "pick": [
+        "O-lid"
+      ],
+      "p": 0.3998732839571266
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ird",
+      "true": [
+        "O-jii",
+        "O-krg"
+      ],
+      "pick": [],
+      "p": 0.5668398754220456
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-irt",
+      "true": [
+        "O-boa",
+        "O-cfg",
+        "O-fco",
+        "O-gxb",
+        "O-hm",
+        "O-hwl",
+        "O-lvi",
+        "O-vm"
+      ],
+      "pick": [
+        "O-vm"
+      ],
+      "p": 0.38539868743490086
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-irw",
+      "true": [
+        "O-ddk",
+        "O-iei",
+        "O-onc"
+      ],
+      "pick": [
+        "O-onc"
+      ],
+      "p": 0.39594072656754975
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-itq",
+      "true": [
+        "O-bgs",
+        "O-hjd",
+        "O-khv",
+        "O-lnd",
+        "O-mxv",
+        "O-nqi",
+        "O-nrz"
+      ],
+      "pick": [
+        "O-khv"
+      ],
+      "p": 0.4051974202698666
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-iuq",
+      "true": [
+        "O-dhe",
+        "O-esz",
+        "O-ewp",
+        "O-hdr",
+        "O-hmb",
+        "O-hru",
+        "O-icn",
+        "O-jhw",
+        "O-kvq",
+        "O-mho",
+        "O-nfp",
+        "O-nlw",
+        "O-oz",
+        "O-tb"
+      ],
+      "pick": [],
+      "p": 0.46843048437646717
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ivi",
+      "true": [
+        "O-fbg",
+        "O-pjr"
+      ],
+      "pick": [
+        "O-fbg"
+      ],
+      "p": 0.39634950418397924
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ixh",
+      "true": [
+        "O-cug",
+        "O-ef",
+        "O-gkq",
+        "O-gkv",
+        "O-iad",
+        "O-ida",
+        "O-jfd",
+        "O-jue",
+        "O-nyq"
+      ],
+      "pick": [],
+      "p": 0.43472943402330577
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ixq",
+      "true": [
+        "O-dbo",
+        "O-epf",
+        "O-faa",
+        "O-fgo",
+        "O-iap",
+        "O-ikw",
+        "O-ke",
+        "O-kup",
+        "O-lgt",
+        "O-lia",
+        "O-lup",
+        "O-lyt",
+        "O-noq",
+        "O-pgb",
+        "O-zd"
+      ],
+      "pick": [],
+      "p": 0.9111561855484717
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-izf",
+      "true": [
+        "O-dh",
+        "O-dln",
+        "O-fkb",
+        "O-gcv",
+        "O-gqf",
+        "O-htx",
+        "O-jxx",
+        "O-lfj"
+      ],
+      "pick": [
+        "O-htx"
+      ],
+      "p": 0.3331632143205244
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jdj",
+      "true": [
+        "O-mjk",
+        "O-oai"
+      ],
+      "pick": [],
+      "p": 0.3466457138258196
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jei",
+      "true": [
+        "O-cbk",
+        "O-fqq",
+        "O-fsj",
+        "O-nnt",
+        "O-nrs",
+        "O-nsc"
+      ],
+      "pick": [
+        "O-nnt"
+      ],
+      "p": 0.30244558756721623
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jfc",
+      "true": [
+        "O-cdc",
+        "O-dxn",
+        "O-fih",
+        "O-guf",
+        "O-hls",
+        "O-ikn",
+        "O-jui",
+        "O-knt",
+        "O-lga",
+        "O-lmd",
+        "O-nfk",
+        "O-nrt"
+      ],
+      "pick": [],
+      "p": 0.7059427416628636
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jfu",
+      "true": [
+        "O-bro",
+        "O-cnn",
+        "O-crf",
+        "O-dwn",
+        "O-dyn",
+        "O-eak",
+        "O-ecw",
+        "O-evf",
+        "O-faw",
+        "O-fig",
+        "O-gbd",
+        "O-imj",
+        "O-ins",
+        "O-jbq",
+        "O-jd",
+        "O-jli",
+        "O-jqf",
+        "O-jsl",
+        "O-ktg",
+        "O-lsy",
+        "O-lvu",
+        "O-mgb",
+        "O-mmb",
+        "O-mrh",
+        "O-pkv"
+      ],
+      "pick": [
+        "O-jsl"
+      ],
+      "p": 0.32090493216234683
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jfx",
+      "true": [
+        "O-fqm",
+        "O-jp",
+        "O-pel"
+      ],
+      "pick": [
+        "O-jp"
+      ],
+      "p": 0.5740012173592663
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jhw",
+      "true": [
+        "O-dhe",
+        "O-esz",
+        "O-ewp",
+        "O-hdr",
+        "O-hmb",
+        "O-hru",
+        "O-icn",
+        "O-iuq",
+        "O-kvq",
+        "O-mho",
+        "O-nfp",
+        "O-nlw",
+        "O-oz",
+        "O-tb"
+      ],
+      "pick": [],
+      "p": 0.47990862036144216
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jit",
+      "true": [
+        "O-kvj"
+      ],
+      "pick": [],
+      "p": 0.8492694704115825
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jiv",
+      "true": [
+        "O-dqn",
+        "O-dye",
+        "O-ezi",
+        "O-gdj",
+        "O-ggc",
+        "O-gyp",
+        "O-inn",
+        "O-jmz",
+        "O-jnq",
+        "O-kcy",
+        "O-os"
+      ],
+      "pick": [
+        "O-dqn"
+      ],
+      "p": 0.28457242779252884
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jkj",
+      "true": [
+        "O-dly",
+        "O-egh",
+        "O-fca",
+        "O-fio",
+        "O-gno",
+        "O-gpn",
+        "O-iej",
+        "O-ifv",
+        "O-jph",
+        "O-ju",
+        "O-ldi",
+        "O-lib",
+        "O-ls",
+        "O-lzj",
+        "O-mfk",
+        "O-mfo",
+        "O-oiv",
+        "O-pbd",
+        "O-pis",
+        "O-yt"
+      ],
+      "pick": [
+        "O-lib"
+      ],
+      "p": 0.2864308355535616
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jkk",
+      "true": [
+        "O-bjp",
+        "O-bpv",
+        "O-bxm",
+        "O-cvq",
+        "O-dtz",
+        "O-ewz",
+        "O-jof",
+        "O-lhb",
+        "O-mgn",
+        "O-ngg",
+        "O-okq",
+        "O-olr",
+        "O-otl",
+        "O-pij"
+      ],
+      "pick": [],
+      "p": 0.3834812919358786
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jks",
+      "true": [
+        "O-blz",
+        "O-cgg",
+        "O-dda",
+        "O-dus",
+        "O-dwz",
+        "O-kqt",
+        "O-ldv",
+        "O-lqf",
+        "O-mak",
+        "O-mdg"
+      ],
+      "pick": [
+        "O-dwz"
+      ],
+      "p": 0.4943293980838936
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jkw",
+      "true": [
+        "O-clh",
+        "O-dbp",
+        "O-ecb",
+        "O-jcm",
+        "O-ldu",
+        "O-lg",
+        "O-nks",
+        "O-non",
+        "O-oat",
+        "O-pdi"
+      ],
+      "pick": [
+        "O-ldu"
+      ],
+      "p": 0.19994763546527777
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jmm",
+      "true": [
+        "O-deq",
+        "O-dtr",
+        "O-emt"
+      ],
+      "pick": [
+        "O-emt"
+      ],
+      "p": 0.5010758484450408
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jmq",
+      "true": [
+        "O-cbm",
+        "O-chk",
+        "O-cid",
+        "O-frp",
+        "O-iun",
+        "O-kht",
+        "O-kqa",
+        "O-ltu",
+        "O-ois",
+        "O-olh",
+        "O-ovq",
+        "O-pjj"
+      ],
+      "pick": [
+        "O-cid"
+      ],
+      "p": 0.33535114680225614
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jqa",
+      "true": [
+        "O-ejr",
+        "O-hev",
+        "O-hot",
+        "O-huv",
+        "O-inp",
+        "O-lex",
+        "O-mhb",
+        "O-ole"
+      ],
+      "pick": [],
+      "p": 0.4559795616289084
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jri",
+      "true": [
+        "O-cia",
+        "O-ciz",
+        "O-hjj",
+        "O-jhg",
+        "O-kbw",
+        "O-mfb"
+      ],
+      "pick": [
+        "O-mfb"
+      ],
+      "p": 0.5522718920232942
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jsn",
+      "true": [
+        "O-bfy",
+        "O-fyz",
+        "O-hhj",
+        "O-jpx",
+        "O-mwt",
+        "O-ofj"
+      ],
+      "pick": [
+        "O-fyz"
+      ],
+      "p": 0.41535480534514824
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jtw",
+      "true": [
+        "O-cxi",
+        "O-czn",
+        "O-opz"
+      ],
+      "pick": [
+        "O-opz"
+      ],
+      "p": 0.4543557668415779
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jup",
+      "true": [
+        "O-cfm",
+        "O-dsc",
+        "O-dss",
+        "O-ekq",
+        "O-hlv",
+        "O-iyw",
+        "O-jep",
+        "O-lci",
+        "O-ler",
+        "O-nox",
+        "O-obp",
+        "O-oks",
+        "O-zx"
+      ],
+      "pick": [],
+      "p": 0.2807444512556916
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jve",
+      "true": [
+        "O-ggn",
+        "O-hra",
+        "O-nre"
+      ],
+      "pick": [
+        "O-hra"
+      ],
+      "p": 0.5582474100203222
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jvk",
+      "true": [
+        "O-gjz"
+      ],
+      "pick": [
+        "O-gjz"
+      ],
+      "p": 0.8195833745970484
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-jzj",
+      "true": [
+        "O-bai",
+        "O-dbn",
+        "O-gfv",
+        "O-ipz",
+        "O-jsv",
+        "O-nkg"
+      ],
+      "pick": [
+        "O-gfv"
+      ],
+      "p": 0.2513233359988404
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kdj",
+      "true": [
+        "O-btr",
+        "O-cws",
+        "O-fcy",
+        "O-nao",
+        "O-nce",
+        "O-ntb"
+      ],
+      "pick": [
+        "O-nce"
+      ],
+      "p": 0.5896748585176625
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kdo",
+      "true": [
+        "O-gmn",
+        "O-hcx",
+        "O-lnu",
+        "O-mjv",
+        "O-mnl",
+        "O-muy",
+        "O-nfe"
+      ],
+      "pick": [],
+      "p": 0.45430268996156237
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kfv",
+      "true": [
+        "O-cai",
+        "O-dey",
+        "O-elc",
+        "O-eoe",
+        "O-eqq",
+        "O-ett",
+        "O-eyh",
+        "O-fqi",
+        "O-ftm",
+        "O-hfq",
+        "O-hod",
+        "O-jsb",
+        "O-juf",
+        "O-jxj",
+        "O-kcn",
+        "O-kjw",
+        "O-klc",
+        "O-lzg",
+        "O-maa",
+        "O-muw",
+        "O-nas",
+        "O-nlg",
+        "O-pr",
+        "O-zu"
+      ],
+      "pick": [
+        "O-fqi"
+      ],
+      "p": 0.38349295374665443
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-khv",
+      "true": [
+        "O-bgs",
+        "O-hjd",
+        "O-itq",
+        "O-lnd",
+        "O-mxv",
+        "O-nqi",
+        "O-nrz"
+      ],
+      "pick": [
+        "O-mxv"
+      ],
+      "p": 0.2937332652802034
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kkg",
+      "true": [
+        "O-bye",
+        "O-coe",
+        "O-gzw",
+        "O-mrw",
+        "O-orj",
+        "O-owm"
+      ],
+      "pick": [
+        "O-gzw"
+      ],
+      "p": 0.2594619094640987
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kks",
+      "true": [
+        "O-bkk",
+        "O-dgz",
+        "O-dlv",
+        "O-dzr",
+        "O-gws",
+        "O-jcq",
+        "O-ktd",
+        "O-mej"
+      ],
+      "pick": [
+        "O-dlv"
+      ],
+      "p": 0.469279532491895
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kmi",
+      "true": [
+        "O-bnq",
+        "O-dtf",
+        "O-faj",
+        "O-gio",
+        "O-hjb",
+        "O-jzv",
+        "O-kej",
+        "O-liv",
+        "O-lkr",
+        "O-nkw",
+        "O-nyx",
+        "O-ord",
+        "O-oyb",
+        "O-phf"
+      ],
+      "pick": [
+        "O-kej"
+      ],
+      "p": 0.5193822006715685
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kng",
+      "true": [
+        "O-ghf",
+        "O-lca",
+        "O-men",
+        "O-mvs"
+      ],
+      "pick": [
+        "O-ghf"
+      ],
+      "p": 0.3720596597943728
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kra",
+      "true": [
+        "O-beu",
+        "O-bjb",
+        "O-ckv",
+        "O-cto",
+        "O-iqn",
+        "O-nob"
+      ],
+      "pick": [
+        "O-bjb"
+      ],
+      "p": 0.2768636796344324
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ksq",
+      "true": [
+        "O-baw",
+        "O-cjz",
+        "O-cpu",
+        "O-exi",
+        "O-ghr",
+        "O-inf",
+        "O-itl",
+        "O-jbp",
+        "O-kzf"
+      ],
+      "pick": [],
+      "p": 0.45612360606312297
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kuf",
+      "true": [
+        "O-dmm",
+        "O-faq",
+        "O-fug",
+        "O-hkd",
+        "O-igb",
+        "O-imq",
+        "O-iqh",
+        "O-itb",
+        "O-llr",
+        "O-oxy"
+      ],
+      "pick": [
+        "O-imq"
+      ],
+      "p": 0.25417362780141073
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kuo",
+      "true": [
+        "O-bu",
+        "O-dpl",
+        "O-esf",
+        "O-gaw",
+        "O-hyv",
+        "O-mte",
+        "O-ous"
+      ],
+      "pick": [
+        "O-bu"
+      ],
+      "p": 0.27591180031543
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-kyz",
+      "true": [
+        "O-ccp",
+        "O-diz",
+        "O-dpq",
+        "O-elv",
+        "O-gnr",
+        "O-iti",
+        "O-izl",
+        "O-lwb",
+        "O-odt",
+        "O-ojv",
+        "O-orw",
+        "O-oss"
+      ],
+      "pick": [
+        "O-odt"
+      ],
+      "p": 0.4884419976393427
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-laf",
+      "true": [
+        "O-cdl",
+        "O-cko",
+        "O-emq",
+        "O-epi",
+        "O-eum",
+        "O-jfo",
+        "O-jzf",
+        "O-m",
+        "O-ors"
+      ],
+      "pick": [
+        "O-jfo"
+      ],
+      "p": 0.2806193079668367
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lbm",
+      "true": [
+        "O-bgo",
+        "O-coh",
+        "O-cph",
+        "O-dfo",
+        "O-dmf",
+        "O-exh",
+        "O-gjm",
+        "O-hqa",
+        "O-hqb",
+        "O-kbi",
+        "O-kod",
+        "O-pig",
+        "O-piq"
+      ],
+      "pick": [
+        "O-kbi"
+      ],
+      "p": 0.394860499607654
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ldj",
+      "true": [
+        "O-bzp",
+        "O-dgx",
+        "O-edv",
+        "O-ffq",
+        "O-hmr",
+        "O-lri",
+        "O-nnx",
+        "O-owq"
+      ],
+      "pick": [
+        "O-edv"
+      ],
+      "p": 0.46161396388979603
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lec",
+      "true": [
+        "O-cly",
+        "O-dpo",
+        "O-dzl",
+        "O-fhl",
+        "O-hdc",
+        "O-hgi",
+        "O-hwu",
+        "O-nwd",
+        "O-oca",
+        "O-oob"
+      ],
+      "pick": [
+        "O-oob"
+      ],
+      "p": 0.46600362459880323
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lft",
+      "true": [
+        "O-eyn",
+        "O-ghh",
+        "O-goo",
+        "O-msw",
+        "O-oke",
+        "O-sx"
+      ],
+      "pick": [],
+      "p": 0.4202626849269797
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lgz",
+      "true": [
+        "O-dum",
+        "O-otb"
+      ],
+      "pick": [],
+      "p": 0.34759586123076963
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lhi",
+      "true": [
+        "O-efe",
+        "O-irp",
+        "O-iso",
+        "O-jki",
+        "O-mnq",
+        "O-nzg",
+        "O-oce"
+      ],
+      "pick": [
+        "O-irp"
+      ],
+      "p": 0.4503293741426481
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lin",
+      "true": [
+        "O-bus",
+        "O-dmd",
+        "O-hqj",
+        "O-ifb",
+        "O-jbi",
+        "O-jzz",
+        "O-kxn",
+        "O-lon",
+        "O-lpd",
+        "O-lxp",
+        "O-lyl",
+        "O-njy",
+        "O-opm",
+        "O-um"
+      ],
+      "pick": [
+        "O-kxn"
+      ],
+      "p": 0.1923756924732971
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ljc",
+      "true": [
+        "O-dwt",
+        "O-nut"
+      ],
+      "pick": [],
+      "p": 0.9228171368181008
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ljj",
+      "true": [
+        "O-ccs",
+        "O-dnz",
+        "O-fgd",
+        "O-git",
+        "O-gqd",
+        "O-guh",
+        "O-hnj",
+        "O-hpv",
+        "O-hqn",
+        "O-jkn",
+        "O-jzy",
+        "O-kam",
+        "O-kgm",
+        "O-kki",
+        "O-lyv",
+        "O-onh",
+        "O-sm",
+        "O-tl"
+      ],
+      "pick": [
+        "O-kam"
+      ],
+      "p": 0.24453113197553553
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lkh",
+      "true": [
+        "O-bfq",
+        "O-ckl",
+        "O-ezn",
+        "O-gpo",
+        "O-ieh",
+        "O-igq",
+        "O-ioc",
+        "O-jfj",
+        "O-jld",
+        "O-jrs",
+        "O-lcd",
+        "O-mlr",
+        "O-mow",
+        "O-nfd",
+        "O-nv",
+        "O-oxh"
+      ],
+      "pick": [
+        "O-jld"
+      ],
+      "p": 0.37198962877621555
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lkq",
+      "true": [
+        "O-ctq",
+        "O-epx",
+        "O-isl"
+      ],
+      "pick": [
+        "O-isl"
+      ],
+      "p": 0.33217236428666624
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-llt",
+      "true": [
+        "O-gxk",
+        "O-llw",
+        "O-sz"
+      ],
+      "pick": [],
+      "p": 0.7452471325936962
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lmp",
+      "true": [
+        "O-mfl",
+        "O-oet"
+      ],
+      "pick": [
+        "O-mfl"
+      ],
+      "p": 0.507881460262735
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lmq",
+      "true": [
+        "O-bvo",
+        "O-euy",
+        "O-fja",
+        "O-gcn",
+        "O-hjh",
+        "O-iuu",
+        "O-miu"
+      ],
+      "pick": [],
+      "p": 0.3126707310306706
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lmu",
+      "true": [
+        "O-bhm",
+        "O-bip",
+        "O-dpz",
+        "O-dwe",
+        "O-efk",
+        "O-gdp",
+        "O-hoj",
+        "O-imo",
+        "O-jvh",
+        "O-noc",
+        "O-ofc",
+        "O-onk",
+        "O-pbq",
+        "O-pv"
+      ],
+      "pick": [
+        "O-imo"
+      ],
+      "p": 0.41379629639018967
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lnp",
+      "true": [
+        "O-bll",
+        "O-cok",
+        "O-duj",
+        "O-erv",
+        "O-hjz",
+        "O-hrj",
+        "O-knz",
+        "O-kqq",
+        "O-lfv"
+      ],
+      "pick": [],
+      "p": 0.8251148961146684
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lpk",
+      "true": [
+        "O-bnr",
+        "O-cmk",
+        "O-doj",
+        "O-gyy",
+        "O-lor",
+        "O-mch",
+        "O-xf"
+      ],
+      "pick": [],
+      "p": 0.4865421093345871
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lru",
+      "true": [
+        "O-htk",
+        "O-iwk",
+        "O-jny",
+        "O-kzn"
+      ],
+      "pick": [],
+      "p": 0.31368295193395396
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lsb",
+      "true": [
+        "O-cgx",
+        "O-cvk",
+        "O-esl",
+        "O-ess",
+        "O-gol",
+        "O-ifu",
+        "O-jfs",
+        "O-jge",
+        "O-nrf",
+        "O-ooh",
+        "O-pec"
+      ],
+      "pick": [
+        "O-ooh"
+      ],
+      "p": 0.2293303123832223
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lsr",
+      "true": [
+        "O-cso",
+        "O-dae",
+        "O-dpj",
+        "O-ixz",
+        "O-lqh",
+        "O-lwe",
+        "O-mbh",
+        "O-nhr"
+      ],
+      "pick": [
+        "O-ixz"
+      ],
+      "p": 0.3928657326818882
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lvl",
+      "true": [
+        "O-bqx",
+        "O-lxu"
+      ],
+      "pick": [
+        "O-bqx"
+      ],
+      "p": 0.3856710794044649
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lxy",
+      "true": [
+        "O-btt",
+        "O-bvq",
+        "O-csl",
+        "O-cur",
+        "O-eqp",
+        "O-huc",
+        "O-kwt"
+      ],
+      "pick": [
+        "O-kwt"
+      ],
+      "p": 0.37616280128407364
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lxz",
+      "true": [
+        "O-bji",
+        "O-bxy",
+        "O-crq",
+        "O-dwc",
+        "O-fgg",
+        "O-fpm",
+        "O-kpr",
+        "O-mvm",
+        "O-nxo"
+      ],
+      "pick": [],
+      "p": 0.31866288714706864
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lyc",
+      "true": [
+        "O-dvx",
+        "O-fbe",
+        "O-hti",
+        "O-jxd",
+        "O-mzi",
+        "O-olm"
+      ],
+      "pick": [],
+      "p": 0.2686608410664775
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-lye",
+      "true": [
+        "O-bbj",
+        "O-bdg",
+        "O-hcp",
+        "O-lhl",
+        "O-mar",
+        "O-neh",
+        "O-nuj",
+        "O-wi"
+      ],
+      "pick": [
+        "O-hcp"
+      ],
+      "p": 0.32196887578366784
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-man",
+      "true": [
+        "O-bqy",
+        "O-cdg"
+      ],
+      "pick": [
+        "O-cdg"
+      ],
+      "p": 0.57397164562146
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mbu",
+      "true": [
+        "O-bhb",
+        "O-cef",
+        "O-cgb",
+        "O-ctm",
+        "O-fty",
+        "O-gya",
+        "O-ha",
+        "O-lxf",
+        "O-mxp",
+        "O-ndt",
+        "O-oim",
+        "O-ooi",
+        "O-oyr",
+        "O-pct"
+      ],
+      "pick": [
+        "O-lxf"
+      ],
+      "p": 0.34554785114980696
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mdg",
+      "true": [
+        "O-blz",
+        "O-cgg",
+        "O-dda",
+        "O-dus",
+        "O-dwz",
+        "O-jks",
+        "O-kqt",
+        "O-ldv",
+        "O-lqf",
+        "O-mak"
+      ],
+      "pick": [
+        "O-dwz"
+      ],
+      "p": 0.212278191328456
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mdw",
+      "true": [
+        "O-bsy",
+        "O-ccb",
+        "O-ejo",
+        "O-gft",
+        "O-gri",
+        "O-igy",
+        "O-ijj",
+        "O-ioa",
+        "O-jjb",
+        "O-lfq",
+        "O-no",
+        "O-oyq"
+      ],
+      "pick": [],
+      "p": 0.4747131068979329
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mfg",
+      "true": [
+        "O-egv",
+        "O-gds",
+        "O-jjp",
+        "O-krv",
+        "O-mfz",
+        "O-nfr",
+        "O-rr"
+      ],
+      "pick": [],
+      "p": 0.32601336227574274
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mfz",
+      "true": [
+        "O-egv",
+        "O-gds",
+        "O-jjp",
+        "O-krv",
+        "O-mfg",
+        "O-nfr",
+        "O-rr"
+      ],
+      "pick": [
+        "O-jjp"
+      ],
+      "p": 0.35102652372719334
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mga",
+      "true": [
+        "O-jpm",
+        "O-niz",
+        "O-ost",
+        "O-owf",
+        "O-qx",
+        "O-rg",
+        "O-wy"
+      ],
+      "pick": [
+        "O-niz"
+      ],
+      "p": 0.32794342430962126
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mgv",
+      "true": [
+        "O-blo",
+        "O-bqq",
+        "O-cls",
+        "O-eqm",
+        "O-fpv",
+        "O-hkz",
+        "O-jm",
+        "O-jns",
+        "O-kah",
+        "O-kys",
+        "O-lgd",
+        "O-nrl",
+        "O-oem",
+        "O-rh"
+      ],
+      "pick": [],
+      "p": 0.4383896709252737
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-miu",
+      "true": [
+        "O-bvo",
+        "O-euy",
+        "O-fja",
+        "O-gcn",
+        "O-hjh",
+        "O-iuu",
+        "O-lmq"
+      ],
+      "pick": [],
+      "p": 0.564344877993018
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mjm",
+      "true": [
+        "O-eeg",
+        "O-fpn",
+        "O-gbg",
+        "O-hea",
+        "O-hub",
+        "O-io",
+        "O-knr",
+        "O-kpg"
+      ],
+      "pick": [
+        "O-eeg"
+      ],
+      "p": 0.32493561683783356
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mno",
+      "true": [
+        "O-cgy",
+        "O-eea",
+        "O-ela",
+        "O-feb",
+        "O-fwa",
+        "O-hso",
+        "O-isu",
+        "O-mmp"
+      ],
+      "pick": [
+        "O-ela"
+      ],
+      "p": 0.44843572758180245
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mps",
+      "true": [
+        "O-bec",
+        "O-cpg",
+        "O-ebn",
+        "O-jkx",
+        "O-lsm",
+        "O-lx",
+        "O-mqo",
+        "O-ngo",
+        "O-nur",
+        "O-pac"
+      ],
+      "pick": [
+        "O-ebn"
+      ],
+      "p": 0.2624743461117441
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-mro",
+      "true": [
+        "O-gjq"
+      ],
+      "pick": [],
+      "p": 0.6115068848206157
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-msi",
+      "true": [
+        "O-jbh"
+      ],
+      "pick": [
+        "O-jbh"
+      ],
+      "p": 0.8526697680447901
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-myz",
+      "true": [
+        "O-chr",
+        "O-ggj",
+        "O-giu",
+        "O-gtb",
+        "O-gv",
+        "O-jqc",
+        "O-lgf",
+        "O-myn",
+        "O-oag"
+      ],
+      "pick": [
+        "O-giu"
+      ],
+      "p": 0.2659187092130003
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nac",
+      "true": [
+        "O-bnv",
+        "O-cjn",
+        "O-dmt",
+        "O-dmw",
+        "O-hcz",
+        "O-jev",
+        "O-jjq",
+        "O-joj",
+        "O-kpz",
+        "O-lix",
+        "O-lpi",
+        "O-ltm",
+        "O-mas",
+        "O-ngj",
+        "O-nic",
+        "O-nvx",
+        "O-ook",
+        "O-oww"
+      ],
+      "pick": [
+        "O-nvx"
+      ],
+      "p": 0.17621248774600257
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ncc",
+      "true": [
+        "O-bjd",
+        "O-bnx",
+        "O-cua",
+        "O-etm",
+        "O-lub",
+        "O-zo"
+      ],
+      "pick": [
+        "O-bnx"
+      ],
+      "p": 0.23645338080024142
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ncf",
+      "true": [
+        "O-kct",
+        "O-lnb",
+        "O-pbv"
+      ],
+      "pick": [
+        "O-pbv"
+      ],
+      "p": 0.7717467824377688
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nci",
+      "true": [
+        "O-bgq",
+        "O-cub",
+        "O-dkz",
+        "O-fhs",
+        "O-gam",
+        "O-hsy",
+        "O-icy",
+        "O-lk",
+        "O-mnk"
+      ],
+      "pick": [
+        "O-bgq"
+      ],
+      "p": 0.3013250661001355
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nfh",
+      "true": [
+        "O-bqr"
+      ],
+      "pick": [],
+      "p": 0.6248140530361872
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nfj",
+      "true": [
+        "O-fpt",
+        "O-lei",
+        "O-llk",
+        "O-nky",
+        "O-olz",
+        "O-pep"
+      ],
+      "pick": [],
+      "p": 0.47733767922040804
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nga",
+      "true": [
+        "O-crk",
+        "O-dqe",
+        "O-epu",
+        "O-gsh",
+        "O-hqm",
+        "O-icz",
+        "O-ifm",
+        "O-ims",
+        "O-jsc",
+        "O-kaw",
+        "O-qr"
+      ],
+      "pick": [
+        "O-hqm"
+      ],
+      "p": 0.30762677651163867
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nhb",
+      "true": [
+        "O-cer",
+        "O-exc",
+        "O-fav"
+      ],
+      "pick": [
+        "O-fav"
+      ],
+      "p": 0.5296435962076913
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nhd",
+      "true": [
+        "O-bmd",
+        "O-bnt",
+        "O-bwq",
+        "O-gaa",
+        "O-izq",
+        "O-mpx",
+        "O-nsl",
+        "O-nwy",
+        "O-ohq"
+      ],
+      "pick": [],
+      "p": 0.35467416475637265
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nhv",
+      "true": [
+        "O-hlk",
+        "O-kvh",
+        "O-lrq"
+      ],
+      "pick": [
+        "O-hlk"
+      ],
+      "p": 0.4423614145721075
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nhx",
+      "true": [
+        "O-dau",
+        "O-fqa",
+        "O-gzp",
+        "O-hlq",
+        "O-hne",
+        "O-hxs",
+        "O-kft",
+        "O-krl",
+        "O-lgq",
+        "O-llp",
+        "O-mpe",
+        "O-nhq"
+      ],
+      "pick": [],
+      "p": 0.5662193461924153
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-njd",
+      "true": [
+        "O-bfz",
+        "O-cou",
+        "O-dbs",
+        "O-fjl",
+        "O-iwx",
+        "O-jw",
+        "O-mmx",
+        "O-nxi"
+      ],
+      "pick": [],
+      "p": 0.376565888154744
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nkq",
+      "true": [
+        "O-gtz",
+        "O-ldr",
+        "O-lff",
+        "O-ltb",
+        "O-nek",
+        "O-nth",
+        "O-ong",
+        "O-oqq",
+        "O-vx"
+      ],
+      "pick": [
+        "O-gtz"
+      ],
+      "p": 0.520262188312492
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nla",
+      "true": [
+        "O-lpp",
+        "O-mvn",
+        "O-nlj"
+      ],
+      "pick": [
+        "O-mvn"
+      ],
+      "p": 0.7007620298882529
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nsu",
+      "true": [
+        "O-bga",
+        "O-bst",
+        "O-but",
+        "O-dom",
+        "O-eox",
+        "O-ghc",
+        "O-gqg",
+        "O-hpd",
+        "O-ing",
+        "O-iyg",
+        "O-njj",
+        "O-nlb",
+        "O-one"
+      ],
+      "pick": [
+        "O-one"
+      ],
+      "p": 0.3885654413117941
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ntb",
+      "true": [
+        "O-btr",
+        "O-cws",
+        "O-fcy",
+        "O-kdj",
+        "O-nao",
+        "O-nce"
+      ],
+      "pick": [
+        "O-nao"
+      ],
+      "p": 0.5543717418271332
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ntd",
+      "true": [
+        "O-cga",
+        "O-ehe",
+        "O-ijq",
+        "O-mev",
+        "O-ohp",
+        "O-pcb"
+      ],
+      "pick": [],
+      "p": 0.7952649555131416
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nwo",
+      "true": [
+        "O-bey",
+        "O-bve",
+        "O-dtc",
+        "O-gbt",
+        "O-hdi",
+        "O-ljr",
+        "O-xd"
+      ],
+      "pick": [
+        "O-dtc"
+      ],
+      "p": 0.38897897587397795
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nwu",
+      "true": [
+        "O-bov",
+        "O-cnf",
+        "O-cxs",
+        "O-dtp",
+        "O-edj",
+        "O-fdb",
+        "O-idz",
+        "O-imk",
+        "O-lwa",
+        "O-nmc"
+      ],
+      "pick": [],
+      "p": 0.4101292041930884
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-nxt",
+      "true": [
+        "O-cti",
+        "O-dfh",
+        "O-flz",
+        "O-jtt",
+        "O-mac",
+        "O-mgg",
+        "O-mqt",
+        "O-mxw",
+        "O-ohg",
+        "O-oqt"
+      ],
+      "pick": [
+        "O-mqt"
+      ],
+      "p": 0.49842320547759533
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-oaa",
+      "true": [
+        "O-csa",
+        "O-day",
+        "O-fvk",
+        "O-gil",
+        "O-hoy",
+        "O-krb",
+        "O-lzv",
+        "O-mzn"
+      ],
+      "pick": [
+        "O-krb"
+      ],
+      "p": 0.29136533043284174
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ocv",
+      "true": [
+        "O-bkb",
+        "O-chf",
+        "O-cvv",
+        "O-eov",
+        "O-eyr",
+        "O-fni",
+        "O-gez",
+        "O-hoe",
+        "O-ibh",
+        "O-izx",
+        "O-kma",
+        "O-lav",
+        "O-lmc",
+        "O-mbd"
+      ],
+      "pick": [
+        "O-mbd"
+      ],
+      "p": 0.2191866176272801
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-oey",
+      "true": [
+        "O-guo",
+        "O-jjl",
+        "O-joa",
+        "O-jqn",
+        "O-kh",
+        "O-knl",
+        "O-ldn",
+        "O-lir",
+        "O-ogm",
+        "O-pkm",
+        "O-so"
+      ],
+      "pick": [
+        "O-pkm"
+      ],
+      "p": 0.289111657805955
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ofs",
+      "true": [
+        "O-bmk",
+        "O-bug",
+        "O-cx",
+        "O-jov",
+        "O-nmy",
+        "O-okz",
+        "O-olc",
+        "O-oyn"
+      ],
+      "pick": [
+        "O-oyn"
+      ],
+      "p": 0.2905439450020507
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-oid",
+      "true": [
+        "O-bfp",
+        "O-bvy",
+        "O-gsn",
+        "O-hcy",
+        "O-ifo",
+        "O-iwe",
+        "O-jkd",
+        "O-kmg",
+        "O-kto",
+        "O-lnf",
+        "O-n"
+      ],
+      "pick": [
+        "O-hcy"
+      ],
+      "p": 0.5151349063861825
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-okj",
+      "true": [
+        "O-bmv",
+        "O-dcn",
+        "O-fbw",
+        "O-gu",
+        "O-mtn",
+        "O-ndf"
+      ],
+      "pick": [],
+      "p": 0.5059991872663475
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-olp",
+      "true": [
+        "O-bvs",
+        "O-dnc",
+        "O-ehd",
+        "O-fzw",
+        "O-kij",
+        "O-lv",
+        "O-pir"
+      ],
+      "pick": [
+        "O-bvs"
+      ],
+      "p": 0.49161198099613074
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ols",
+      "true": [
+        "O-bkj",
+        "O-bri",
+        "O-cgh",
+        "O-eyi",
+        "O-gdz",
+        "O-gi",
+        "O-log",
+        "O-mbm",
+        "O-oof"
+      ],
+      "pick": [
+        "O-oof"
+      ],
+      "p": 0.3073858740020821
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-omw",
+      "true": [
+        "O-fof"
+      ],
+      "pick": [],
+      "p": 0.5600116075857065
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ooj",
+      "true": [
+        "O-beh",
+        "O-emr",
+        "O-fcq",
+        "O-fq",
+        "O-glv",
+        "O-ipt",
+        "O-kvr",
+        "O-pjo"
+      ],
+      "pick": [
+        "O-beh"
+      ],
+      "p": 0.28018177879318024
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-opi",
+      "true": [
+        "O-bbc",
+        "O-bss",
+        "O-bze",
+        "O-cmy",
+        "O-dnk",
+        "O-ete",
+        "O-fyg",
+        "O-gxe",
+        "O-hil",
+        "O-hio",
+        "O-iea",
+        "O-itx",
+        "O-kuu",
+        "O-lay",
+        "O-maw",
+        "O-mcl",
+        "O-nel",
+        "O-ntv",
+        "O-nyo",
+        "O-oja",
+        "O-pda",
+        "O-tv"
+      ],
+      "pick": [],
+      "p": 0.5780370408971959
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-opm",
+      "true": [
+        "O-bus",
+        "O-dmd",
+        "O-hqj",
+        "O-ifb",
+        "O-jbi",
+        "O-jzz",
+        "O-kxn",
+        "O-lin",
+        "O-lon",
+        "O-lpd",
+        "O-lxp",
+        "O-lyl",
+        "O-njy",
+        "O-um"
+      ],
+      "pick": [
+        "O-dmd"
+      ],
+      "p": 0.32209740482752675
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-oqt",
+      "true": [
+        "O-cti",
+        "O-dfh",
+        "O-flz",
+        "O-jtt",
+        "O-mac",
+        "O-mgg",
+        "O-mqt",
+        "O-mxw",
+        "O-nxt",
+        "O-ohg"
+      ],
+      "pick": [],
+      "p": 0.49738818544626867
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ord",
+      "true": [
+        "O-bnq",
+        "O-dtf",
+        "O-faj",
+        "O-gio",
+        "O-hjb",
+        "O-jzv",
+        "O-kej",
+        "O-kmi",
+        "O-liv",
+        "O-lkr",
+        "O-nkw",
+        "O-nyx",
+        "O-oyb",
+        "O-phf"
+      ],
+      "pick": [
+        "O-bnq"
+      ],
+      "p": 0.34339706882777227
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ori",
+      "true": [
+        "O-ui"
+      ],
+      "pick": [],
+      "p": 0.8328503755316868
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-orr",
+      "true": [
+        "O-bjg",
+        "O-dcx",
+        "O-dkd",
+        "O-esi",
+        "O-exm",
+        "O-eyv",
+        "O-fez",
+        "O-fkm",
+        "O-gjc",
+        "O-gqv",
+        "O-jmt",
+        "O-kok",
+        "O-lgh",
+        "O-np",
+        "O-obl",
+        "O-okd"
+      ],
+      "pick": [
+        "O-exm"
+      ],
+      "p": 0.4006207251843825
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-ota",
+      "true": [
+        "O-bmm",
+        "O-dib",
+        "O-fcr",
+        "O-fka",
+        "O-fsl",
+        "O-hug",
+        "O-hws",
+        "O-iff",
+        "O-lao",
+        "O-lxi",
+        "O-mjx",
+        "O-mx",
+        "O-okt",
+        "O-ore",
+        "O-xu"
+      ],
+      "pick": [
+        "O-mjx"
+      ],
+      "p": 0.31173943864923764
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-owg",
+      "true": [
+        "O-biu",
+        "O-egw",
+        "O-eud",
+        "O-jrr",
+        "O-jta",
+        "O-lbk",
+        "O-oxs"
+      ],
+      "pick": [],
+      "p": 0.4792408977354395
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-oxy",
+      "true": [
+        "O-dmm",
+        "O-faq",
+        "O-fug",
+        "O-hkd",
+        "O-igb",
+        "O-imq",
+        "O-iqh",
+        "O-itb",
+        "O-kuf",
+        "O-llr"
+      ],
+      "pick": [
+        "O-faq"
+      ],
+      "p": 0.2487120238018624
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-oyh",
+      "true": [
+        "O-iow"
+      ],
+      "pick": [
+        "O-iow"
+      ],
+      "p": 0.636181838473492
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-pbx",
+      "true": [
+        "O-fep",
+        "O-lep"
+      ],
+      "pick": [
+        "O-lep"
+      ],
+      "p": 0.50097596705789
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-pdj",
+      "true": [
+        "O-cez",
+        "O-gmm",
+        "O-kyl",
+        "O-nbz",
+        "O-nip",
+        "O-pce",
+        "O-xm"
+      ],
+      "pick": [
+        "O-nip"
+      ],
+      "p": 0.2880490555656118
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-pjg",
+      "true": [
+        "O-ix",
+        "O-ofb",
+        "O-pck"
+      ],
+      "pick": [
+        "O-ix"
+      ],
+      "p": 0.5785482207321236
+    },
+    {
+      "case": "wdc-products-2022-multi",
+      "id": "O-pkk",
+      "true": [
+        "O-dby",
+        "O-kif"
+      ],
+      "pick": [
+        "O-kif"
+      ],
+      "p": 0.30901948903506976
+    }
+  ]
+}

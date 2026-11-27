@@ -1,0 +1,2448 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "deepmatcher-beer",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "0d82f3e-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "mlx",
+    "adapter": "reports/fast/pod-4b-ft/out/train/best",
+    "temperature": 1.379,
+    "rotations": 1,
+    "tokens_per_question": 1446
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 8,
+    "shortlist_recall": 1.0,
+    "accuracy": 0.5633,
+    "accuracy_with_match": 0.875,
+    "accuracy_no_match": 0.5548,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_matched_records": 0.0
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 10.125,
+        "precision": 0.037
+      },
+      "0.99": {
+        "coverage": 2.625,
+        "precision": 0.0476
+      }
+    },
+    "ece": 0.3722,
+    "seconds_per_question": 0.938
+  },
+  "questions": [
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-e",
+      "true": [],
+      "pick": [],
+      "p": 0.860393688592659
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-k",
+      "true": [
+        "R-cyl"
+      ],
+      "pick": [
+        "R-cyl"
+      ],
+      "p": 0.9906896351708733
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-r",
+      "true": [],
+      "pick": [],
+      "p": 0.9535858266631209
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-s",
+      "true": [],
+      "pick": [],
+      "p": 0.9667302374827105
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-t",
+      "true": [],
+      "pick": [],
+      "p": 0.9094890765504287
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bz",
+      "true": [],
+      "pick": [],
+      "p": 0.9682068555783
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ck",
+      "true": [],
+      "pick": [],
+      "p": 0.9665391353580807
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cq",
+      "true": [],
+      "pick": [
+        "R-egp"
+      ],
+      "p": 0.7603328827508976
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cs",
+      "true": [],
+      "pick": [],
+      "p": 0.9767937241189946
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cv",
+      "true": [],
+      "pick": [
+        "R-eb"
+      ],
+      "p": 0.6664699713207859
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-em",
+      "true": [],
+      "pick": [],
+      "p": 0.9408214770813471
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eu",
+      "true": [],
+      "pick": [],
+      "p": 0.97481687954234
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fb",
+      "true": [],
+      "pick": [
+        "R-dpu"
+      ],
+      "p": 0.9165049292196532
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fe",
+      "true": [],
+      "pick": [],
+      "p": 0.9591305421452616
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fu",
+      "true": [],
+      "pick": [],
+      "p": 0.9725711703991936
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gi",
+      "true": [],
+      "pick": [
+        "R-cxh"
+      ],
+      "p": 0.9825979882835932
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-hf",
+      "true": [],
+      "pick": [],
+      "p": 0.9700654311537853
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-hk",
+      "true": [
+        "R-dnl"
+      ],
+      "pick": [
+        "R-dnl"
+      ],
+      "p": 0.9884708476057432
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ho",
+      "true": [],
+      "pick": [],
+      "p": 0.9685007445662538
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-hx",
+      "true": [],
+      "pick": [],
+      "p": 0.9531748639980987
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ir",
+      "true": [],
+      "pick": [],
+      "p": 0.9692095078895795
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-jf",
+      "true": [],
+      "pick": [
+        "R-hx"
+      ],
+      "p": 0.8283132037854959
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-jy",
+      "true": [],
+      "pick": [
+        "R-dyh"
+      ],
+      "p": 0.989078726401662
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ks",
+      "true": [],
+      "pick": [],
+      "p": 0.9732377030250001
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-lr",
+      "true": [],
+      "pick": [
+        "R-byn"
+      ],
+      "p": 0.9208702592421082
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ly",
+      "true": [],
+      "pick": [],
+      "p": 0.971622781304491
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-nc",
+      "true": [],
+      "pick": [],
+      "p": 0.9613115310209318
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-nk",
+      "true": [],
+      "pick": [
+        "R-dp"
+      ],
+      "p": 0.9944903810140001
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-od",
+      "true": [],
+      "pick": [],
+      "p": 0.9767478952588565
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-pr",
+      "true": [],
+      "pick": [
+        "R-bik"
+      ],
+      "p": 0.9941644828231018
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-rw",
+      "true": [],
+      "pick": [
+        "R-bqg"
+      ],
+      "p": 0.9383842058781984
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-sg",
+      "true": [],
+      "pick": [
+        "R-ece"
+      ],
+      "p": 0.935143882784416
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-sh",
+      "true": [],
+      "pick": [
+        "R-btt"
+      ],
+      "p": 0.9873310104342453
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-so",
+      "true": [
+        "R-pi"
+      ],
+      "pick": [
+        "R-pi"
+      ],
+      "p": 0.8781281786422817
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-sv",
+      "true": [],
+      "pick": [
+        "R-bfg"
+      ],
+      "p": 0.9865889466090093
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-tk",
+      "true": [],
+      "pick": [],
+      "p": 0.9738797465277422
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-vq",
+      "true": [],
+      "pick": [
+        "R-dox"
+      ],
+      "p": 0.9699618850212092
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-vy",
+      "true": [],
+      "pick": [
+        "R-cgq"
+      ],
+      "p": 0.9908803196533801
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-xc",
+      "true": [],
+      "pick": [
+        "R-mn"
+      ],
+      "p": 0.9930684813396894
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-xd",
+      "true": [],
+      "pick": [
+        "R-bel"
+      ],
+      "p": 0.8071789836458723
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-xq",
+      "true": [],
+      "pick": [
+        "R-bcp"
+      ],
+      "p": 0.9889412422047222
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ya",
+      "true": [],
+      "pick": [
+        "R-cmr"
+      ],
+      "p": 0.9373397123487879
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ze",
+      "true": [],
+      "pick": [],
+      "p": 0.969718339057343
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-zi",
+      "true": [],
+      "pick": [
+        "R-bdn"
+      ],
+      "p": 0.9249581104026464
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-zy",
+      "true": [],
+      "pick": [],
+      "p": 0.9747653683021834
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-zz",
+      "true": [],
+      "pick": [],
+      "p": 0.9562509489658032
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bae",
+      "true": [],
+      "pick": [
+        "R-bos"
+      ],
+      "p": 0.9922405162072506
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bag",
+      "true": [],
+      "pick": [],
+      "p": 0.9746737845700034
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-baj",
+      "true": [],
+      "pick": [],
+      "p": 0.8825110788689832
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bbi",
+      "true": [],
+      "pick": [],
+      "p": 0.901447296514342
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bbm",
+      "true": [],
+      "pick": [
+        "R-ds"
+      ],
+      "p": 0.9892860950281959
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bbt",
+      "true": [],
+      "pick": [],
+      "p": 0.945915181069962
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bcg",
+      "true": [],
+      "pick": [],
+      "p": 0.7100714792503181
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bcv",
+      "true": [],
+      "pick": [],
+      "p": 0.9717443090106272
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bdc",
+      "true": [],
+      "pick": [
+        "R-mt"
+      ],
+      "p": 0.9829026227591826
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bem",
+      "true": [],
+      "pick": [],
+      "p": 0.958569061984808
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bfi",
+      "true": [],
+      "pick": [
+        "R-bev"
+      ],
+      "p": 0.9652926881820152
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bft",
+      "true": [],
+      "pick": [],
+      "p": 0.6611774682676452
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bhv",
+      "true": [],
+      "pick": [],
+      "p": 0.9697132546008344
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bhy",
+      "true": [],
+      "pick": [],
+      "p": 0.9707091284232716
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bif",
+      "true": [],
+      "pick": [],
+      "p": 0.9580843205706828
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-big",
+      "true": [],
+      "pick": [],
+      "p": 0.9547324019513448
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bih",
+      "true": [],
+      "pick": [],
+      "p": 0.9482757884878553
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bjc",
+      "true": [],
+      "pick": [],
+      "p": 0.962749708050972
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bkd",
+      "true": [],
+      "pick": [],
+      "p": 0.9735005030178606
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bkj",
+      "true": [],
+      "pick": [
+        "R-drf"
+      ],
+      "p": 0.9943230843210812
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bkr",
+      "true": [],
+      "pick": [
+        "R-dsg"
+      ],
+      "p": 0.989567561862691
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bkv",
+      "true": [],
+      "pick": [],
+      "p": 0.6183675346022008
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bky",
+      "true": [],
+      "pick": [],
+      "p": 0.5313568443291109
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bli",
+      "true": [],
+      "pick": [
+        "R-cxe"
+      ],
+      "p": 0.9893184647201102
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-blq",
+      "true": [],
+      "pick": [
+        "R-bvf"
+      ],
+      "p": 0.9839865583919616
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bly",
+      "true": [],
+      "pick": [
+        "R-dfn"
+      ],
+      "p": 0.7132963044312373
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bmm",
+      "true": [],
+      "pick": [],
+      "p": 0.9654615834240952
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bmz",
+      "true": [],
+      "pick": [],
+      "p": 0.958231426563584
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bns",
+      "true": [],
+      "pick": [],
+      "p": 0.942914973196855
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bnt",
+      "true": [],
+      "pick": [
+        "R-drn"
+      ],
+      "p": 0.9881109149705674
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bpq",
+      "true": [],
+      "pick": [],
+      "p": 0.9337940790808943
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bqa",
+      "true": [],
+      "pick": [],
+      "p": 0.9696336970294592
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bqc",
+      "true": [],
+      "pick": [],
+      "p": 0.7325580583436596
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bql",
+      "true": [],
+      "pick": [],
+      "p": 0.9710186003052851
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bqn",
+      "true": [],
+      "pick": [],
+      "p": 0.9619656507247919
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bqq",
+      "true": [],
+      "pick": [
+        "R-mq"
+      ],
+      "p": 0.9893432261903982
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bqr",
+      "true": [],
+      "pick": [
+        "R-bdg"
+      ],
+      "p": 0.990099501041596
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-brq",
+      "true": [],
+      "pick": [],
+      "p": 0.7272762728461658
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bte",
+      "true": [],
+      "pick": [
+        "R-dwf"
+      ],
+      "p": 0.9853845711784865
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-btf",
+      "true": [],
+      "pick": [],
+      "p": 0.9497071244752595
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bto",
+      "true": [],
+      "pick": [],
+      "p": 0.9726973045362356
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-btq",
+      "true": [],
+      "pick": [
+        "R-bho"
+      ],
+      "p": 0.9854999217567505
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-buv",
+      "true": [],
+      "pick": [],
+      "p": 0.9720644292196635
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-buz",
+      "true": [],
+      "pick": [],
+      "p": 0.9563302771214894
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bve",
+      "true": [],
+      "pick": [
+        "R-dpb"
+      ],
+      "p": 0.9622191226807668
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bvv",
+      "true": [],
+      "pick": [],
+      "p": 0.9621061611675096
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bvw",
+      "true": [],
+      "pick": [],
+      "p": 0.9621706018288573
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bwx",
+      "true": [],
+      "pick": [],
+      "p": 0.9708998303378874
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bxu",
+      "true": [],
+      "pick": [
+        "R-cza"
+      ],
+      "p": 0.7559518414295462
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-byj",
+      "true": [],
+      "pick": [
+        "R-kv"
+      ],
+      "p": 0.7801835584051525
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-bzt",
+      "true": [],
+      "pick": [],
+      "p": 0.9768893357789163
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cav",
+      "true": [],
+      "pick": [
+        "R-bnu"
+      ],
+      "p": 0.9655202749662071
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cbm",
+      "true": [],
+      "pick": [],
+      "p": 0.9756932093417351
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cdu",
+      "true": [],
+      "pick": [
+        "R-csa"
+      ],
+      "p": 0.9588101786037632
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cep",
+      "true": [],
+      "pick": [],
+      "p": 0.9693487658690841
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cfm",
+      "true": [],
+      "pick": [
+        "R-edv"
+      ],
+      "p": 0.9879309895421959
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cfy",
+      "true": [],
+      "pick": [
+        "R-bwv"
+      ],
+      "p": 0.9846154649077126
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cgv",
+      "true": [],
+      "pick": [],
+      "p": 0.9688536489769323
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-chd",
+      "true": [],
+      "pick": [
+        "R-bqs"
+      ],
+      "p": 0.9845750685584004
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ckr",
+      "true": [],
+      "pick": [
+        "R-bcl"
+      ],
+      "p": 0.9469424063846154
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ckt",
+      "true": [],
+      "pick": [
+        "R-zl"
+      ],
+      "p": 0.9599899006686603
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cma",
+      "true": [],
+      "pick": [],
+      "p": 0.9745788207155766
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cmx",
+      "true": [],
+      "pick": [],
+      "p": 0.9604998676844677
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cob",
+      "true": [],
+      "pick": [
+        "R-cmt"
+      ],
+      "p": 0.8378098821896234
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cor",
+      "true": [],
+      "pick": [
+        "R-dnr"
+      ],
+      "p": 0.9300586962818038
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cpm",
+      "true": [],
+      "pick": [
+        "R-j"
+      ],
+      "p": 0.836227826044497
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ctg",
+      "true": [],
+      "pick": [],
+      "p": 0.9650060869775606
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ctk",
+      "true": [],
+      "pick": [
+        "R-dhm"
+      ],
+      "p": 0.8294114437902121
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ctq",
+      "true": [],
+      "pick": [
+        "R-tf"
+      ],
+      "p": 0.9837604809226442
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ctt",
+      "true": [],
+      "pick": [
+        "R-bc"
+      ],
+      "p": 0.9878501388021358
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ctu",
+      "true": [],
+      "pick": [],
+      "p": 0.9694328045807065
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cuo",
+      "true": [],
+      "pick": [
+        "R-dvg"
+      ],
+      "p": 0.9528461653414297
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cuz",
+      "true": [],
+      "pick": [
+        "R-cxn"
+      ],
+      "p": 0.5082575741169445
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cvb",
+      "true": [],
+      "pick": [
+        "R-bao"
+      ],
+      "p": 0.8676331084261298
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cwl",
+      "true": [],
+      "pick": [],
+      "p": 0.9701184853289994
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cwn",
+      "true": [],
+      "pick": [],
+      "p": 0.8348614223436183
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cwr",
+      "true": [],
+      "pick": [],
+      "p": 0.9724096599005401
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cxk",
+      "true": [],
+      "pick": [
+        "R-czc"
+      ],
+      "p": 0.9931674037981664
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cxw",
+      "true": [],
+      "pick": [],
+      "p": 0.9708454546183565
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cxy",
+      "true": [],
+      "pick": [
+        "R-diz"
+      ],
+      "p": 0.9903320994678323
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-cyg",
+      "true": [],
+      "pick": [
+        "R-cml"
+      ],
+      "p": 0.9874940834759585
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-czn",
+      "true": [],
+      "pick": [],
+      "p": 0.9672660744703877
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dab",
+      "true": [],
+      "pick": [],
+      "p": 0.9690596125255405
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dbg",
+      "true": [],
+      "pick": [
+        "R-ckb"
+      ],
+      "p": 0.9603519053945005
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dbk",
+      "true": [],
+      "pick": [
+        "R-mo"
+      ],
+      "p": 0.9570973436846173
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dbw",
+      "true": [],
+      "pick": [],
+      "p": 0.9745646223940982
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dca",
+      "true": [],
+      "pick": [
+        "R-cpy"
+      ],
+      "p": 0.9819980797398717
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dcl",
+      "true": [],
+      "pick": [],
+      "p": 0.9626809760553869
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dcv",
+      "true": [],
+      "pick": [
+        "R-bai"
+      ],
+      "p": 0.9828759518641891
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dfk",
+      "true": [],
+      "pick": [
+        "R-eo"
+      ],
+      "p": 0.9567789935900195
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dgb",
+      "true": [],
+      "pick": [
+        "R-bpn"
+      ],
+      "p": 0.9222832159742431
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dhj",
+      "true": [],
+      "pick": [],
+      "p": 0.971877726090979
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dhr",
+      "true": [],
+      "pick": [],
+      "p": 0.9569152673523627
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-did",
+      "true": [],
+      "pick": [],
+      "p": 0.9752137027221429
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dip",
+      "true": [],
+      "pick": [
+        "R-dep"
+      ],
+      "p": 0.9286409632589671
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dix",
+      "true": [],
+      "pick": [
+        "R-cxu"
+      ],
+      "p": 0.8507567348361108
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-djj",
+      "true": [],
+      "pick": [
+        "R-ele"
+      ],
+      "p": 0.9214156422593344
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-djy",
+      "true": [],
+      "pick": [
+        "R-eai"
+      ],
+      "p": 0.9842969576661109
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dkb",
+      "true": [],
+      "pick": [],
+      "p": 0.9746852881211894
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dkj",
+      "true": [],
+      "pick": [
+        "R-oc"
+      ],
+      "p": 0.9936822012850811
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dku",
+      "true": [],
+      "pick": [
+        "R-dof"
+      ],
+      "p": 0.86146618354535
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dly",
+      "true": [],
+      "pick": [],
+      "p": 0.971677882654854
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dmm",
+      "true": [],
+      "pick": [],
+      "p": 0.8592031124438994
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dnn",
+      "true": [],
+      "pick": [
+        "R-cwk"
+      ],
+      "p": 0.979675455071797
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dor",
+      "true": [],
+      "pick": [],
+      "p": 0.9690973101034025
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dot",
+      "true": [],
+      "pick": [],
+      "p": 0.9630305578932082
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dox",
+      "true": [],
+      "pick": [],
+      "p": 0.7851677881090476
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dpq",
+      "true": [],
+      "pick": [
+        "R-of"
+      ],
+      "p": 0.9871675032108966
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dqc",
+      "true": [],
+      "pick": [
+        "R-bef"
+      ],
+      "p": 0.8750665451717269
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dqh",
+      "true": [],
+      "pick": [],
+      "p": 0.904644766810902
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dqk",
+      "true": [],
+      "pick": [],
+      "p": 0.9689188042918051
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dqx",
+      "true": [],
+      "pick": [
+        "R-bst"
+      ],
+      "p": 0.742652636218726
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dqz",
+      "true": [
+        "R-chq"
+      ],
+      "pick": [],
+      "p": 0.5490814231904142
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-drc",
+      "true": [],
+      "pick": [
+        "R-ebb"
+      ],
+      "p": 0.8265608183858704
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-drg",
+      "true": [],
+      "pick": [
+        "R-dwu"
+      ],
+      "p": 0.8734289334185006
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-drm",
+      "true": [],
+      "pick": [],
+      "p": 0.9728572828914085
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dsg",
+      "true": [],
+      "pick": [],
+      "p": 0.9738932342812983
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dsk",
+      "true": [],
+      "pick": [],
+      "p": 0.9765980308563527
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dsl",
+      "true": [],
+      "pick": [
+        "R-dko"
+      ],
+      "p": 0.8222435768461048
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dsp",
+      "true": [],
+      "pick": [],
+      "p": 0.9705530144772354
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dta",
+      "true": [],
+      "pick": [],
+      "p": 0.9525931496114283
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dtx",
+      "true": [],
+      "pick": [
+        "R-sw"
+      ],
+      "p": 0.9924002181145887
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dux",
+      "true": [],
+      "pick": [],
+      "p": 0.9688418404439096
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dvf",
+      "true": [],
+      "pick": [
+        "R-ccf"
+      ],
+      "p": 0.9913386365434251
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dvx",
+      "true": [],
+      "pick": [
+        "R-diq"
+      ],
+      "p": 0.9508652750640221
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dvz",
+      "true": [],
+      "pick": [
+        "R-qp"
+      ],
+      "p": 0.8380979609481416
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dwh",
+      "true": [],
+      "pick": [
+        "R-ep"
+      ],
+      "p": 0.9495689891335307
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dxw",
+      "true": [],
+      "pick": [
+        "R-zp"
+      ],
+      "p": 0.9925896192176586
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dyu",
+      "true": [],
+      "pick": [],
+      "p": 0.967692043773351
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dzt",
+      "true": [],
+      "pick": [
+        "R-cwv"
+      ],
+      "p": 0.9931837557433126
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-dzu",
+      "true": [],
+      "pick": [
+        "R-bdl"
+      ],
+      "p": 0.911497326698292
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eac",
+      "true": [],
+      "pick": [],
+      "p": 0.9726694678911759
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ebb",
+      "true": [],
+      "pick": [],
+      "p": 0.972791271260851
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ebf",
+      "true": [
+        "R-dqv"
+      ],
+      "pick": [
+        "R-dqv"
+      ],
+      "p": 0.9062423514370137
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ebs",
+      "true": [],
+      "pick": [],
+      "p": 0.9621215420569352
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ecd",
+      "true": [],
+      "pick": [],
+      "p": 0.968740054882613
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eck",
+      "true": [],
+      "pick": [],
+      "p": 0.7220300846207266
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ecn",
+      "true": [],
+      "pick": [
+        "R-rp"
+      ],
+      "p": 0.9780942216205337
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ecs",
+      "true": [],
+      "pick": [],
+      "p": 0.9264947455694862
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-edb",
+      "true": [],
+      "pick": [],
+      "p": 0.9701650369932304
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-edi",
+      "true": [],
+      "pick": [
+        "R-bhl"
+      ],
+      "p": 0.9030172427919998
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eee",
+      "true": [],
+      "pick": [],
+      "p": 0.8852624405403862
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eff",
+      "true": [],
+      "pick": [
+        "R-dbr"
+      ],
+      "p": 0.9181696403430194
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-efg",
+      "true": [],
+      "pick": [
+        "R-bqi"
+      ],
+      "p": 0.7348075960141591
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-efn",
+      "true": [],
+      "pick": [],
+      "p": 0.9731526239891565
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-efx",
+      "true": [],
+      "pick": [
+        "R-byh"
+      ],
+      "p": 0.9781518161533705
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ega",
+      "true": [],
+      "pick": [
+        "R-dgn"
+      ],
+      "p": 0.9664812339080485
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ehq",
+      "true": [],
+      "pick": [
+        "R-chc"
+      ],
+      "p": 0.9790227514289134
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eio",
+      "true": [],
+      "pick": [],
+      "p": 0.9538238566274168
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eiw",
+      "true": [],
+      "pick": [],
+      "p": 0.9067635641387294
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eiy",
+      "true": [],
+      "pick": [],
+      "p": 0.966503134788755
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ejr",
+      "true": [],
+      "pick": [],
+      "p": 0.9645349320620227
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ejv",
+      "true": [],
+      "pick": [],
+      "p": 0.9738707040230163
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eki",
+      "true": [],
+      "pick": [],
+      "p": 0.9720636680776705
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ekr",
+      "true": [],
+      "pick": [],
+      "p": 0.9742584121339288
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-elq",
+      "true": [],
+      "pick": [],
+      "p": 0.9575780131347901
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-elv",
+      "true": [],
+      "pick": [],
+      "p": 0.9608125994372602
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-emp",
+      "true": [],
+      "pick": [
+        "R-ebl"
+      ],
+      "p": 0.9882180739531455
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-enh",
+      "true": [],
+      "pick": [
+        "R-bkx"
+      ],
+      "p": 0.6859855572663193
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ens",
+      "true": [],
+      "pick": [],
+      "p": 0.9560987622856386
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eoh",
+      "true": [],
+      "pick": [
+        "R-cke"
+      ],
+      "p": 0.8840684705501115
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eon",
+      "true": [],
+      "pick": [],
+      "p": 0.9628263682372247
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eor",
+      "true": [],
+      "pick": [],
+      "p": 0.9764456392870957
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-epe",
+      "true": [],
+      "pick": [
+        "R-dpi"
+      ],
+      "p": 0.9360521072968112
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-epo",
+      "true": [],
+      "pick": [],
+      "p": 0.9673556281015434
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-epx",
+      "true": [],
+      "pick": [
+        "R-eik"
+      ],
+      "p": 0.9545262975579614
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-epy",
+      "true": [],
+      "pick": [],
+      "p": 0.9543924157546129
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eqv",
+      "true": [],
+      "pick": [],
+      "p": 0.8282019263905903
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eqy",
+      "true": [],
+      "pick": [
+        "R-cxf"
+      ],
+      "p": 0.9497087971861644
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-erb",
+      "true": [],
+      "pick": [
+        "R-bmt"
+      ],
+      "p": 0.8838011687737183
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-erj",
+      "true": [],
+      "pick": [],
+      "p": 0.9737025739894535
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-erk",
+      "true": [],
+      "pick": [],
+      "p": 0.9594287373058796
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ese",
+      "true": [],
+      "pick": [
+        "R-ehy"
+      ],
+      "p": 0.9853044172516101
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-esf",
+      "true": [],
+      "pick": [
+        "R-bfe"
+      ],
+      "p": 0.9875271626131226
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-esj",
+      "true": [],
+      "pick": [
+        "R-sp"
+      ],
+      "p": 0.892358164721676
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-esl",
+      "true": [],
+      "pick": [
+        "R-dvy"
+      ],
+      "p": 0.9912530581001432
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-etg",
+      "true": [],
+      "pick": [
+        "R-dxn"
+      ],
+      "p": 0.88856527883794
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eti",
+      "true": [],
+      "pick": [],
+      "p": 0.9723087941708517
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eva",
+      "true": [
+        "R-cwa"
+      ],
+      "pick": [
+        "R-cwa"
+      ],
+      "p": 0.9855811772739173
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-evr",
+      "true": [],
+      "pick": [
+        "R-qt"
+      ],
+      "p": 0.9636496413135155
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ewf",
+      "true": [],
+      "pick": [
+        "R-dtb"
+      ],
+      "p": 0.9885462619479043
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ewg",
+      "true": [],
+      "pick": [],
+      "p": 0.9638385870463749
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ewy",
+      "true": [],
+      "pick": [],
+      "p": 0.9692811204265671
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-exh",
+      "true": [],
+      "pick": [],
+      "p": 0.9645915558813862
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-exp",
+      "true": [],
+      "pick": [],
+      "p": 0.944500059725397
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-exs",
+      "true": [],
+      "pick": [],
+      "p": 0.9601003707486626
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ext",
+      "true": [],
+      "pick": [],
+      "p": 0.9751422243638191
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-eyi",
+      "true": [],
+      "pick": [],
+      "p": 0.934622785300666
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ezr",
+      "true": [],
+      "pick": [],
+      "p": 0.965585473069065
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fbr",
+      "true": [],
+      "pick": [],
+      "p": 0.9636626707273116
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fbu",
+      "true": [],
+      "pick": [],
+      "p": 0.6666110895978277
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fcd",
+      "true": [],
+      "pick": [
+        "R-duc"
+      ],
+      "p": 0.9828518666608249
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fcm",
+      "true": [],
+      "pick": [],
+      "p": 0.9695080487879258
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fcx",
+      "true": [],
+      "pick": [],
+      "p": 0.9479145368354045
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fdc",
+      "true": [],
+      "pick": [
+        "R-cqb"
+      ],
+      "p": 0.9917695758743379
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fdi",
+      "true": [],
+      "pick": [
+        "R-dpp"
+      ],
+      "p": 0.87946767502712
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fdx",
+      "true": [],
+      "pick": [],
+      "p": 0.9645817836920177
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fea",
+      "true": [],
+      "pick": [
+        "R-bys"
+      ],
+      "p": 0.9406227903231621
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ffd",
+      "true": [],
+      "pick": [
+        "R-bsc"
+      ],
+      "p": 0.9693439033105538
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ffj",
+      "true": [],
+      "pick": [],
+      "p": 0.7062508753551564
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ffz",
+      "true": [],
+      "pick": [],
+      "p": 0.968560519650179
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fge",
+      "true": [],
+      "pick": [
+        "R-cju"
+      ],
+      "p": 0.9935732996245104
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fgh",
+      "true": [],
+      "pick": [],
+      "p": 0.9712575048314728
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fgq",
+      "true": [],
+      "pick": [
+        "R-cba"
+      ],
+      "p": 0.9591302630752986
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fhf",
+      "true": [],
+      "pick": [],
+      "p": 0.9672855017240505
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fin",
+      "true": [],
+      "pick": [],
+      "p": 0.9464614745716099
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fji",
+      "true": [],
+      "pick": [],
+      "p": 0.9759831561816225
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fkc",
+      "true": [],
+      "pick": [],
+      "p": 0.9395878365488574
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fkh",
+      "true": [],
+      "pick": [
+        "R-yl"
+      ],
+      "p": 0.9851195382532666
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fmm",
+      "true": [],
+      "pick": [],
+      "p": 0.8314388409861128
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fmx",
+      "true": [],
+      "pick": [
+        "R-cqh"
+      ],
+      "p": 0.8921709776673463
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fnc",
+      "true": [],
+      "pick": [],
+      "p": 0.9728937651079581
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fnt",
+      "true": [],
+      "pick": [],
+      "p": 0.9475853628543764
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-for",
+      "true": [],
+      "pick": [],
+      "p": 0.976226938993233
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fpb",
+      "true": [],
+      "pick": [
+        "R-bto"
+      ],
+      "p": 0.9907157985865361
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fpw",
+      "true": [],
+      "pick": [
+        "R-ja"
+      ],
+      "p": 0.903223581187145
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fqm",
+      "true": [],
+      "pick": [],
+      "p": 0.9410157692204723
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fqr",
+      "true": [],
+      "pick": [
+        "R-dee"
+      ],
+      "p": 0.9787186613471764
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-frg",
+      "true": [],
+      "pick": [],
+      "p": 0.9640345973155694
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fro",
+      "true": [],
+      "pick": [],
+      "p": 0.967276352537398
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-frr",
+      "true": [],
+      "pick": [],
+      "p": 0.9572735928974528
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fsd",
+      "true": [],
+      "pick": [
+        "R-efm"
+      ],
+      "p": 0.9947825947074512
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fsi",
+      "true": [],
+      "pick": [],
+      "p": 0.9499574412968544
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fsw",
+      "true": [],
+      "pick": [
+        "R-un"
+      ],
+      "p": 0.9552843374990396
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fth",
+      "true": [],
+      "pick": [],
+      "p": 0.9688922770609679
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fti",
+      "true": [],
+      "pick": [
+        "R-dzx"
+      ],
+      "p": 0.9336291627489962
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ftk",
+      "true": [],
+      "pick": [],
+      "p": 0.9692533261649854
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ftu",
+      "true": [],
+      "pick": [
+        "R-chz"
+      ],
+      "p": 0.9879627813413608
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fus",
+      "true": [],
+      "pick": [],
+      "p": 0.9708562412725698
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fvx",
+      "true": [],
+      "pick": [],
+      "p": 0.9640700488843081
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fwa",
+      "true": [
+        "R-cjl"
+      ],
+      "pick": [
+        "R-cjl"
+      ],
+      "p": 0.9497894942195515
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fwi",
+      "true": [],
+      "pick": [
+        "R-cw"
+      ],
+      "p": 0.8463511862224545
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fxe",
+      "true": [],
+      "pick": [
+        "R-cad"
+      ],
+      "p": 0.9905063868567766
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fxs",
+      "true": [],
+      "pick": [],
+      "p": 0.9710258409391452
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fyz",
+      "true": [],
+      "pick": [
+        "R-eew"
+      ],
+      "p": 0.9615601189792756
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fzb",
+      "true": [],
+      "pick": [
+        "R-dfy"
+      ],
+      "p": 0.9531533476998556
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-fzc",
+      "true": [],
+      "pick": [],
+      "p": 0.9522383578676138
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gag",
+      "true": [],
+      "pick": [],
+      "p": 0.9264769388700945
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gax",
+      "true": [],
+      "pick": [
+        "R-dtt"
+      ],
+      "p": 0.9842848329307782
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gbq",
+      "true": [],
+      "pick": [
+        "R-nl"
+      ],
+      "p": 0.9308981749578679
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gby",
+      "true": [
+        "R-dme"
+      ],
+      "pick": [
+        "R-dme"
+      ],
+      "p": 0.660987646007614
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gcq",
+      "true": [],
+      "pick": [],
+      "p": 0.9017499076291052
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gcz",
+      "true": [],
+      "pick": [],
+      "p": 0.950424269630374
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gda",
+      "true": [],
+      "pick": [],
+      "p": 0.9751033114544274
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gdk",
+      "true": [],
+      "pick": [],
+      "p": 0.9477103568352335
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gek",
+      "true": [],
+      "pick": [
+        "R-diw"
+      ],
+      "p": 0.923315912251113
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-get",
+      "true": [],
+      "pick": [],
+      "p": 0.9453072308606254
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gfl",
+      "true": [],
+      "pick": [
+        "R-efc"
+      ],
+      "p": 0.9852886889476307
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gfu",
+      "true": [],
+      "pick": [
+        "R-ebo"
+      ],
+      "p": 0.91685590406618
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ggu",
+      "true": [],
+      "pick": [],
+      "p": 0.9732669644265192
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-ghw",
+      "true": [],
+      "pick": [],
+      "p": 0.9738500558371407
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gim",
+      "true": [],
+      "pick": [],
+      "p": 0.9537403156974331
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-giu",
+      "true": [],
+      "pick": [
+        "R-ta"
+      ],
+      "p": 0.9824129688617897
+    },
+    {
+      "case": "deepmatcher-beer",
+      "id": "L-gje",
+      "true": [],
+      "pick": [],
+      "p": 0.9620334859909015
+    }
+  ]
+}

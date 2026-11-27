@@ -1,0 +1,3203 @@
+{
+ "config": {
+  "chooser": "claude-haiku-5-5",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "eval_set": "gleif-companies-house",
+  "file": "data/fast/eval.jsonl.gz",
+  "questions": 300,
+  "usd_so_far": 1.4876
+ },
+ "metrics": {
+  "questions": 300,
+  "with_match": 256,
+  "shortlist_recall": 0.9922,
+  "accuracy": 0.9133,
+  "accuracy_with_match": 0.9883,
+  "accuracy_no_match": 0.4773,
+  "auto_accept_at_99_precision": {
+   "threshold": 0.9,
+   "share_of_matched_records": 0.8906
+  },
+  "at_fixed_p": {
+   "0.95": {
+    "coverage": 0.8242,
+    "precision": 1.0
+   },
+   "0.99": {
+    "coverage": 0.0078,
+    "precision": 1.0
+   }
+  },
+  "ece": 0.0531,
+  "unreadable_or_failed": 0
+ },
+ "questions": [
+  {
+   "id": "G-c",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "G-f",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-eyj"
+   ],
+   "pick": [
+    "C-eyj"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-i",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-icq"
+   ],
+   "pick": [
+    "C-icq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-j",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hfa"
+   ],
+   "pick": [
+    "C-hfa"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-z",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bv"
+   ],
+   "pick": [
+    "C-bv"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-bf",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-hhm"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-bi",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jom"
+   ],
+   "pick": [
+    "C-jom"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bj",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "G-bk",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "G-cp",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "G-cx",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kwm"
+   ],
+   "pick": [
+    "C-kwm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-de",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hix"
+   ],
+   "pick": [
+    "C-hix"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dp",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bna"
+   ],
+   "pick": [
+    "C-bna"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ds",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gvb"
+   ],
+   "pick": [
+    "C-gvb"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-du",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-qi"
+   ],
+   "pick": [
+    "C-qi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ep",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kbo"
+   ],
+   "pick": [
+    "C-ijt"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "G-ez",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fw"
+   ],
+   "pick": [
+    "C-fw"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-fj",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gnz"
+   ],
+   "pick": [
+    "C-gnz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-fv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hwe"
+   ],
+   "pick": [
+    "C-hwe"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-fz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cjw"
+   ],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "G-go",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cxy"
+   ],
+   "pick": [
+    "C-cxy"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-gs",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-izi"
+   ],
+   "pick": [
+    "C-izi"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "G-hb",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bpc"
+   ],
+   "pick": [
+    "C-bpc"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "G-hv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bek"
+   ],
+   "pick": [
+    "C-bek"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-iy",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-cre"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-jd",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-jlg"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-jh",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fxh"
+   ],
+   "pick": [
+    "C-fxh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-jk",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hsm"
+   ],
+   "pick": [
+    "C-hsm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-js",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-knc"
+   ],
+   "pick": [
+    "C-knc"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-kv",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "G-kz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hye"
+   ],
+   "pick": [
+    "C-hye"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-lo",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-buh"
+   ],
+   "pick": [
+    "C-buh"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-lv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bru"
+   ],
+   "pick": [
+    "C-bru"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ma",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lah"
+   ],
+   "pick": [
+    "C-lah"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-mp",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-evi"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-mz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ckw"
+   ],
+   "pick": [
+    "C-ckw"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "G-nd",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-civ"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-ne",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hcd"
+   ],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "G-nr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-des"
+   ],
+   "pick": [
+    "C-des"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-nt",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gjq"
+   ],
+   "pick": [
+    "C-gjq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-nw",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dzn"
+   ],
+   "pick": [
+    "C-dzn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-od",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jpk"
+   ],
+   "pick": [
+    "C-jpk"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-oo",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ky"
+   ],
+   "pick": [
+    "C-ky"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-pr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dtz"
+   ],
+   "pick": [
+    "C-dtz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-pw",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "G-qx",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jcq"
+   ],
+   "pick": [
+    "C-jcq"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-qz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ifo"
+   ],
+   "pick": [
+    "C-ifo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-rc",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fju"
+   ],
+   "pick": [
+    "C-fju"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-rd",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "G-ro",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ecy"
+   ],
+   "pick": [
+    "C-ecy"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-sb",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kjh"
+   ],
+   "pick": [
+    "C-kjh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-se",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jgb"
+   ],
+   "pick": [
+    "C-jgb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-si",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fil"
+   ],
+   "pick": [
+    "C-fil"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-sk",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-xf"
+   ],
+   "pick": [
+    "C-xf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-sm",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hn"
+   ],
+   "pick": [
+    "C-hn"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-sr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dow"
+   ],
+   "pick": [
+    "C-dow"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "G-tg",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-wi"
+   ],
+   "pick": [
+    "C-wi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-tm",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kxb"
+   ],
+   "pick": [
+    "C-kxb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-tw",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ea"
+   ],
+   "pick": [
+    "C-ea"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-uv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bbl"
+   ],
+   "pick": [
+    "C-bbl"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-vb",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "G-vf",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.5
+  },
+  {
+   "id": "G-vg",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-how"
+   ],
+   "pick": [
+    "C-how"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-vi",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-jxg"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "G-vv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ixa"
+   ],
+   "pick": [
+    "C-ixa"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "G-wp",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-czx"
+   ],
+   "pick": [
+    "C-czx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-xk",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fuv"
+   ],
+   "pick": [
+    "C-fuv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-xm",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-khx"
+   ],
+   "pick": [
+    "C-khx"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-xp",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "G-xx",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "G-ze",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-igr"
+   ],
+   "pick": [
+    "C-igr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-zw",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-erd"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-bak",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fwx"
+   ],
+   "pick": [
+    "C-fwx"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-bbx",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cfe"
+   ],
+   "pick": [
+    "C-cfe"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bct",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bit"
+   ],
+   "pick": [
+    "C-bit"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bcz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-eey"
+   ],
+   "pick": [
+    "C-eey"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bdk",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ut"
+   ],
+   "pick": [
+    "C-ut"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bdo",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-bvp"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-bfi",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kzk"
+   ],
+   "pick": [
+    "C-kzk"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bfj",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gpu"
+   ],
+   "pick": [
+    "C-gpu"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-bgl",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-epa"
+   ],
+   "pick": [
+    "C-epa"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bha",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fvr"
+   ],
+   "pick": [
+    "C-fvr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bhi",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bhx"
+   ],
+   "pick": [
+    "C-bhx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bht",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hud"
+   ],
+   "pick": [
+    "C-hud"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bjq",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-baq"
+   ],
+   "pick": [
+    "C-baq"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-bjs",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-erv"
+   ],
+   "pick": [
+    "C-erv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bjv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fsh"
+   ],
+   "pick": [
+    "C-fsh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bjw",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hmk"
+   ],
+   "pick": [
+    "C-hmk"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bjx",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-bvh"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "G-bkm",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-ceh"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-bkn",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-etz"
+   ],
+   "pick": [
+    "C-etz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-blf",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lfv"
+   ],
+   "pick": [
+    "C-lfv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-blg",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-chv"
+   ],
+   "pick": [
+    "C-chv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bli",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-goy"
+   ],
+   "pick": [
+    "C-goy"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-bls",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-cnv"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "G-bly",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bvt"
+   ],
+   "pick": [
+    "C-bvt"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-blz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kix"
+   ],
+   "pick": [
+    "C-kix"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-bmd",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-eg"
+   ],
+   "pick": [
+    "C-eg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bmt",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bkg"
+   ],
+   "pick": [
+    "C-bkg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bnq",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fjz"
+   ],
+   "pick": [
+    "C-fjz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bny",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-glc"
+   ],
+   "pick": [
+    "C-glc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bof",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jas"
+   ],
+   "pick": [
+    "C-jas"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bok",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-csp"
+   ],
+   "pick": [
+    "C-csp"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "G-bps",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kyo"
+   ],
+   "pick": [
+    "C-kyo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bqa",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-euo"
+   ],
+   "pick": [
+    "C-euo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bqr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ccs"
+   ],
+   "pick": [
+    "C-ccs"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bqv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cxi"
+   ],
+   "pick": [
+    "C-cxi"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "G-brb",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kex"
+   ],
+   "pick": [
+    "C-kex"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-brr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-igx"
+   ],
+   "pick": [
+    "C-igx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-brz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dxg"
+   ],
+   "pick": [
+    "C-dxg"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-bsa",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kxf"
+   ],
+   "pick": [
+    "C-kxf"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "G-bsk",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ddi"
+   ],
+   "pick": [
+    "C-ddi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bsz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bex"
+   ],
+   "pick": [
+    "C-bex"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-btg",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hzj"
+   ],
+   "pick": [
+    "C-hzj"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-btt",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bwi"
+   ],
+   "pick": [
+    "C-bwi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bui",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-emm"
+   ],
+   "pick": [
+    "C-emm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-buj",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-khb"
+   ],
+   "pick": [
+    "C-khb"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "G-bul",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fmq"
+   ],
+   "pick": [
+    "C-fmq"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-buv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kfb"
+   ],
+   "pick": [
+    "C-kfb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bvd",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-eeg"
+   ],
+   "pick": [
+    "C-eeg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bvl",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hxy"
+   ],
+   "pick": [
+    "C-hxy"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bvm",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-dla"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-bvq",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lhj"
+   ],
+   "pick": [
+    "C-lhj"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bvt",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dwn"
+   ],
+   "pick": [
+    "C-dwn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bwd",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lmu"
+   ],
+   "pick": [
+    "C-lmu"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "G-bwf",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fat"
+   ],
+   "pick": [
+    "C-fat"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-bwy",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-hcl"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "G-bxl",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dmg"
+   ],
+   "pick": [
+    "C-dmg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bxp",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gyg"
+   ],
+   "pick": [
+    "C-gyg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bxy",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-evg"
+   ],
+   "pick": [
+    "C-evg"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-byy",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bf"
+   ],
+   "pick": [
+    "C-bf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bzk",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fje"
+   ],
+   "pick": [
+    "C-fje"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-bzw",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fgo"
+   ],
+   "pick": [
+    "C-fgo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-can",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jsc"
+   ],
+   "pick": [
+    "C-jsc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cap",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-edn"
+   ],
+   "pick": [
+    "C-edn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cbb",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gtx"
+   ],
+   "pick": [
+    "C-gtx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cbf",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bib"
+   ],
+   "pick": [
+    "C-bib"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cbg",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kpb"
+   ],
+   "pick": [
+    "C-kpb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cbr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gwx"
+   ],
+   "pick": [
+    "C-gwx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ccc",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cwz"
+   ],
+   "pick": [
+    "C-cwz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ccp",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lej"
+   ],
+   "pick": [
+    "C-lej"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ccq",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fz"
+   ],
+   "pick": [
+    "C-fz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cct",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gov"
+   ],
+   "pick": [
+    "C-gov"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ccy",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-fbn"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "G-cda",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ljx"
+   ],
+   "pick": [
+    "C-ljx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cdv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-flw"
+   ],
+   "pick": [
+    "C-flw"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ceh",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kxe"
+   ],
+   "pick": [
+    "C-kxe"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cel",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-chf"
+   ],
+   "pick": [
+    "C-chf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cem",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bhp"
+   ],
+   "pick": [
+    "C-bhp"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "G-cex",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jbf"
+   ],
+   "pick": [
+    "C-jbf"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-cfe",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-vf"
+   ],
+   "pick": [
+    "C-vf"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "G-cfi",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-gag"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "G-cfv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kcq"
+   ],
+   "pick": [
+    "C-kcq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cfx",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-bim"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "G-cgh",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-gqb"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-chi",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-glu"
+   ],
+   "pick": [
+    "C-glu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-chp",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dzi"
+   ],
+   "pick": [
+    "C-dzi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-chy",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hod"
+   ],
+   "pick": [
+    "C-hod"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "G-chz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gmn"
+   ],
+   "pick": [
+    "C-gmn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cim",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-knb"
+   ],
+   "pick": [
+    "C-knb"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "G-cir",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-goc"
+   ],
+   "pick": [
+    "C-goc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cis",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-feq"
+   ],
+   "pick": [
+    "C-feq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cjc",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-vi"
+   ],
+   "pick": [
+    "C-vi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cje",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ioc"
+   ],
+   "pick": [
+    "C-ioc"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-cjf",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-ug"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "G-cjq",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bms"
+   ],
+   "pick": [
+    "C-bms"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cjr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-est"
+   ],
+   "pick": [
+    "C-est"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ckn",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hxi"
+   ],
+   "pick": [
+    "C-hxi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ckv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lke"
+   ],
+   "pick": [
+    "C-lke"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cld",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hkc"
+   ],
+   "pick": [
+    "C-hkc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-clm",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-buu"
+   ],
+   "pick": [
+    "C-buu"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-clq",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bk"
+   ],
+   "pick": [
+    "C-bk"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-clu",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lmn"
+   ],
+   "pick": [
+    "C-lmn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-clw",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ijo"
+   ],
+   "pick": [
+    "C-ijo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cmv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gvp"
+   ],
+   "pick": [
+    "C-gvp"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cnv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bdr"
+   ],
+   "pick": [
+    "C-bdr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cnx",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bzm"
+   ],
+   "pick": [
+    "C-bzm"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-col",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kru"
+   ],
+   "pick": [
+    "C-kru"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-coy",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-nb"
+   ],
+   "pick": [
+    "C-nb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cpo",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jnf"
+   ],
+   "pick": [
+    "C-jnf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cpr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bby"
+   ],
+   "pick": [
+    "C-bby"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cqc",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dir"
+   ],
+   "pick": [
+    "C-dir"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-cqi",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-gtn"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "G-crg",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-yl"
+   ],
+   "pick": [
+    "C-yl"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-crr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hwm"
+   ],
+   "pick": [
+    "C-hwm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-csb",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hrg"
+   ],
+   "pick": [
+    "C-hrg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-csd",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "G-ctg",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-eok"
+   ],
+   "pick": [
+    "C-eok"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cto",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "G-ctw",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lcr"
+   ],
+   "pick": [
+    "C-lcr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cui",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kfj"
+   ],
+   "pick": [
+    "C-kfj"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cun",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-be"
+   ],
+   "pick": [
+    "C-be"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cuy",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ns"
+   ],
+   "pick": [
+    "C-ns"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cvi",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-iay"
+   ],
+   "pick": [
+    "C-iay"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cvq",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "G-cvu",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-frc"
+   ],
+   "pick": [
+    "C-frc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cvv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kkf"
+   ],
+   "pick": [
+    "C-kkf"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-cwb",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jzc"
+   ],
+   "pick": [
+    "C-jzc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cwe",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "G-cwl",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bxy"
+   ],
+   "pick": [
+    "C-bxy"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-cwq",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bih"
+   ],
+   "pick": [
+    "C-bih"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "G-cwr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-guf"
+   ],
+   "pick": [
+    "C-guf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cws",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jnx"
+   ],
+   "pick": [
+    "C-jnx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cwx",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bys"
+   ],
+   "pick": [
+    "C-bys"
+   ],
+   "p": 0.98
+  },
+  {
+   "id": "G-cxj",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jyl"
+   ],
+   "pick": [
+    "C-jyl"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "G-cxy",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jnv"
+   ],
+   "pick": [
+    "C-jnv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cya",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gbv"
+   ],
+   "pick": [
+    "C-gbv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cye",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hsw"
+   ],
+   "pick": [
+    "C-hsw"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-cyw",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-jzk"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-czm",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jrb"
+   ],
+   "pick": [
+    "C-jrb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-czn",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jnn"
+   ],
+   "pick": [
+    "C-jnn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-czo",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kqc"
+   ],
+   "pick": [
+    "C-kqc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dad",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-emw"
+   ],
+   "pick": [
+    "C-emw"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dav",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cbi"
+   ],
+   "pick": [
+    "C-cbi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dbi",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-krk"
+   ],
+   "pick": [
+    "C-krk"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-dbm",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dey"
+   ],
+   "pick": [
+    "C-dey"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "G-dbn",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "G-dbs",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cun"
+   ],
+   "pick": [
+    "C-cun"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dcf",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-frn"
+   ],
+   "pick": [
+    "C-frn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dcj",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gqv"
+   ],
+   "pick": [
+    "C-gqv"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-ddy",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jm"
+   ],
+   "pick": [
+    "C-jm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dek",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jjw"
+   ],
+   "pick": [
+    "C-jjw"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dgn",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-baj"
+   ],
+   "pick": [
+    "C-baj"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-dha",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cqh"
+   ],
+   "pick": [
+    "C-cqh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dhb",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fba"
+   ],
+   "pick": [
+    "C-fba"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-dhc",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-te"
+   ],
+   "pick": [
+    "C-te"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-dhv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gds"
+   ],
+   "pick": [
+    "C-gds"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dia",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ieu"
+   ],
+   "pick": [
+    "C-ieu"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "G-dih",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ghq"
+   ],
+   "pick": [
+    "C-ghq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dil",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gtf"
+   ],
+   "pick": [
+    "C-gtf"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-dim",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hla"
+   ],
+   "pick": [
+    "C-hla"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-diu",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-icn"
+   ],
+   "pick": [
+    "C-icn"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-dje",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kcd"
+   ],
+   "pick": [
+    "C-kcd"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-djg",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lky"
+   ],
+   "pick": [
+    "C-lky"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dlh",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fwb"
+   ],
+   "pick": [
+    "C-fwb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dmd",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "G-dmf",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-egq"
+   ],
+   "pick": [
+    "C-egq"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-dml",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bsp"
+   ],
+   "pick": [
+    "C-bsp"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dna",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dsl"
+   ],
+   "pick": [
+    "C-dsl"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-dns",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gm"
+   ],
+   "pick": [
+    "C-gm"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-dog",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fm"
+   ],
+   "pick": [
+    "C-fm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dol",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fgp"
+   ],
+   "pick": [
+    "C-fgp"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dpa",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dgj"
+   ],
+   "pick": [
+    "C-dgj"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dpp",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ebo"
+   ],
+   "pick": [
+    "C-ebo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dpx",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hab"
+   ],
+   "pick": [
+    "C-hab"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dpy",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-erg"
+   ],
+   "pick": [
+    "C-erg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dqp",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-koz"
+   ],
+   "pick": [
+    "C-koz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dqv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gsu"
+   ],
+   "pick": [
+    "C-gsu"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-dqw",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cpq"
+   ],
+   "pick": [
+    "C-cpq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dre",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ils"
+   ],
+   "pick": [
+    "C-ils"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-drh",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fhu"
+   ],
+   "pick": [
+    "C-fhu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-drk",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "G-drt",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-brt"
+   ],
+   "pick": [
+    "C-brt"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dso",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-eiq"
+   ],
+   "pick": [
+    "C-eiq"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-dsz",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "G-dtz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-llf"
+   ],
+   "pick": [
+    "C-llf"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "G-dui",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-ijb"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-dvv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-djz"
+   ],
+   "pick": [
+    "C-djz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dwc",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jod"
+   ],
+   "pick": [
+    "C-jod"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dwk",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-djw"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "G-dwm",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-pi"
+   ],
+   "pick": [
+    "C-pi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dxh",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cmt"
+   ],
+   "pick": [
+    "C-cmt"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-dxr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gbx"
+   ],
+   "pick": [
+    "C-gbx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dyp",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cam"
+   ],
+   "pick": [
+    "C-cam"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-dzs",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-czf"
+   ],
+   "pick": [
+    "C-czf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-eaw",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-fzv"
+   ],
+   "pick": [
+    "C-fzv"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-ebq",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-its"
+   ],
+   "pick": [
+    "C-its"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ebr",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bti"
+   ],
+   "pick": [
+    "C-bti"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-eck",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bxu"
+   ],
+   "pick": [
+    "C-bxu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ecp",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "G-edc",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cwg"
+   ],
+   "pick": [
+    "C-cwg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-edh",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cgv"
+   ],
+   "pick": [
+    "C-cgv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-edt",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ce"
+   ],
+   "pick": [
+    "C-ce"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-eeh",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jyp"
+   ],
+   "pick": [
+    "C-jyp"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-eei",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jaa"
+   ],
+   "pick": [
+    "C-jaa"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-eem",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lt"
+   ],
+   "pick": [
+    "C-lt"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-eer",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-eto"
+   ],
+   "pick": [
+    "C-eto"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-eeu",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bng"
+   ],
+   "pick": [
+    "C-bng"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-efh",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dqm"
+   ],
+   "pick": [
+    "C-dqm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-efs",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-het"
+   ],
+   "pick": [
+    "C-het"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "G-efv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lnp"
+   ],
+   "pick": [
+    "C-lnp"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-efz",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-bvq"
+   ],
+   "pick": [
+    "C-bvq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ega",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-eca"
+   ],
+   "pick": [
+    "C-eca"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "G-egh",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cnt"
+   ],
+   "pick": [
+    "C-cnt"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "G-egm",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hyk"
+   ],
+   "pick": [
+    "C-hyk"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-egu",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-gjd"
+   ],
+   "pick": [
+    "C-gjd"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-egx",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-dbu"
+   ],
+   "pick": [
+    "C-dbu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ehg",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-cg"
+   ],
+   "pick": [
+    "C-cg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ehp",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-jyk"
+   ],
+   "pick": [
+    "C-jyk"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ehq",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-geu"
+   ],
+   "pick": [
+    "C-geu"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-ehs",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-blq"
+   ],
+   "pick": [
+    "C-blq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-eit",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-blm"
+   ],
+   "pick": [
+    "C-blm"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "G-eiv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-ftk"
+   ],
+   "pick": [
+    "C-ftk"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-eiw",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-enp"
+   ],
+   "pick": [
+    "C-enp"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ejb",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "G-ejm",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-lck"
+   ],
+   "pick": [
+    "C-lck"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "G-ejs",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-eyh"
+   ],
+   "pick": [
+    "C-eyh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-ejv",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-kot"
+   ],
+   "pick": [
+    "C-kot"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "G-eki",
+   "case": "gleif-companies-house",
+   "true": [],
+   "pick": [
+    "C-gnt"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "G-ele",
+   "case": "gleif-companies-house",
+   "true": [
+    "C-hnf"
+   ],
+   "pick": [
+    "C-hnf"
+   ],
+   "p": 0.97
+  }
+ ]
+}

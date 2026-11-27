@@ -1,0 +1,4215 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": null,
+    "kind": "settlement",
+    "split": "test",
+    "cases": 3,
+    "varied": false,
+    "messy": true,
+    "groups": true,
+    "size": 300,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "0d82f3e-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "mlx",
+    "adapter": "reports/fast/pod-4b-ft/out/train/best",
+    "temperature": 1.379,
+    "rotations": 1,
+    "tokens_per_question": 3525
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 269,
+    "shortlist_recall": 0.9888,
+    "accuracy": 0.84,
+    "accuracy_with_match": 0.8401,
+    "accuracy_no_match": 0.8387,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.9844788643445005,
+      "share_of_matched_records": 0.3717
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.6022,
+        "precision": 0.9815
+      },
+      "0.99": {
+        "coverage": 0.3086,
+        "precision": 1.0
+      }
+    },
+    "ece": 0.0523,
+    "seconds_per_question": 2.212
+  },
+  "questions": [
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-375",
+      "true": [
+        "INV-1666  open:"
+      ],
+      "pick": [
+        "INV-1666  open:"
+      ],
+      "p": 0.9981334016744036,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-537",
+      "true": [
+        "INV-1873  open:"
+      ],
+      "pick": [
+        "INV-1873  open:"
+      ],
+      "p": 0.9823651993567807,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-559",
+      "true": [
+        "INV-1896|INV-1897 bank_fee@=17.63,withholding_tax@INV-1896=2311.30,withholding_tax@INV-1897=720.00 open:"
+      ],
+      "pick": [
+        "INV-1896|INV-1897 bank_fee@=17.63,withholding_tax@INV-1896=2311.30,withholding_tax@INV-1897=720.00 open:"
+      ],
+      "p": 0.7613014558300244,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-611",
+      "true": [
+        "INV-1963|INV-1964|INV-1965 bank_fee@=11.74,withholding_tax@INV-1963=11832.50,withholding_tax@INV-1964=16550.00,withholding_tax@INV-1965=9950.00 open:"
+      ],
+      "pick": [
+        "INV-1963|INV-1964|INV-1965 bank_fee@=11.74,withholding_tax@INV-1963=11832.50,withholding_tax@INV-1964=16550.00,withholding_tax@INV-1965=9950.00 open:"
+      ],
+      "p": 0.7408127960435501,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-372",
+      "true": [
+        "INV-1663  open:"
+      ],
+      "pick": [
+        "INV-1663  open:"
+      ],
+      "p": 0.9991704956857089,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-574",
+      "true": [
+        "INV-1914  open:"
+      ],
+      "pick": [
+        "INV-1914  open:"
+      ],
+      "p": 0.9949854514856218,
+      "tags": [
+        "trf",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-582",
+      "true": [
+        "INV-1925|INV-1926 bank_fee@=19.78,withholding_tax@INV-1925=3518.00,withholding_tax@INV-1926=1680.30 open:"
+      ],
+      "pick": [],
+      "p": 0.7370771314812429,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-489",
+      "true": [
+        "INV-1808 withholding_tax@INV-1808=163.00 open:"
+      ],
+      "pick": [
+        "INV-1808 withholding_tax@INV-1808=163.00 open:"
+      ],
+      "p": 0.9749476988636462,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-453",
+      "true": [
+        "INV-1764  open:"
+      ],
+      "pick": [
+        "INV-1764  open:"
+      ],
+      "p": 0.9969367019383839,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-502",
+      "true": [
+        "INV-1826 bank_fee@=1.03 open:"
+      ],
+      "pick": [
+        "INV-1826 bank_fee@=1.03 open:"
+      ],
+      "p": 0.9916829214685489,
+      "tags": [
+        "clg",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-533",
+      "true": [
+        "INV-1863  open:"
+      ],
+      "pick": [
+        "INV-1863  open:"
+      ],
+      "p": 0.9981389672141182,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-407",
+      "true": [
+        "INV-1701  open:"
+      ],
+      "pick": [
+        "INV-1701  open:"
+      ],
+      "p": 0.9983166662989398,
+      "tags": [
+        "clg",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-382",
+      "true": [
+        "INV-1671 early_payment_discount@INV-1671=920.40 open:"
+      ],
+      "pick": [],
+      "p": 0.5526721236911271,
+      "tags": [
+        "rtgs",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-418",
+      "true": [
+        "INV-1718  open:"
+      ],
+      "pick": [
+        "INV-1718  open:"
+      ],
+      "p": 0.9949090128797082,
+      "tags": [
+        "rtgs",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-360",
+      "true": [
+        "INV-1648 fx_difference@=-220.46 open:"
+      ],
+      "pick": [
+        "INV-1648 fx_difference@=-220.46 open:"
+      ],
+      "p": 0.9892738067929027,
+      "tags": [
+        "clg",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-543",
+      "true": [
+        "INV-1881  open:"
+      ],
+      "pick": [
+        "INV-1881  open:"
+      ],
+      "p": 0.9955147647937661,
+      "tags": [
+        "rtgs",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-421",
+      "true": [
+        "INV-1722  open:"
+      ],
+      "pick": [
+        "INV-1722  open:"
+      ],
+      "p": 0.9724400889962355,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-531",
+      "true": [
+        "INV-1861  open:"
+      ],
+      "pick": [
+        "INV-1861  open:"
+      ],
+      "p": 0.9694856272580219,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-615",
+      "true": [
+        "INV-1969 fx_difference@=1232.96 open:"
+      ],
+      "pick": [
+        "INV-1969 fx_difference@=1232.96 open:"
+      ],
+      "p": 0.8612284867690915,
+      "tags": [
+        "clg",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-409",
+      "true": [
+        "INV-1706  open:"
+      ],
+      "pick": [
+        "INV-1706  open:"
+      ],
+      "p": 0.9989603583705354,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-448",
+      "true": [
+        "INV-1757  open:"
+      ],
+      "pick": [
+        "INV-1757  open:"
+      ],
+      "p": 0.9957940905338606,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-647",
+      "true": [
+        "INV-2005 early_payment_discount@INV-2005=37.17 open:"
+      ],
+      "pick": [
+        "INV-2005 early_payment_discount@INV-2005=37.17 open:"
+      ],
+      "p": 0.961099154902301,
+      "tags": [
+        "trf",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-444",
+      "true": [
+        "INV-1752|INV-1753 bank_fee@=6.36,withholding_tax@INV-1752=16940.00,withholding_tax@INV-1753=11938.00 open:"
+      ],
+      "pick": [],
+      "p": 0.563704288493304,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-371",
+      "true": [
+        "INV-1661  open:"
+      ],
+      "pick": [
+        "INV-1661  open:"
+      ],
+      "p": 0.996231302026948,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-612",
+      "true": [
+        "INV-1966 fx_difference@=1365.89 open:"
+      ],
+      "pick": [
+        "INV-1966 fx_difference@=1365.89 open:"
+      ],
+      "p": 0.9622013613419137,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-648",
+      "true": [
+        "INV-2006  open:"
+      ],
+      "pick": [
+        "INV-2006  open:"
+      ],
+      "p": 0.9776714747296398,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-618",
+      "true": [
+        "INV-1972 early_payment_discount@INV-1972=3339.40 open:"
+      ],
+      "pick": [
+        "INV-1972 early_payment_discount@INV-1972=3339.40 open:"
+      ],
+      "p": 0.5286336338342638,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-426",
+      "true": [
+        "INV-1727  open:"
+      ],
+      "pick": [
+        "INV-1727  open:"
+      ],
+      "p": 0.9954496292704806,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-530",
+      "true": [],
+      "pick": [],
+      "p": 0.8434985264150329
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-404",
+      "true": [],
+      "pick": [],
+      "p": 0.9615322191959086
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-367",
+      "true": [
+        "INV-1655  open:INV-1655=244993.00"
+      ],
+      "pick": [
+        "INV-1838 fx_difference@=579.60 open:"
+      ],
+      "p": 0.46600926989881064,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-577",
+      "true": [
+        "INV-1917 fx_difference@=-673.26 open:"
+      ],
+      "pick": [
+        "INV-1917 fx_difference@=-673.26 open:"
+      ],
+      "p": 0.9923082504346895,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-363",
+      "true": [],
+      "pick": [],
+      "p": 0.9667756752600161
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-630",
+      "true": [
+        "INV-1985|INV-1986  open:"
+      ],
+      "pick": [],
+      "p": 0.9377400762465415,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-538",
+      "true": [
+        "INV-1874 fx_difference@=-47.38 open:"
+      ],
+      "pick": [
+        "INV-1874 fx_difference@=-47.38 open:"
+      ],
+      "p": 0.9958200419741788,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-414",
+      "true": [
+        "INV-1712|INV-1713|INV-1714 bank_fee@=2.56,withholding_tax@INV-1712=12440.50,withholding_tax@INV-1713=21370.00,withholding_tax@INV-1714=18610.00 open:"
+      ],
+      "pick": [
+        "INV-1712|INV-1713|INV-1714 bank_fee@=2.56,withholding_tax@INV-1712=12440.50,withholding_tax@INV-1713=21370.00,withholding_tax@INV-1714=18610.00 open:"
+      ],
+      "p": 0.6138453398826412,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-514",
+      "true": [
+        "INV-1840|INV-1841|INV-1842  open:"
+      ],
+      "pick": [
+        "INV-1810|INV-1865 fx_difference@=3138.80 open:"
+      ],
+      "p": 0.5166952948620266,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-470",
+      "true": [
+        "INV-1785  open:INV-1785=4129.17"
+      ],
+      "pick": [
+        "INV-1785  open:INV-1785=4129.17"
+      ],
+      "p": 0.6943567119441827,
+      "tags": [
+        "clg",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-540",
+      "true": [
+        "INV-1876  open:"
+      ],
+      "pick": [
+        "INV-1876  open:"
+      ],
+      "p": 0.5578714741508085,
+      "tags": [
+        "neft",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-415",
+      "true": [
+        "INV-1715 early_payment_discount@INV-1715=10443.00 open:"
+      ],
+      "pick": [
+        "INV-1715 early_payment_discount@INV-1715=10443.00 open:"
+      ],
+      "p": 0.9688960391875276,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-420",
+      "true": [
+        "INV-1721  open:INV-1721=109032.00"
+      ],
+      "pick": [
+        "INV-1721  open:INV-1721=109032.00"
+      ],
+      "p": 0.9717486225456108,
+      "tags": [
+        "clg",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-603",
+      "true": [
+        "INV-1954  open:INV-1954=7572.76"
+      ],
+      "pick": [
+        "INV-1954  open:INV-1954=7572.76"
+      ],
+      "p": 0.9905152391634275,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-475",
+      "true": [
+        "INV-1790  open:INV-1790=111805.00"
+      ],
+      "pick": [
+        "INV-1790  open:INV-1790=111805.00"
+      ],
+      "p": 0.9865483072927871,
+      "tags": [
+        "imps",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:net_notation"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-386",
+      "true": [],
+      "pick": [],
+      "p": 0.9387482581838396
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-551",
+      "true": [
+        "INV-1889  open:"
+      ],
+      "pick": [
+        "INV-1889  open:"
+      ],
+      "p": 0.9903687045182916,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-553",
+      "true": [
+        "INV-1890  open:INV-1890=1931.66"
+      ],
+      "pick": [
+        "INV-1890  open:INV-1890=1931.66"
+      ],
+      "p": 0.9827094645667823,
+      "tags": [
+        "rtgs",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-401",
+      "true": [
+        "INV-1696  open:"
+      ],
+      "pick": [
+        "INV-1696  open:"
+      ],
+      "p": 0.996335331140032,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-399",
+      "true": [
+        "INV-1693|INV-1694  open:"
+      ],
+      "pick": [],
+      "p": 0.9318103380128216,
+      "tags": [
+        "rtgs",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-564",
+      "true": [
+        "INV-1904 withholding_tax@INV-1904=22949.00 open:"
+      ],
+      "pick": [
+        "INV-1904 withholding_tax@INV-1904=22949.00 open:"
+      ],
+      "p": 0.9297279022499425,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-464",
+      "true": [
+        "INV-1778  open:"
+      ],
+      "pick": [
+        "INV-1778  open:"
+      ],
+      "p": 0.9968429419363972,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-471",
+      "true": [
+        "INV-1786  open:"
+      ],
+      "pick": [
+        "INV-1786  open:"
+      ],
+      "p": 0.9824048480519803,
+      "tags": [
+        "clg",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-483",
+      "true": [
+        "INV-1802 bank_fee@=15.51 open:"
+      ],
+      "pick": [
+        "INV-1802 bank_fee@=15.51 open:"
+      ],
+      "p": 0.9190460645130218,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-641",
+      "true": [
+        "INV-1999 fx_difference@=13.86 open:"
+      ],
+      "pick": [
+        "INV-1999 bank_fee@=13.86 open:"
+      ],
+      "p": 0.8152421447402884,
+      "tags": [
+        "neft",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-609",
+      "true": [
+        "INV-1961|INV-1962  open:"
+      ],
+      "pick": [],
+      "p": 0.7024724637474399,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-506",
+      "true": [
+        "INV-1832  open:"
+      ],
+      "pick": [
+        "INV-1832  open:"
+      ],
+      "p": 0.9813690833935748,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-370",
+      "true": [
+        "INV-1658|INV-1659|INV-1660  open:"
+      ],
+      "pick": [],
+      "p": 0.8493282726389619,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-474",
+      "true": [
+        "INV-1789 early_payment_discount@INV-1789=3044.40 open:"
+      ],
+      "pick": [
+        "INV-1789 early_payment_discount@INV-1789=3044.40 open:"
+      ],
+      "p": 0.9238661629711477,
+      "tags": [
+        "neft",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-429",
+      "true": [
+        "INV-1729|INV-1730|INV-1731 bank_fee@=6.65,withholding_tax@INV-1729=1915.50,withholding_tax@INV-1730=10811.30,withholding_tax@INV-1731=2800.00 open:"
+      ],
+      "pick": [],
+      "p": 0.6904606288442674,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-412",
+      "true": [
+        "INV-1710 bank_fee@=2.81 open:"
+      ],
+      "pick": [
+        "INV-1710 bank_fee@=2.81 open:"
+      ],
+      "p": 0.9880050647275844,
+      "tags": [
+        "imps",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-487",
+      "true": [
+        "INV-1806  open:INV-1806=15730.62"
+      ],
+      "pick": [],
+      "p": 0.40043540680636525,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-563",
+      "true": [
+        "INV-1903  open:"
+      ],
+      "pick": [
+        "INV-1903  open:"
+      ],
+      "p": 0.9964604713992867,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-503",
+      "true": [
+        "INV-1827|INV-1828  open:"
+      ],
+      "pick": [],
+      "p": 0.8444325684012134,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-433",
+      "true": [
+        "INV-1736  open:"
+      ],
+      "pick": [
+        "INV-1736  open:"
+      ],
+      "p": 0.9951216770982814,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-547",
+      "true": [
+        "INV-1885 bank_fee@=9.06 open:"
+      ],
+      "pick": [
+        "INV-1885 bank_fee@=9.06 open:"
+      ],
+      "p": 0.9812581934589022,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-400",
+      "true": [
+        "INV-1695 fx_difference@=-346.12 open:"
+      ],
+      "pick": [
+        "INV-1695 fx_difference@=-346.12 open:"
+      ],
+      "p": 0.980477114343771,
+      "tags": [
+        "clg",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-395",
+      "true": [
+        "INV-1689  open:"
+      ],
+      "pick": [
+        "INV-1689  open:"
+      ],
+      "p": 0.9991521639105976,
+      "tags": [
+        "neft",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-428",
+      "true": [],
+      "pick": [],
+      "p": 0.8439953458051903
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-598",
+      "true": [
+        "INV-1947|INV-1948 bank_fee@=6.67,withholding_tax@INV-1947=5340.00,withholding_tax@INV-1948=5095.06 open:"
+      ],
+      "pick": [],
+      "p": 0.6156461817480617,
+      "tags": [
+        "imps",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-485",
+      "true": [
+        "INV-1804 withholding_tax@INV-1804=30790.00 open:"
+      ],
+      "pick": [],
+      "p": 0.6664743629198945,
+      "tags": [
+        "trf",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-652",
+      "true": [],
+      "pick": [],
+      "p": 0.9144815797960314
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-552",
+      "true": [],
+      "pick": [
+        "INV-2059 fx_difference@=-814.00 open:"
+      ],
+      "p": 0.9041552338518887
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-545",
+      "true": [
+        "INV-1884  open:INV-1884=5817.00"
+      ],
+      "pick": [
+        "INV-1884  open:INV-1884=5817.00"
+      ],
+      "p": 0.9886773027198544,
+      "tags": [
+        "neft",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-362",
+      "true": [
+        "INV-1651 withholding_tax@INV-1651=21150.00 open:"
+      ],
+      "pick": [
+        "INV-1651 withholding_tax@INV-1651=21150.00 open:"
+      ],
+      "p": 0.851684735667865,
+      "tags": [
+        "trf",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-440",
+      "true": [
+        "INV-1746  open:"
+      ],
+      "pick": [
+        "INV-1746  open:"
+      ],
+      "p": 0.9974481115242161,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-590",
+      "true": [
+        "INV-1939  open:INV-1939=1463.20"
+      ],
+      "pick": [
+        "INV-1939  open:INV-1939=1463.20"
+      ],
+      "p": 0.9933448788556667,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-536",
+      "true": [
+        "INV-1871|INV-1872 bank_fee@=22.05,withholding_tax@INV-1871=3580.00,withholding_tax@INV-1872=3400.00 open:"
+      ],
+      "pick": [],
+      "p": 0.8055242766396559,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-583",
+      "true": [
+        "INV-1927  open:"
+      ],
+      "pick": [
+        "INV-1927  open:"
+      ],
+      "p": 0.9953918685258958,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-619",
+      "true": [
+        "INV-1973  open:"
+      ],
+      "pick": [
+        "INV-1973  open:"
+      ],
+      "p": 0.9970037359984929,
+      "tags": [
+        "trf",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-491",
+      "true": [
+        "INV-1810  open:"
+      ],
+      "pick": [
+        "INV-1810  open:"
+      ],
+      "p": 0.9950395044741597,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-439",
+      "true": [
+        "INV-1745  open:"
+      ],
+      "pick": [
+        "INV-1745  open:"
+      ],
+      "p": 0.9822914703410934,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-572",
+      "true": [
+        "INV-1912 bank_fee@=6.77 open:"
+      ],
+      "pick": [
+        "INV-1912 bank_fee@=6.77 open:"
+      ],
+      "p": 0.9731714071234112,
+      "tags": [
+        "clg",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-629",
+      "true": [
+        "INV-1984  open:"
+      ],
+      "pick": [
+        "INV-1984  open:"
+      ],
+      "p": 0.9975503056028384,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-649",
+      "true": [
+        "INV-2007 fx_difference@=-465.22 open:"
+      ],
+      "pick": [
+        "INV-2007 fx_difference@=-465.22 open:"
+      ],
+      "p": 0.9963168655640762,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-380",
+      "true": [
+        "INV-1670  open:"
+      ],
+      "pick": [
+        "INV-1670  open:"
+      ],
+      "p": 0.9967436444104723,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-602",
+      "true": [
+        "INV-1953  open:INV-1953=151.04"
+      ],
+      "pick": [
+        "INV-1953  open:INV-1953=151.04"
+      ],
+      "p": 0.9953532627826405,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-519",
+      "true": [
+        "INV-1849  open:"
+      ],
+      "pick": [
+        "INV-1849  open:"
+      ],
+      "p": 0.9988719525424219,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-549",
+      "true": [
+        "INV-1887  open:"
+      ],
+      "pick": [
+        "INV-1887  open:"
+      ],
+      "p": 0.9981755875093065,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-595",
+      "true": [],
+      "pick": [],
+      "p": 0.879184591496719
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-606",
+      "true": [],
+      "pick": [],
+      "p": 0.9012709407482374
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-566",
+      "true": [],
+      "pick": [
+        "INV-1670  open:INV-1670=186793.00"
+      ],
+      "p": 0.8837328312933467
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-622",
+      "true": [
+        "INV-1976 fx_difference@=226.60 open:"
+      ],
+      "pick": [
+        "INV-1976 fx_difference@=226.60 open:"
+      ],
+      "p": 0.9761440581508067,
+      "tags": [
+        "clg",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-467",
+      "true": [
+        "INV-1782 early_payment_discount@INV-1782=2234.92 open:"
+      ],
+      "pick": [
+        "INV-1782 early_payment_discount@INV-1782=2234.92 open:"
+      ],
+      "p": 0.9464111780830592,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-355",
+      "true": [
+        "INV-1636|INV-1637|INV-1638 bank_fee@=2.38,withholding_tax@INV-1636=7960.00,withholding_tax@INV-1637=5860.00,withholding_tax@INV-1638=4207.00 open:"
+      ],
+      "pick": [
+        "INV-1636|INV-1637|INV-1638 bank_fee@=2.38,withholding_tax@INV-1636=7960.00,withholding_tax@INV-1637=5860.00,withholding_tax@INV-1638=4207.00 open:"
+      ],
+      "p": 0.9432477946897943,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-600",
+      "true": [
+        "INV-1951 bank_fee@=18.13 open:"
+      ],
+      "pick": [
+        "INV-1951 bank_fee@=18.13 open:"
+      ],
+      "p": 0.9866629682325342,
+      "tags": [
+        "imps",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-620",
+      "true": [
+        "INV-1975  open:INV-1975=2737.60"
+      ],
+      "pick": [
+        "INV-1975  open:INV-1975=2737.60"
+      ],
+      "p": 0.9931569244503058,
+      "tags": [
+        "clg",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-515",
+      "true": [],
+      "pick": [],
+      "p": 0.964110266651505
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-520",
+      "true": [
+        "INV-1850  open:"
+      ],
+      "pick": [
+        "INV-1850  open:"
+      ],
+      "p": 0.9939154777056212,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-446",
+      "true": [
+        "INV-1755  open:INV-1755=192208.00"
+      ],
+      "pick": [],
+      "p": 0.47758269741801906,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-498",
+      "true": [
+        "INV-1818|INV-1819|INV-1820  open:"
+      ],
+      "pick": [
+        "INV-1818|INV-1819|INV-1820  open:"
+      ],
+      "p": 0.4851893981367823,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-571",
+      "true": [
+        "INV-1911  open:"
+      ],
+      "pick": [
+        "INV-1911  open:"
+      ],
+      "p": 0.9980065684559526,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-0",
+      "id": "PAY-438",
+      "true": [
+        "INV-1744  open:INV-1744=2790.93"
+      ],
+      "pick": [
+        "INV-1744  open:INV-1744=2790.93"
+      ],
+      "p": 0.9958175523716755,
+      "tags": [
+        "clg",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-949",
+      "true": [
+        "INV-2187  open:INV-2187=96996.00"
+      ],
+      "pick": [],
+      "p": 0.38713313553377077,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1029",
+      "true": [
+        "INV-2288  open:"
+      ],
+      "pick": [
+        "INV-2288  open:"
+      ],
+      "p": 0.997125609105762,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1028",
+      "true": [
+        "INV-2285|INV-2286|INV-2287 bank_fee@=208.37,withholding_tax@INV-2285=13700.00,withholding_tax@INV-2286=27570.00,withholding_tax@INV-2287=25840.00 open:"
+      ],
+      "pick": [
+        "INV-2285|INV-2286|INV-2287 bank_fee@=208.37,withholding_tax@INV-2285=13700.00,withholding_tax@INV-2286=27570.00,withholding_tax@INV-2287=25840.00 open:"
+      ],
+      "p": 0.98770829690053,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-957",
+      "true": [
+        "INV-2195  open:"
+      ],
+      "pick": [
+        "INV-2195  open:"
+      ],
+      "p": 0.9273756370296432,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1050",
+      "true": [
+        "INV-2314 bank_fee@=184.71 open:"
+      ],
+      "pick": [
+        "INV-2314 bank_fee@=184.71 open:"
+      ],
+      "p": 0.9744217336991923,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-895",
+      "true": [
+        "INV-2118  open:"
+      ],
+      "pick": [
+        "INV-2118  open:"
+      ],
+      "p": 0.9990127358689317,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-841",
+      "true": [
+        "INV-2052 fx_difference@=188.71 open:"
+      ],
+      "pick": [
+        "INV-2052 bank_fee@=188.71 open:"
+      ],
+      "p": 0.9837701971867759,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-993",
+      "true": [],
+      "pick": [],
+      "p": 0.9372358291044243
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1004",
+      "true": [
+        "INV-2249  open:"
+      ],
+      "pick": [
+        "INV-2249  open:"
+      ],
+      "p": 0.9941903883224193,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-914",
+      "true": [
+        "INV-2142  open:INV-2142=12071.40"
+      ],
+      "pick": [
+        "INV-2240 fx_difference@=-928.66 open:"
+      ],
+      "p": 0.47065542865777277,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1060",
+      "true": [
+        "INV-2325 early_payment_discount@INV-2325=1215.99 open:"
+      ],
+      "pick": [
+        "INV-2325 early_payment_discount@INV-2325=1215.99 open:"
+      ],
+      "p": 0.9665397579238266,
+      "tags": [
+        "rtgs",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1035",
+      "true": [
+        "INV-2295  open:"
+      ],
+      "pick": [
+        "INV-2295  open:"
+      ],
+      "p": 0.9771865556161258,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-945",
+      "true": [
+        "INV-2180  open:"
+      ],
+      "pick": [
+        "INV-2180  open:"
+      ],
+      "p": 0.9922546401961834,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-778",
+      "true": [
+        "INV-1979  open:INV-1979=5484.38"
+      ],
+      "pick": [
+        "INV-2177  open:INV-2177=10952.50"
+      ],
+      "p": 0.5033444747847948,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-780",
+      "true": [
+        "INV-1981 withholding_tax@INV-1981=817.83 open:"
+      ],
+      "pick": [
+        "INV-1981 withholding_tax@INV-1981=817.83 open:"
+      ],
+      "p": 0.9814150011854401,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:net_notation"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-928",
+      "true": [
+        "INV-2160  open:"
+      ],
+      "pick": [
+        "INV-2160  open:"
+      ],
+      "p": 0.9961796840432791,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1075",
+      "true": [
+        "INV-2339 bank_fee@=221.24 open:"
+      ],
+      "pick": [
+        "INV-2339 bank_fee@=221.24 open:"
+      ],
+      "p": 0.9460157888857388,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-838",
+      "true": [
+        "INV-2049 early_payment_discount@INV-2049=6315.36 open:"
+      ],
+      "pick": [
+        "INV-2049 early_payment_discount@INV-2049=6315.36 open:"
+      ],
+      "p": 0.9695177738872912,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1048",
+      "true": [
+        "INV-2311|INV-2312  open:"
+      ],
+      "pick": [],
+      "p": 0.6994587412500766,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1072",
+      "true": [],
+      "pick": [],
+      "p": 0.9618615089403932
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-868",
+      "true": [
+        "INV-2082  open:INV-2082=216647.04"
+      ],
+      "pick": [
+        "INV-2109 fx_difference@=-410.42 open:"
+      ],
+      "p": 0.4055545615646569,
+      "tags": [
+        "clg",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-795",
+      "true": [
+        "INV-1994  open:INV-1994=1570.98"
+      ],
+      "pick": [
+        "INV-1994 early_payment_discount@INV-1994=1570.98 open:"
+      ],
+      "p": 0.8937315541048618,
+      "tags": [
+        "imps",
+        "terms_in_notes",
+        "note:net_notation"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1019",
+      "true": [
+        "INV-2269|INV-2270  open:"
+      ],
+      "pick": [
+        "INV-2269|INV-2270  open:"
+      ],
+      "p": 0.8411652952559701,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1064",
+      "true": [
+        "INV-2329  open:"
+      ],
+      "pick": [
+        "INV-2329  open:"
+      ],
+      "p": 0.998278927882453,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1018",
+      "true": [
+        "INV-2268  open:"
+      ],
+      "pick": [
+        "INV-2268  open:"
+      ],
+      "p": 0.9965750680722013,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-811",
+      "true": [
+        "INV-2013  open:"
+      ],
+      "pick": [
+        "INV-2013  open:"
+      ],
+      "p": 0.9975438698100659,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-861",
+      "true": [
+        "INV-2075|INV-2076 bank_fee@=73.51,withholding_tax@INV-2075=969.74,withholding_tax@INV-2076=1976.10 open:"
+      ],
+      "pick": [],
+      "p": 0.7265537821392577,
+      "tags": [
+        "clg",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1038",
+      "true": [
+        "INV-2299  open:INV-2299=6726.00"
+      ],
+      "pick": [
+        "INV-2299  open:INV-2299=6726.00"
+      ],
+      "p": 0.9681175695478443,
+      "tags": [
+        "rtgs",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1012",
+      "true": [
+        "INV-2260 early_payment_discount@INV-2260=1798.67 open:"
+      ],
+      "pick": [
+        "INV-2260 early_payment_discount@INV-2260=1798.67 open:"
+      ],
+      "p": 0.9850134522275976,
+      "tags": [
+        "trf",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-800",
+      "true": [],
+      "pick": [],
+      "p": 0.9223542184459932
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-854",
+      "true": [],
+      "pick": [],
+      "p": 0.9717419882322038
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1009",
+      "true": [
+        "INV-2256 early_payment_discount@INV-2256=8782.74 open:"
+      ],
+      "pick": [
+        "INV-2256 early_payment_discount@INV-2256=8782.74 open:"
+      ],
+      "p": 0.98162872095847,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-790",
+      "true": [],
+      "pick": [],
+      "p": 0.9392997980806703
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1055",
+      "true": [
+        "INV-2322  open:INV-2322=30693.00"
+      ],
+      "pick": [
+        "INV-2322  open:INV-2322=30693.00"
+      ],
+      "p": 0.9844788643445005,
+      "tags": [
+        "clg",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-912",
+      "true": [],
+      "pick": [
+        "INV-1994 bank_fee@=36.20,withholding_tax@INV-1994=6323.86 open:"
+      ],
+      "p": 0.6847627443236386
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-965",
+      "true": [
+        "INV-2204 bank_fee@=202.47 open:"
+      ],
+      "pick": [
+        "INV-2204 bank_fee@=202.47 open:"
+      ],
+      "p": 0.9407329323831564,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-996",
+      "true": [
+        "INV-2242  open:INV-2242=24872.40"
+      ],
+      "pick": [
+        "INV-2242  open:INV-2242=24872.40"
+      ],
+      "p": 0.9779248951325881,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-809",
+      "true": [
+        "INV-2011 fx_difference@=391.62 open:"
+      ],
+      "pick": [
+        "INV-2011 fx_difference@=391.62 open:"
+      ],
+      "p": 0.6831057295873455,
+      "tags": [
+        "upi",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1056",
+      "true": [],
+      "pick": [],
+      "p": 0.9259236522109194
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-913",
+      "true": [
+        "INV-2140|INV-2141 bank_fee@=196.76,withholding_tax@INV-2140=1000.00,withholding_tax@INV-2141=1780.00 open:"
+      ],
+      "pick": [],
+      "p": 0.8564787096730588,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-885",
+      "true": [
+        "INV-2106  open:"
+      ],
+      "pick": [
+        "INV-2106  open:"
+      ],
+      "p": 0.9956999589722598,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-785",
+      "true": [
+        "INV-1985 fx_difference@=317.37 open:"
+      ],
+      "pick": [
+        "INV-1985 fx_difference@=317.37 open:"
+      ],
+      "p": 0.6311420931611061,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1066",
+      "true": [],
+      "pick": [],
+      "p": 0.953586979600846
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-857",
+      "true": [
+        "INV-2069|INV-2070|INV-2071 bank_fee@=174.98,withholding_tax@INV-2069=7790.00,withholding_tax@INV-2070=6122.00,withholding_tax@INV-2071=7512.96 open:"
+      ],
+      "pick": [
+        "INV-2069|INV-2070|INV-2071 bank_fee@=174.98,withholding_tax@INV-2069=7790.00,withholding_tax@INV-2070=6122.00,withholding_tax@INV-2071=7512.96 open:"
+      ],
+      "p": 0.9501251252635722,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1016",
+      "true": [
+        "INV-2266|INV-2267 bank_fee@=243.99,withholding_tax@INV-2266=3143.40,withholding_tax@INV-2267=7795.72 open:"
+      ],
+      "pick": [
+        "INV-2266|INV-2267 bank_fee@=243.99,withholding_tax@INV-2266=3143.40,withholding_tax@INV-2267=7795.72 open:"
+      ],
+      "p": 0.7024668273709381,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-906",
+      "true": [
+        "INV-2131  open:"
+      ],
+      "pick": [
+        "INV-2131  open:"
+      ],
+      "p": 0.9968288672333077,
+      "tags": [
+        "rtgs",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-897",
+      "true": [
+        "INV-2120 withholding_tax@INV-2120=5650.00 open:"
+      ],
+      "pick": [
+        "INV-2120 withholding_tax@INV-2120=5650.00 open:"
+      ],
+      "p": 0.9675280786929683,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-791",
+      "true": [
+        "INV-1990 withholding_tax@INV-1990=3961.44 open:"
+      ],
+      "pick": [
+        "INV-1990 withholding_tax@INV-1990=3961.44 open:"
+      ],
+      "p": 0.9433807312806077,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-964",
+      "true": [
+        "INV-2202|INV-2203 bank_fee@=213.39,withholding_tax@INV-2202=5740.00,withholding_tax@INV-2203=1722.54 open:"
+      ],
+      "pick": [
+        "INV-2202|INV-2203 bank_fee@=213.39,withholding_tax@INV-2202=5740.00,withholding_tax@INV-2203=1722.54 open:"
+      ],
+      "p": 0.6705709706619862,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-896",
+      "true": [
+        "INV-2119  open:"
+      ],
+      "pick": [
+        "INV-2119  open:"
+      ],
+      "p": 0.9683809505257872,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-947",
+      "true": [
+        "INV-2183  open:"
+      ],
+      "pick": [
+        "INV-2183  open:"
+      ],
+      "p": 0.99746509603769,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-816",
+      "true": [
+        "INV-2019  open:"
+      ],
+      "pick": [
+        "INV-2019  open:"
+      ],
+      "p": 0.9967968046182825,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-779",
+      "true": [
+        "INV-1980  open:"
+      ],
+      "pick": [
+        "INV-1980  open:"
+      ],
+      "p": 0.9904805791686081,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1071",
+      "true": [
+        "INV-2335|INV-2336 bank_fee@=40.77,withholding_tax@INV-2335=1109.62,withholding_tax@INV-2336=942.00 open:"
+      ],
+      "pick": [],
+      "p": 0.869724197978175,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-833",
+      "true": [
+        "INV-2043 early_payment_discount@INV-2043=4604.12 open:"
+      ],
+      "pick": [
+        "INV-2043 early_payment_discount@INV-2043=4604.12 open:"
+      ],
+      "p": 0.9734600808016535,
+      "tags": [
+        "clg",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-850",
+      "true": [
+        "INV-2061  open:INV-2061=2912.12"
+      ],
+      "pick": [
+        "INV-2061 early_payment_discount@INV-2061=2912.12 open:"
+      ],
+      "p": 0.7520233488625468,
+      "tags": [
+        "clg",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:net_notation"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-883",
+      "true": [
+        "INV-2102|INV-2103|INV-2104 bank_fee@=56.64,withholding_tax@INV-2102=17332.50,withholding_tax@INV-2103=18366.10,withholding_tax@INV-2104=5900.00 open:"
+      ],
+      "pick": [
+        "INV-2102|INV-2103|INV-2104 bank_fee@=56.64,withholding_tax@INV-2102=17332.50,withholding_tax@INV-2103=18366.10,withholding_tax@INV-2104=5900.00 open:"
+      ],
+      "p": 0.5128091949050376,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1033",
+      "true": [
+        "INV-2293 bank_fee@=220.05 open:"
+      ],
+      "pick": [
+        "INV-2293 bank_fee@=220.05 open:"
+      ],
+      "p": 0.9862273618061708,
+      "tags": [
+        "imps",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1037",
+      "true": [
+        "INV-2297  open:"
+      ],
+      "pick": [
+        "INV-2297  open:"
+      ],
+      "p": 0.9968046324636537,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1043",
+      "true": [
+        "INV-2303  open:INV-2303=50154.20"
+      ],
+      "pick": [],
+      "p": 0.5426394996242059,
+      "tags": [
+        "trf",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:net_notation"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-872",
+      "true": [
+        "INV-2088|INV-2089|INV-2090  open:"
+      ],
+      "pick": [
+        "INV-2088|INV-2089|INV-2090  open:"
+      ],
+      "p": 0.9325928501342895,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-933",
+      "true": [
+        "INV-2164 withholding_tax@INV-2164=364.10 open:"
+      ],
+      "pick": [
+        "INV-2164 withholding_tax@INV-2164=364.10 open:"
+      ],
+      "p": 0.8165386758779851,
+      "tags": [
+        "imps",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-808",
+      "true": [
+        "INV-2010  open:"
+      ],
+      "pick": [
+        "INV-2010  open:"
+      ],
+      "p": 0.9964416762745933,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-776",
+      "true": [
+        "INV-1975|INV-1976|INV-1977 bank_fee@=197.44,withholding_tax@INV-1975=608.20,withholding_tax@INV-1976=11080.00,withholding_tax@INV-1977=7101.75 open:"
+      ],
+      "pick": [
+        "INV-1975|INV-1976|INV-1977 bank_fee@=197.44,withholding_tax@INV-1975=608.20,withholding_tax@INV-1976=11080.00,withholding_tax@INV-1977=7101.75 open:"
+      ],
+      "p": 0.7804880970895968,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-979",
+      "true": [
+        "INV-2222  open:INV-2222=63221.60"
+      ],
+      "pick": [
+        "INV-2222  open:INV-2222=63221.60"
+      ],
+      "p": 0.9581765832695228,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-874",
+      "true": [
+        "INV-2092  open:"
+      ],
+      "pick": [
+        "INV-2092  open:"
+      ],
+      "p": 0.9927143192559044,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-860",
+      "true": [
+        "INV-2074  open:"
+      ],
+      "pick": [
+        "INV-2074  open:"
+      ],
+      "p": 0.9959699296171399,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-954",
+      "true": [
+        "INV-2192  open:"
+      ],
+      "pick": [
+        "INV-2192  open:"
+      ],
+      "p": 0.9793606712023106,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-890",
+      "true": [
+        "INV-2113 fx_difference@=170.85 open:"
+      ],
+      "pick": [
+        "INV-2113 bank_fee@=170.85 open:"
+      ],
+      "p": 0.9833764213221823,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1014",
+      "true": [
+        "INV-2264 bank_fee@=175.08 open:"
+      ],
+      "pick": [
+        "INV-2264 bank_fee@=175.08 open:"
+      ],
+      "p": 0.9775753556343686,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1024",
+      "true": [
+        "INV-2279  open:INV-2279=436.36"
+      ],
+      "pick": [
+        "INV-2279 early_payment_discount@INV-2279=436.36 open:"
+      ],
+      "p": 0.49414538135745023,
+      "tags": [
+        "clg",
+        "terms_in_notes",
+        "note:net_notation"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-823",
+      "true": [
+        "INV-2031|INV-2032|INV-2033 bank_fee@=65.08,withholding_tax@INV-2031=5020.00,withholding_tax@INV-2032=4100.00,withholding_tax@INV-2033=4805.48 open:"
+      ],
+      "pick": [
+        "INV-2031|INV-2032|INV-2033 bank_fee@=65.08,withholding_tax@INV-2031=5020.00,withholding_tax@INV-2032=4100.00,withholding_tax@INV-2033=4805.48 open:"
+      ],
+      "p": 0.8931386119500864,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-999",
+      "true": [
+        "INV-2245 withholding_tax@INV-2245=1299.84 open:"
+      ],
+      "pick": [
+        "INV-2245 withholding_tax@INV-2245=1299.84 open:"
+      ],
+      "p": 0.977479332305564,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-806",
+      "true": [
+        "INV-2008 withholding_tax@INV-2008=1779.80 open:"
+      ],
+      "pick": [
+        "INV-2008 withholding_tax@INV-2008=1779.80 open:"
+      ],
+      "p": 0.8932199691171744,
+      "tags": [
+        "imps",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1058",
+      "true": [],
+      "pick": [],
+      "p": 0.9124742903103772
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-858",
+      "true": [
+        "INV-2072  open:INV-2072=42980.00"
+      ],
+      "pick": [
+        "INV-2087  open:INV-2087=135173.40"
+      ],
+      "p": 0.16996797113298134,
+      "tags": [
+        "neft",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-909",
+      "true": [
+        "INV-2135  open:INV-2135=151005.40"
+      ],
+      "pick": [
+        "INV-2135  open:INV-2135=151005.40"
+      ],
+      "p": 0.9826490715727524,
+      "tags": [
+        "rtgs",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-888",
+      "true": [
+        "INV-2109|INV-2110|INV-2111  open:"
+      ],
+      "pick": [],
+      "p": 0.6402716777836629,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-927",
+      "true": [
+        "INV-2157|INV-2158|INV-2159 bank_fee@=17.62,withholding_tax@INV-2157=6560.00,withholding_tax@INV-2158=759.32,withholding_tax@INV-2159=5820.00 open:"
+      ],
+      "pick": [
+        "INV-2157|INV-2158|INV-2159 bank_fee@=17.62,withholding_tax@INV-2157=6560.00,withholding_tax@INV-2158=759.32,withholding_tax@INV-2159=5820.00 open:"
+      ],
+      "p": 0.9504098960833696,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-893",
+      "true": [
+        "INV-2116 withholding_tax@INV-2116=696.00 open:"
+      ],
+      "pick": [
+        "INV-2116 withholding_tax@INV-2116=696.00 open:"
+      ],
+      "p": 0.9860874344647088,
+      "tags": [
+        "neft",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1030",
+      "true": [
+        "INV-2289  open:INV-2289=6386.16"
+      ],
+      "pick": [
+        "INV-2289  open:INV-2289=6386.16"
+      ],
+      "p": 0.9769843474807004,
+      "tags": [
+        "clg",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-802",
+      "true": [
+        "INV-2002 bank_fee@=248.80 open:"
+      ],
+      "pick": [
+        "INV-2002 bank_fee@=248.80 open:"
+      ],
+      "p": 0.9198329340159296,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1062",
+      "true": [
+        "INV-2327  open:INV-2327=12825.77"
+      ],
+      "pick": [
+        "INV-2327  open:INV-2327=12825.77"
+      ],
+      "p": 0.9926369737270063,
+      "tags": [
+        "rtgs",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-873",
+      "true": [
+        "INV-2091  open:INV-2091=8160.88"
+      ],
+      "pick": [
+        "INV-2091  open:INV-2091=8160.88"
+      ],
+      "p": 0.9943551174938231,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-783",
+      "true": [
+        "INV-1983  open:"
+      ],
+      "pick": [
+        "INV-1983  open:"
+      ],
+      "p": 0.9984855872800898,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-911",
+      "true": [
+        "INV-2137|INV-2138|INV-2139  open:"
+      ],
+      "pick": [],
+      "p": 0.8027910630022913,
+      "tags": [
+        "trf",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-878",
+      "true": [
+        "INV-2095 withholding_tax@INV-2095=2730.90 open:"
+      ],
+      "pick": [
+        "INV-2095 withholding_tax@INV-2095=2730.90 open:"
+      ],
+      "p": 0.9765797353063337,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:net_notation"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-963",
+      "true": [],
+      "pick": [
+        "INV-2053 fx_difference@=-16.00 open:"
+      ],
+      "p": 0.985896769532199
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-822",
+      "true": [
+        "INV-2028|INV-2029|INV-2030 bank_fee@=103.46,withholding_tax@INV-2028=1099.90,withholding_tax@INV-2029=2656.96,withholding_tax@INV-2030=663.00 open:"
+      ],
+      "pick": [],
+      "p": 0.7803286203493774,
+      "tags": [
+        "imps",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-813",
+      "true": [
+        "INV-2016  open:INV-2016=53811.38"
+      ],
+      "pick": [
+        "INV-2016  open:INV-2016=53811.38"
+      ],
+      "p": 0.6927226148000751,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-985",
+      "true": [
+        "INV-2231  open:"
+      ],
+      "pick": [
+        "INV-2231  open:"
+      ],
+      "p": 0.9781645726897191,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-792",
+      "true": [
+        "INV-1991  open:INV-1991=2094.58"
+      ],
+      "pick": [
+        "INV-1991  open:INV-1991=2094.58"
+      ],
+      "p": 0.9926568281262774,
+      "tags": [
+        "imps",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-894",
+      "true": [
+        "INV-2117  open:INV-2117=2243.45"
+      ],
+      "pick": [
+        "INV-2117  open:INV-2117=2243.45"
+      ],
+      "p": 0.9860529567802966,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1044",
+      "true": [
+        "INV-2304|INV-2305|INV-2306  open:"
+      ],
+      "pick": [
+        "INV-2394  open:INV-2394=19812.20"
+      ],
+      "p": 0.2665092504341933,
+      "tags": [
+        "rtgs",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-801",
+      "true": [
+        "INV-2001 early_payment_discount@INV-2001=3377.16 open:"
+      ],
+      "pick": [
+        "INV-2001 early_payment_discount@INV-2001=3377.16 open:"
+      ],
+      "p": 0.9463613658031663,
+      "tags": [
+        "clg",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-986",
+      "true": [
+        "INV-2232 withholding_tax@INV-2232=16679.50 open:"
+      ],
+      "pick": [
+        "INV-2232 withholding_tax@INV-2232=16679.50 open:"
+      ],
+      "p": 0.9383712648766797,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-992",
+      "true": [
+        "INV-2239 bank_fee@=141.28 open:"
+      ],
+      "pick": [
+        "INV-2239 bank_fee@=141.28 open:"
+      ],
+      "p": 0.9260223622379302,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-794",
+      "true": [
+        "INV-1993  open:"
+      ],
+      "pick": [
+        "INV-1993  open:"
+      ],
+      "p": 0.9962724883988424,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-827",
+      "true": [
+        "INV-2037 early_payment_discount@INV-2037=2420.75 open:"
+      ],
+      "pick": [
+        "INV-2037 early_payment_discount@INV-2037=2420.75 open:"
+      ],
+      "p": 0.9642232413108058,
+      "tags": [
+        "imps",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-1045",
+      "true": [
+        "INV-2307  open:INV-2307=3628.50"
+      ],
+      "pick": [
+        "INV-2307  open:INV-2307=3628.50"
+      ],
+      "p": 0.9901363253257216,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-781",
+      "true": [],
+      "pick": [],
+      "p": 0.9773568396441894
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-847",
+      "true": [
+        "INV-2058  open:"
+      ],
+      "pick": [
+        "INV-2058  open:"
+      ],
+      "p": 0.9992826733720896,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-974",
+      "true": [
+        "INV-2215 bank_fee@=95.40 open:"
+      ],
+      "pick": [
+        "INV-2215 bank_fee@=95.40 open:"
+      ],
+      "p": 0.9795624352847833,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-1",
+      "id": "PAY-997",
+      "true": [
+        "INV-2243  open:"
+      ],
+      "pick": [
+        "INV-2243  open:"
+      ],
+      "p": 0.9558752155130492,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-186",
+      "true": [
+        "INV-3459 early_payment_discount@INV-3459=3023.16 open:"
+      ],
+      "pick": [
+        "INV-3459 early_payment_discount@INV-3459=3023.16 open:"
+      ],
+      "p": 0.9385190888453532,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-164",
+      "true": [
+        "INV-3430  open:INV-3430=6324.91"
+      ],
+      "pick": [
+        "INV-3430  open:INV-3430=6324.91"
+      ],
+      "p": 0.9897890696580669,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-278",
+      "true": [
+        "INV-3566 early_payment_discount@INV-3566=1715.85 open:"
+      ],
+      "pick": [
+        "INV-3566 early_payment_discount@INV-3566=1715.85 open:"
+      ],
+      "p": 0.9155903634640242,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-144",
+      "true": [
+        "INV-3400 withholding_tax@INV-3400=844.98 open:"
+      ],
+      "pick": [
+        "INV-3400 withholding_tax@INV-3400=844.98 open:"
+      ],
+      "p": 0.925156865275805,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-319",
+      "true": [
+        "INV-3612 early_payment_discount@INV-3612=3413.33 open:"
+      ],
+      "pick": [],
+      "p": 0.33502796561925224,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-30",
+      "true": [
+        "INV-3258 fx_difference@=733.82 open:"
+      ],
+      "pick": [
+        "INV-3258 fx_difference@=733.82 open:"
+      ],
+      "p": 0.9741575309650854,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-93",
+      "true": [
+        "INV-3337  open:"
+      ],
+      "pick": [
+        "INV-3337  open:"
+      ],
+      "p": 0.9938119646918684,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-133",
+      "true": [
+        "INV-3388 withholding_tax@INV-3388=11887.00 open:"
+      ],
+      "pick": [
+        "INV-3388 withholding_tax@INV-3388=11887.00 open:"
+      ],
+      "p": 0.9041504319178635,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-238",
+      "true": [
+        "INV-3515|INV-3516 bank_fee@=26.33,withholding_tax@INV-3515=5210.00,withholding_tax@INV-3516=434.74 open:"
+      ],
+      "pick": [
+        "INV-3515|INV-3516 bank_fee@=26.33,withholding_tax@INV-3515=5210.00,withholding_tax@INV-3516=434.74 open:"
+      ],
+      "p": 0.7179606417423449,
+      "tags": [
+        "clg",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-232",
+      "true": [
+        "INV-3508 fx_difference@=-2267.80 open:"
+      ],
+      "pick": [
+        "INV-3508 fx_difference@=-2267.80 open:"
+      ],
+      "p": 0.9595760290234991,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-166",
+      "true": [
+        "INV-3433|INV-3434  open:"
+      ],
+      "pick": [],
+      "p": 0.8591659477359778,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-244",
+      "true": [
+        "INV-3523 bank_fee@=21.91 open:"
+      ],
+      "pick": [
+        "INV-3523 bank_fee@=21.91 open:"
+      ],
+      "p": 0.9639339522149345,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-35",
+      "true": [
+        "INV-3262  open:"
+      ],
+      "pick": [
+        "INV-3262  open:"
+      ],
+      "p": 0.9913949955729949,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-221",
+      "true": [],
+      "pick": [],
+      "p": 0.9076599562278512
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-274",
+      "true": [
+        "INV-3562  open:INV-3562=671.65"
+      ],
+      "pick": [
+        "INV-3562  open:INV-3562=671.65"
+      ],
+      "p": 0.9941758778475371,
+      "tags": [
+        "trf",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-44",
+      "true": [
+        "INV-3273  open:"
+      ],
+      "pick": [
+        "INV-3273  open:"
+      ],
+      "p": 0.9970354085172525,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-311",
+      "true": [
+        "INV-3603 bank_fee@=11.82 open:"
+      ],
+      "pick": [
+        "INV-3603 bank_fee@=11.82 open:"
+      ],
+      "p": 0.9695960345496395,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-273",
+      "true": [],
+      "pick": [],
+      "p": 0.8719934878801205
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-77",
+      "true": [
+        "INV-3315|INV-3316|INV-3317  open:"
+      ],
+      "pick": [
+        "INV-3315|INV-3316|INV-3317  open:"
+      ],
+      "p": 0.8715624307421616,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-136",
+      "true": [
+        "INV-3393  open:"
+      ],
+      "pick": [
+        "INV-3393  open:"
+      ],
+      "p": 0.988815519100773,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-212",
+      "true": [],
+      "pick": [],
+      "p": 0.9471118693260487
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-255",
+      "true": [
+        "INV-3539|INV-3540 bank_fee@=21.14,withholding_tax@INV-3539=3774.00,withholding_tax@INV-3540=6757.00 open:"
+      ],
+      "pick": [
+        "INV-3539|INV-3540 bank_fee@=21.14,withholding_tax@INV-3539=3774.00,withholding_tax@INV-3540=6757.00 open:"
+      ],
+      "p": 0.9298874821966896,
+      "tags": [
+        "rtgs",
+        "renamed_payer",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-71",
+      "true": [
+        "INV-3308 withholding_tax@INV-3308=4446.25 open:"
+      ],
+      "pick": [
+        "INV-3308 withholding_tax@INV-3308=4446.25 open:"
+      ],
+      "p": 0.9258993832965396,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-272",
+      "true": [
+        "INV-3561 withholding_tax@INV-3561=3557.40 open:"
+      ],
+      "pick": [
+        "INV-3561 withholding_tax@INV-3561=3557.40 open:"
+      ],
+      "p": 0.5507472442814056,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-284",
+      "true": [
+        "INV-3573|INV-3574  open:"
+      ],
+      "pick": [
+        "INV-3573|INV-3574  open:"
+      ],
+      "p": 0.8780036745505325,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-303",
+      "true": [
+        "INV-3597  open:INV-3597=125222.00"
+      ],
+      "pick": [
+        "INV-3597  open:INV-3597=125222.00"
+      ],
+      "p": 0.9845974772944328,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-293",
+      "true": [
+        "INV-3586 early_payment_discount@INV-3586=5462.45 open:"
+      ],
+      "pick": [
+        "INV-3586 early_payment_discount@INV-3586=5462.45 open:"
+      ],
+      "p": 0.9584739881342259,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-239",
+      "true": [
+        "INV-3517  open:"
+      ],
+      "pick": [
+        "INV-3517  open:"
+      ],
+      "p": 0.9964148130786185,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-32",
+      "true": [
+        "INV-3259 early_payment_discount@INV-3259=4331.72 open:"
+      ],
+      "pick": [
+        "INV-3259 early_payment_discount@INV-3259=4331.72 open:"
+      ],
+      "p": 0.9440594759578873,
+      "tags": [
+        "rtgs",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-173",
+      "true": [],
+      "pick": [],
+      "p": 0.9427458398798336
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-161",
+      "true": [
+        "INV-3426  open:"
+      ],
+      "pick": [
+        "INV-3426  open:"
+      ],
+      "p": 0.9964487993624384,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-145",
+      "true": [
+        "INV-3401|INV-3402|INV-3403 bank_fee@=47.28,withholding_tax@INV-3401=7780.00,withholding_tax@INV-3402=6381.02,withholding_tax@INV-3403=2853.44 open:"
+      ],
+      "pick": [
+        "INV-3401|INV-3402|INV-3403 bank_fee@=47.28,withholding_tax@INV-3401=7780.00,withholding_tax@INV-3402=6381.02,withholding_tax@INV-3403=2853.44 open:"
+      ],
+      "p": 0.594312437734423,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-209",
+      "true": [
+        "INV-3482  open:"
+      ],
+      "pick": [
+        "INV-3482  open:"
+      ],
+      "p": 0.974599830234196,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-157",
+      "true": [
+        "INV-3419  open:INV-3419=3628.50"
+      ],
+      "pick": [
+        "INV-3419  open:INV-3419=3628.50"
+      ],
+      "p": 0.9969166385264072,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-254",
+      "true": [
+        "INV-3537|INV-3538 bank_fee@=27.48,withholding_tax@INV-3537=3000.00,withholding_tax@INV-3538=1950.00 open:"
+      ],
+      "pick": [
+        "INV-3537|INV-3538 bank_fee@=27.48,withholding_tax@INV-3537=3000.00,withholding_tax@INV-3538=1950.00 open:"
+      ],
+      "p": 0.742662425905638,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-146",
+      "true": [
+        "INV-3404  open:"
+      ],
+      "pick": [
+        "INV-3404  open:"
+      ],
+      "p": 0.9401993644517557,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-81",
+      "true": [
+        "INV-3321|INV-3322|INV-3323  open:"
+      ],
+      "pick": [
+        "INV-3321|INV-3322|INV-3323  open:"
+      ],
+      "p": 0.9110365512188181,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-279",
+      "true": [
+        "INV-3567  open:"
+      ],
+      "pick": [
+        "INV-3567  open:"
+      ],
+      "p": 0.9982134697443023,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-124",
+      "true": [
+        "INV-3380 withholding_tax@INV-3380=11600.00 open:"
+      ],
+      "pick": [
+        "INV-3380 withholding_tax@INV-3380=11600.00 open:"
+      ],
+      "p": 0.9114643968455007,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-199",
+      "true": [
+        "INV-3473 bank_fee@=28.37 open:"
+      ],
+      "pick": [
+        "INV-3473 bank_fee@=28.37 open:"
+      ],
+      "p": 0.9726831126477977,
+      "tags": [
+        "clg",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-252",
+      "true": [],
+      "pick": [
+        "INV-3643  open:INV-3643=41953.02"
+      ],
+      "p": 0.8000759282780983
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-297",
+      "true": [],
+      "pick": [],
+      "p": 0.9012678908964297
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-196",
+      "true": [
+        "INV-3469  open:"
+      ],
+      "pick": [
+        "INV-3469  open:"
+      ],
+      "p": 0.9968997974775183,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-148",
+      "true": [
+        "INV-3406  open:"
+      ],
+      "pick": [
+        "INV-3406  open:"
+      ],
+      "p": 0.9800468626105929,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-78",
+      "true": [
+        "INV-3318 early_payment_discount@INV-3318=2112.20 open:"
+      ],
+      "pick": [
+        "INV-3318 early_payment_discount@INV-3318=2112.20 open:"
+      ],
+      "p": 0.9597252640775359,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-177",
+      "true": [
+        "INV-3446  open:INV-3446=28270.00"
+      ],
+      "pick": [
+        "INV-3446  open:INV-3446=28270.00"
+      ],
+      "p": 0.9836244413878966,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-61",
+      "true": [
+        "INV-3295  open:"
+      ],
+      "pick": [
+        "INV-3295  open:"
+      ],
+      "p": 0.9478630463443292,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-240",
+      "true": [
+        "INV-3518  open:"
+      ],
+      "pick": [
+        "INV-3518  open:"
+      ],
+      "p": 0.9965396016922058,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-210",
+      "true": [
+        "INV-3483  open:"
+      ],
+      "pick": [
+        "INV-3483  open:"
+      ],
+      "p": 0.8910239689318871,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-192",
+      "true": [
+        "INV-3465 withholding_tax@INV-3465=3555.06 open:"
+      ],
+      "pick": [
+        "INV-3465 withholding_tax@INV-3465=3555.06 open:"
+      ],
+      "p": 0.8982365946198898,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-118",
+      "true": [
+        "INV-3374  open:INV-3374=13790.07"
+      ],
+      "pick": [
+        "INV-3374  open:INV-3374=13790.07"
+      ],
+      "p": 0.9927996805682454,
+      "tags": [
+        "imps",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-295",
+      "true": [
+        "INV-3589  open:INV-3589=153070.00"
+      ],
+      "pick": [
+        "INV-3589  open:INV-3589=153070.00"
+      ],
+      "p": 0.983611125355828,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-320",
+      "true": [
+        "INV-3613  open:"
+      ],
+      "pick": [
+        "INV-3613  open:"
+      ],
+      "p": 0.9830862029813784,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-213",
+      "true": [
+        "INV-3485  open:"
+      ],
+      "pick": [
+        "INV-3485  open:"
+      ],
+      "p": 0.9976153023084823,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-298",
+      "true": [
+        "INV-3591 withholding_tax@INV-3591=13966.40 open:"
+      ],
+      "pick": [
+        "INV-3591 withholding_tax@INV-3591=13966.40 open:"
+      ],
+      "p": 0.9066325506947769,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-58",
+      "true": [
+        "INV-3292  open:"
+      ],
+      "pick": [
+        "INV-3292  open:"
+      ],
+      "p": 0.9902222283685189,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-53",
+      "true": [
+        "INV-3286|INV-3287 bank_fee@=44.06,withholding_tax@INV-3286=430.00,withholding_tax@INV-3287=1651.76 open:"
+      ],
+      "pick": [
+        "INV-3286|INV-3287 bank_fee@=44.06,withholding_tax@INV-3286=430.00,withholding_tax@INV-3287=1651.76 open:"
+      ],
+      "p": 0.7117079268278445,
+      "tags": [
+        "neft",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-66",
+      "true": [
+        "INV-3301|INV-3302|INV-3303  open:"
+      ],
+      "pick": [
+        "INV-3301|INV-3302|INV-3303  open:"
+      ],
+      "p": 0.778628494106214,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-96",
+      "true": [
+        "INV-3343|INV-3344  open:"
+      ],
+      "pick": [],
+      "p": 0.571528159666045,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-243",
+      "true": [
+        "INV-3522 fx_difference@=-2791.68 open:"
+      ],
+      "pick": [
+        "INV-3522 fx_difference@=-2791.68 open:"
+      ],
+      "p": 0.96197104208908,
+      "tags": [
+        "upi",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-288",
+      "true": [
+        "INV-3578 early_payment_discount@INV-3578=743.40 open:"
+      ],
+      "pick": [
+        "INV-3578 early_payment_discount@INV-3578=743.40 open:"
+      ],
+      "p": 0.7161135522851588,
+      "tags": [
+        "imps",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-128",
+      "true": [],
+      "pick": [],
+      "p": 0.3920399080653761
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-242",
+      "true": [
+        "INV-3521 early_payment_discount@INV-3521=9381.00 open:"
+      ],
+      "pick": [
+        "INV-3521 early_payment_discount@INV-3521=9381.00 open:"
+      ],
+      "p": 0.935325068232522,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:plain"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-299",
+      "true": [
+        "INV-3592 early_payment_discount@INV-3592=11158.08 open:"
+      ],
+      "pick": [
+        "INV-3592 early_payment_discount@INV-3592=11158.08 open:"
+      ],
+      "p": 0.9073169115009593,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-220",
+      "true": [
+        "INV-3496  open:"
+      ],
+      "pick": [
+        "INV-3496  open:"
+      ],
+      "p": 0.9931887653709112,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-54",
+      "true": [
+        "INV-3288  open:"
+      ],
+      "pick": [
+        "INV-3288  open:"
+      ],
+      "p": 0.997478189624964,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-29",
+      "true": [
+        "INV-3256  open:"
+      ],
+      "pick": [
+        "INV-3256  open:"
+      ],
+      "p": 0.994185815187774,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-23",
+      "true": [
+        "INV-3247  open:"
+      ],
+      "pick": [
+        "INV-3247  open:"
+      ],
+      "p": 0.9926481367194036,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-302",
+      "true": [
+        "INV-3594|INV-3595|INV-3596  open:"
+      ],
+      "pick": [
+        "INV-3594|INV-3595|INV-3596  open:"
+      ],
+      "p": 0.936427593430298,
+      "tags": [
+        "rtgs",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-257",
+      "true": [
+        "INV-3543  open:"
+      ],
+      "pick": [
+        "INV-3543  open:"
+      ],
+      "p": 0.9971294211731998,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-41",
+      "true": [
+        "INV-3269  open:"
+      ],
+      "pick": [
+        "INV-3269  open:"
+      ],
+      "p": 0.9958796327041304,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-105",
+      "true": [],
+      "pick": [],
+      "p": 0.7805250446644179
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-225",
+      "true": [
+        "INV-3501  open:"
+      ],
+      "pick": [
+        "INV-3501  open:"
+      ],
+      "p": 0.9760144067380957,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-300",
+      "true": [
+        "INV-3593  open:INV-3593=134388.50"
+      ],
+      "pick": [],
+      "p": 0.7903487024566527,
+      "tags": [
+        "upi",
+        "terms_in_notes",
+        "note:net_notation"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-50",
+      "true": [
+        "INV-3281|INV-3282 bank_fee@=13.81,withholding_tax@INV-3281=2212.87,withholding_tax@INV-3282=1770.00 open:"
+      ],
+      "pick": [
+        "INV-3281|INV-3282 bank_fee@=13.81,withholding_tax@INV-3281=2212.87,withholding_tax@INV-3282=1770.00 open:"
+      ],
+      "p": 0.9526448796971162,
+      "tags": [
+        "trf"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-187",
+      "true": [
+        "INV-3460 early_payment_discount@INV-3460=201.60 open:"
+      ],
+      "pick": [
+        "INV-3460 early_payment_discount@INV-3460=201.60 open:"
+      ],
+      "p": 0.6630287666431426,
+      "tags": [
+        "imps",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-129",
+      "true": [],
+      "pick": [],
+      "p": 0.8527505050927173
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-219",
+      "true": [
+        "INV-3495 bank_fee@=4.72 open:"
+      ],
+      "pick": [
+        "INV-3495 bank_fee@=4.72 open:"
+      ],
+      "p": 0.9855372805607797,
+      "tags": [
+        "trf",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-104",
+      "true": [
+        "INV-3357  open:INV-3357=1404.20"
+      ],
+      "pick": [
+        "INV-3357  open:INV-3357=1404.20"
+      ],
+      "p": 0.7976754622847633,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-171",
+      "true": [
+        "INV-3439  open:"
+      ],
+      "pick": [
+        "INV-3439  open:"
+      ],
+      "p": 0.9928324193581105,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-123",
+      "true": [
+        "INV-3379  open:"
+      ],
+      "pick": [
+        "INV-3379  open:"
+      ],
+      "p": 0.9969376587278912,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-109",
+      "true": [
+        "INV-3362  open:INV-3362=31482.00"
+      ],
+      "pick": [
+        "INV-3362  open:INV-3362=31482.00"
+      ],
+      "p": 0.9857530924116089,
+      "tags": [
+        "imps",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-156",
+      "true": [
+        "INV-3418 early_payment_discount@INV-3418=8779.20 open:"
+      ],
+      "pick": [
+        "INV-3418 early_payment_discount@INV-3418=8779.20 open:"
+      ],
+      "p": 0.9640356772016296,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-40",
+      "true": [
+        "INV-3268  open:INV-3268=100958.80"
+      ],
+      "pick": [],
+      "p": 0.43012752287457956,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-149",
+      "true": [
+        "INV-3407|INV-3408|INV-3409  open:"
+      ],
+      "pick": [
+        "INV-3407|INV-3408|INV-3409  open:"
+      ],
+      "p": 0.9008531457639936,
+      "tags": [
+        "clg",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-169",
+      "true": [
+        "INV-3437 withholding_tax@INV-3437=3907.00 open:"
+      ],
+      "pick": [
+        "INV-3437 withholding_tax@INV-3437=3907.00 open:"
+      ],
+      "p": 0.9421985439183186,
+      "tags": [
+        "upi"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-143",
+      "true": [
+        "INV-3399  open:"
+      ],
+      "pick": [
+        "INV-3399  open:"
+      ],
+      "p": 0.9886569797491638,
+      "tags": [
+        "rtgs",
+        "renamed_payer"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-102",
+      "true": [
+        "INV-3353|INV-3354|INV-3355  open:"
+      ],
+      "pick": [],
+      "p": 0.7918975900269254,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-83",
+      "true": [
+        "INV-3325|INV-3326 bank_fee@=44.66,withholding_tax@INV-3325=13738.50,withholding_tax@INV-3326=5355.30 open:"
+      ],
+      "pick": [
+        "INV-3325|INV-3326 bank_fee@=44.66,withholding_tax@INV-3325=13738.50,withholding_tax@INV-3326=5355.30 open:"
+      ],
+      "p": 0.6189232562075958,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-24",
+      "true": [
+        "INV-3248  open:"
+      ],
+      "pick": [
+        "INV-3248  open:"
+      ],
+      "p": 0.9983471428406024,
+      "tags": [
+        "rtgs"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-260",
+      "true": [
+        "INV-3546 withholding_tax@INV-3546=3560.00 open:"
+      ],
+      "pick": [
+        "INV-3546 withholding_tax@INV-3546=3560.00 open:"
+      ],
+      "p": 0.982062991459084,
+      "tags": [
+        "rtgs",
+        "terms_in_notes",
+        "note:tds"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-246",
+      "true": [
+        "INV-3525  open:"
+      ],
+      "pick": [
+        "INV-3525  open:"
+      ],
+      "p": 0.9323257310132159,
+      "tags": [
+        "imps"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-251",
+      "true": [
+        "INV-3533|INV-3534|INV-3535  open:"
+      ],
+      "pick": [
+        "INV-3459|INV-3534|INV-3535 fx_difference@=3068.00 open:"
+      ],
+      "p": 0.4585363807694015,
+      "tags": [
+        "clg"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-281",
+      "true": [
+        "INV-3569  open:INV-3569=156477.20"
+      ],
+      "pick": [
+        "INV-3569  open:INV-3569=156477.20"
+      ],
+      "p": 0.9518921427104244,
+      "tags": [
+        "neft"
+      ]
+    },
+    {
+      "case": "settlement-test-0-2",
+      "id": "PAY-99",
+      "true": [
+        "INV-3349 early_payment_discount@INV-3349=3483.36 open:"
+      ],
+      "pick": [
+        "INV-3349 early_payment_discount@INV-3349=3483.36 open:"
+      ],
+      "p": 0.9209673370134971,
+      "tags": [
+        "trf",
+        "terms_in_notes",
+        "note:wht"
+      ]
+    }
+  ]
+}

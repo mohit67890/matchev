@@ -1,0 +1,58 @@
+{
+  "config": {
+    "dataset": "deepmatcher-dirty-walmart-amazon",
+    "source": {
+      "url": "http://pages.cs.wisc.edu/~anhai/data1/deepmatcher_data/Dirty/Walmart-Amazon/dirty_walmart_amazon_exp_data.zip",
+      "sha256": "a5b79f3bb7d1593e79070792f2bb003b656f7bd670477023bb9eae8e901a6eb5",
+      "licence": "none stated by the authors; evaluation only, downloaded from the authors' server, not redistributed",
+      "attribution": "Mudgal et al.: Deep Learning for Entity Matching: A Design Space Exploration. SIGMOD 2018. https://github.com/anhaidgroup/deepmatcher/blob/master/Datasets.md",
+      "training_admitted": false,
+      "truth_note": "labelled pairs only: positives from train+valid+test; unlabelled pairs are assumed non-matches"
+    },
+    "baseline": "rules",
+    "blocking_k": 30,
+    "embed": null,
+    "commit": "0d82f3e-dirty",
+    "records": 24628
+  },
+  "metrics": {
+    "groups_truth": 846,
+    "groups_predicted": 1,
+    "precision": 1.0,
+    "recall": 0.0012,
+    "f1": 0.0024,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.9,
+      "share_of_truth_groups": 0.0012
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.1,
+    "per_family": {
+      "deepmatcher-dirty-walmart-amazon": {
+        "correct": 1,
+        "total": 846,
+        "accuracy": 0.0012
+      },
+      "deepmatcher-dirty-walmart-amazon-unmatched": {
+        "correct": 22820,
+        "total": 22820,
+        "accuracy": 1.0
+      }
+    },
+    "blocking_recall": 1.0,
+    "candidates_per_record": 61.1,
+    "violations": 0,
+    "seconds_per_1k_records": 0.2567,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0,
+    "pairwise_test": {
+      "pairs": 2049,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "violation_examples": []
+}

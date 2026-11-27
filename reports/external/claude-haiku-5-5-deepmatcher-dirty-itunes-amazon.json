@@ -1,0 +1,2597 @@
+{
+ "config": {
+  "chooser": "claude-haiku-5-5",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "eval_set": "deepmatcher-dirty-itunes-amazon",
+  "file": "data/fast/eval.jsonl.gz",
+  "questions": 300,
+  "usd_so_far": 0.9203
+ },
+ "metrics": {
+  "questions": 300,
+  "with_match": 6,
+  "shortlist_recall": 0.8333,
+  "accuracy": 0.2633,
+  "accuracy_with_match": 0.6667,
+  "accuracy_no_match": 0.2551,
+  "auto_accept_at_99_precision": {
+   "threshold": null,
+   "share_of_matched_records": 0.0
+  },
+  "at_fixed_p": {
+   "0.95": {
+    "coverage": 13.1667,
+    "precision": 0.0253
+   },
+   "0.99": {
+    "coverage": 0.0,
+    "precision": null
+   }
+  },
+  "ece": 0.5293,
+  "unreadable_or_failed": 0
+ },
+ "questions": [
+  {
+   "id": "L-e",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-k",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bguw"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-r",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-kkz"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-s",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bejx"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-bz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cdal"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-cq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-cs",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-lgm"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-cv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-copj"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-fu",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cfji"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-gi",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bbjj"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-hf",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cvfr"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-hk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bpvw"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ho",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bukg"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-jf",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-wpt"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-jy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bmfo"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ks",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-zbf"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-lr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cpkr"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ly",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bmdb"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-nk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cjub"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-pr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-rw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-sg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bqbn"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-sh",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ddon"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-so",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-frc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-sv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-chct"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-vq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-xc",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ckqt"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-xd",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-ya",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-csga"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-ze",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cfji"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-bag",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-brep"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-baj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-fop"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-bbi",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cvpz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bbm",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-bbt",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-booh"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-bcg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-chxn"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-bdc",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [
+    "R-bnxz"
+   ],
+   "pick": [
+    "R-bnxz"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-bfi",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cugo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bft",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-csik"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bhv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cirj"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-bhy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bofn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bif",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-big",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bpbo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bih",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cyuk"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-bjc",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ooj"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bkd",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-yjc"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-bkj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-bkv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cycg"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-bky",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-bli",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cwxi"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-bmm",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bhnw"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-bmz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-broz"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-bns",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-lgm"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-bnt",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-xfq"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-bpq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cnpz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bqc",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-bql",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cpwp"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-bqn",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-lgm"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-bqr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-brq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cozt"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-bte",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bguw"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-btf",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cirj"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-buv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-sqo"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-buz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-bve",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-bvv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ddsb"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-byj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dejr"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-bzt",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-csbf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cav",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bqcy"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cdu",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-yd"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-cfm",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-muo"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-cfy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ngx"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-cgv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-kqo"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-chd",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-svm"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-ckt",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-cmx",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-boqo"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-cob",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-btdq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cor",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-daym"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-cpm",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bpbo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ctg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-rew"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-ctk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-nyt"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ctq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bidb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ctt",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-ctu",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-beal"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-cuz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-blnq"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-cvb",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ciau"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-cwl",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-cwn",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bvef"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-cwr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cpjq"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cxk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ctmh"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-cxy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cjvh"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-cyg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cccy"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-czn",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bwex"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-dbg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-csxj"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-dbw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-csik"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-dcl",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bbbh"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-dcv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-dfk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-dgb",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cpkw"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-dhj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dbpv"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-dhr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-brep"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-did",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cilc"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-djj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dcsl"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-djy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-dkb",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bxir"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-dku",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bnoc"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-dly",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-dmm",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cuyf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dnn",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ybg"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-dor",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cwxi"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-dot",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-danj"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-dox",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-dpq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-dqh",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bbzi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dqx",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-dqz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-jwu"
+   ],
+   "p": 0.72
+  },
+  {
+   "id": "L-drg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ddvq"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-drm",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-copz"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-dsg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-dsk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dcqx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dsl",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dqg"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-dtx",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-dux",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-dvf",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "L-dxw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-daml"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dyu",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-crvs"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-dzt",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bkys"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ebb",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dbyg"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ebf",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-xfq"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-ecd",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bxjn"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-eck",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-edi",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-qeq"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-eee",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-eff",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-nqq"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-efg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cpyd"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-efn",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-ega",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cags"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ehq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cjjx"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-eio",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-xem"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-eiw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bfrg"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-eiy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-ejv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-eki",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-btib"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-elq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cosh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-elv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-epe",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-epx",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-byso"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-epy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-kwq"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-eqy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-xlb"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-erj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-erk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cjfb"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-esf",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-gut"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-esj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-esl",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-etg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-eti",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-tjm"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-evr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-wke"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-ewg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bsgs"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-exh",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ff"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-exp",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-exs",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bgwi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ezr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-xfq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fbr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bkpj"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-fbu",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-kvs"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-fcx",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-czjg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fdx",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-conl"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ffd",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-lgm"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-ffj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-brsp"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fge",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ckke"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-fgq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cfkj"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-fin",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-fji",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cvjz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fkc",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ulb"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-fkh",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cijx"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-fmm",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-fnc",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ctyc"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-fnt",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cedb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-for",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ugd"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fpb",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-kpm"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-fpw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cxge"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-fqr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-csik"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-frg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-wrr"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-fro",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-frr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [
+    "R-csik"
+   ],
+   "pick": [
+    "R-csik"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-fsd",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-fsi",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.92
+  },
+  {
+   "id": "L-fsw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-blte"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fti",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dqg"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ftk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-ftu",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-gwc"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-fwa",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-fwi",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bjid"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-fxs",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dbyq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fyz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-fzb",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-vul"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fzc",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-uyn"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-gag",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-gbq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cznw"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-gcq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-begu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-gcz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-crfg"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-gda",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-gdk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cxqe"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-gek",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ctmh"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-ghw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bbbh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-giu",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-uhf"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-gnb",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-csik"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-gob",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bfrg"
+   ],
+   "p": 0.2
+  },
+  {
+   "id": "L-goe",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bxqh"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-gpq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bybm"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-gpr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-gqa",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cpzo"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-gqo",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ckrh"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-gqx",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-gqy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-chqf"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "L-gro",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cpyd"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-gsi",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [
+    "R-cedb"
+   ],
+   "pick": [
+    "R-cedb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-gsn",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-sis"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-gyh",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-gyk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-btib"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-gyw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-caea"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-haa",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ckke"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-hbk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-hcm",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cdzs"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-hcw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-heb",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dbsb"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-hfe",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-xzg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-hfu",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-hfw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-vel"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-hht",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-hij",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-blhy"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-hio",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cgvt"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-hiv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-hjn",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.92
+  },
+  {
+   "id": "L-hld",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-clft"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-hlz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-wwk"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-hny",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bucs"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-hor",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-deac"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-hsf",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-qeq"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-hsv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-hup",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bepc"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-hvj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ieu"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-hxe",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-xuh"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-hzk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bjbx"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-ibt",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-csik"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-idh",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-idj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-conr"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-iff",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-ige",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bstk"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-igp",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cnag"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-ihn",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-sdz"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-iiq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-kvu"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-iiy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-iji",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-ijo",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cuhi"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-iko",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-daid"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ilk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dcgu"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ilq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-ilz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "L-imb",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "L-imp",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-csik"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-imz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bfce"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-inv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cemx"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-iom",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-ipe",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-vmn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ipg",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-ipk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bhhu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-irn",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cxxv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-isd",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-hya"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-isy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-itl",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bcce"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-itr",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bics"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-iuq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-izv",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-yff"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-jcq",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-byvk"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-jcw",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-jfo",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-boud"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-jjo",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [
+    "R-cnxk"
+   ],
+   "pick": [
+    "R-cnxk"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-jjp",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cflk"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-jln",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cosc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-jnl",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cyuk"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-jny",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-caed"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-jnz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-xfq"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-joj",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-fvr"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-jox",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-byvc"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-jqx",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [
+    "R-xsw"
+   ],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-jrk",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-ctoo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-jsh",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-gut"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-jst",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-dauy"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-jvf",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cwn"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-jyy",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bpbo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-jza",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-kbp"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-jzz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cgoc"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-kak",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cfji"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-kas",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [
+    "R-blbw"
+   ],
+   "pick": [
+    "R-clzs"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-kaz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-kcf",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-bhnm"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-kct",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-kdz",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-kex",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cux"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-kfd",
+   "case": "deepmatcher-dirty-itunes-amazon",
+   "true": [],
+   "pick": [
+    "R-cwyc"
+   ],
+   "p": 0.97
+  }
+ ]
+}

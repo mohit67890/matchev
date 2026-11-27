@@ -1,0 +1,52 @@
+{
+  "config": {
+    "dataset": "leipzig-dblp-scholar",
+    "source": {
+      "url": "https://dbs.uni-leipzig.de/files/datasets/DBLP-Scholar.zip",
+      "sha256": "80b9ddbe89d6b78ab583f801e86a8c451e94dbf1a57ba88dfbd180245cff138b",
+      "licence": "CC-BY-4.0, as stated by the Leipzig database group (Prof. Erhard Rahm), January 2019",
+      "attribution": "K\u00f6pcke, Thor, Rahm: Evaluation of entity resolution approaches on real-world match problems. PVLDB 3(1), 2010. https://dbs.uni-leipzig.de/research/projects/benchmark-datasets-for-entity-resolution",
+      "training_admitted": false,
+      "truth_note": "complete mapping between the two tables"
+    },
+    "baseline": "rules",
+    "blocking_k": 30,
+    "embed": null,
+    "commit": "0d82f3e-dirty",
+    "records": 66879
+  },
+  "metrics": {
+    "groups_truth": 2351,
+    "groups_predicted": 2221,
+    "precision": 0.4493,
+    "recall": 0.4245,
+    "f1": 0.4366,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_truth_groups": 0.0
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.4507,
+    "per_family": {
+      "leipzig-dblp-scholar": {
+        "correct": 998,
+        "total": 2351,
+        "accuracy": 0.4245
+      },
+      "leipzig-dblp-scholar-unmatched": {
+        "correct": 59157,
+        "total": 59253,
+        "accuracy": 0.9984
+      }
+    },
+    "blocking_recall": 0.9945,
+    "candidates_per_record": 47.5,
+    "violations": 0,
+    "seconds_per_1k_records": 0.2765,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0
+  },
+  "violation_examples": []
+}

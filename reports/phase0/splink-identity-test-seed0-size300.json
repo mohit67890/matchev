@@ -1,0 +1,89 @@
+{
+  "config": {
+    "kind": "identity",
+    "split": "test",
+    "cases": 3,
+    "seed": 0,
+    "baseline": "splink",
+    "blocking_k": 30,
+    "embed": null,
+    "size": 300,
+    "generator": "gen-0.2.0",
+    "heldout_families": [
+      "abbrev",
+      "early_discount",
+      "parent_payer",
+      "sibling"
+    ],
+    "commit": "5d61745",
+    "records": 2250
+  },
+  "metrics": {
+    "groups_truth": 677,
+    "groups_predicted": 517,
+    "precision": 0.9149,
+    "recall": 0.6987,
+    "f1": 0.7923,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.5267914891518798,
+      "share_of_truth_groups": 0.5273
+    },
+    "explanation_accuracy": 1.0,
+    "explanation_type_accuracy": 1.0,
+    "explanation_groups": 473,
+    "ece": 0.2363,
+    "per_family": {
+      "abbrev": {
+        "correct": 101,
+        "total": 120,
+        "accuracy": 0.8417
+      },
+      "case_punct": {
+        "correct": 86,
+        "total": 116,
+        "accuracy": 0.7414
+      },
+      "distinct": {
+        "correct": 449,
+        "total": 450,
+        "accuracy": 0.9978
+      },
+      "missing_tax_id": {
+        "correct": 76,
+        "total": 119,
+        "accuracy": 0.6387
+      },
+      "moved": {
+        "correct": 12,
+        "total": 94,
+        "accuracy": 0.1277
+      },
+      "shared_surname": {
+        "correct": 109,
+        "total": 109,
+        "accuracy": 1.0
+      },
+      "sibling": {
+        "correct": 72,
+        "total": 114,
+        "accuracy": 0.6316
+      },
+      "suffix": {
+        "correct": 95,
+        "total": 111,
+        "accuracy": 0.8559
+      },
+      "typo": {
+        "correct": 103,
+        "total": 117,
+        "accuracy": 0.8803
+      }
+    },
+    "blocking_recall": 1.0,
+    "candidates_per_record": 45.5,
+    "violations": 0,
+    "seconds_per_1k_records": 4.6918,
+    "cost_usd": 0.0
+  },
+  "violation_examples": []
+}

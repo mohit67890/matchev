@@ -1,0 +1,58 @@
+{
+  "config": {
+    "dataset": "deepmatcher-fodors-zagat",
+    "source": {
+      "url": "http://pages.cs.wisc.edu/~anhai/data1/deepmatcher_data/Structured/Fodors-Zagats/fodors_zagat_exp_data.zip",
+      "sha256": "36b02498f4333d9fd7728d414d246df94c3976ed2f858794088f928a47a2e991",
+      "licence": "none stated by the authors; evaluation only, downloaded from the authors' server, not redistributed",
+      "attribution": "Mudgal et al.: Deep Learning for Entity Matching: A Design Space Exploration. SIGMOD 2018. https://github.com/anhaidgroup/deepmatcher/blob/master/Datasets.md",
+      "training_admitted": false,
+      "truth_note": "labelled pairs only: positives from train+valid+test; unlabelled pairs are assumed non-matches"
+    },
+    "baseline": "splink",
+    "blocking_k": 30,
+    "embed": null,
+    "commit": "0d82f3e-dirty",
+    "records": 864
+  },
+  "metrics": {
+    "groups_truth": 110,
+    "groups_predicted": 205,
+    "precision": 0.5366,
+    "recall": 1.0,
+    "f1": 0.6984,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.9897476525826147,
+      "share_of_truth_groups": 0.9091
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.3411,
+    "per_family": {
+      "deepmatcher-fodors-zagat": {
+        "correct": 110,
+        "total": 110,
+        "accuracy": 1.0
+      },
+      "deepmatcher-fodors-zagat-unmatched": {
+        "correct": 454,
+        "total": 644,
+        "accuracy": 0.705
+      }
+    },
+    "blocking_recall": 1.0,
+    "candidates_per_record": 30.0,
+    "violations": 0,
+    "seconds_per_1k_records": 5.3164,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0,
+    "pairwise_test": {
+      "pairs": 189,
+      "precision": 0.7857,
+      "recall": 1.0,
+      "f1": 0.88
+    }
+  },
+  "violation_examples": []
+}

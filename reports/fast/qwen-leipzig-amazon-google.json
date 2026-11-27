@@ -1,0 +1,39 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "leipzig-amazon-google",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "commit": "71a1f5b",
+    "model": {
+      "repo": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "licence": "Apache-2.0"
+    },
+    "rotations": 4,
+    "tokens_per_question": 8042
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 244,
+    "shortlist_recall": 0.9959,
+    "accuracy": 0.4767,
+    "accuracy_with_match": 0.5861,
+    "accuracy_no_match": 0.0,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.8525655622980085,
+      "share_of_matched_records": 0.0082
+    },
+    "ece": 0.1427,
+    "seconds_per_question": 2.116
+  }
+}

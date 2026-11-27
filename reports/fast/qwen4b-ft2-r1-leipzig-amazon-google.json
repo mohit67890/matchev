@@ -1,0 +1,2940 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "leipzig-amazon-google",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "77fd3d7-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "torch",
+    "adapter": "/workspace/out/train/best",
+    "temperature": 1.3133,
+    "rotations": 1,
+    "tokens_per_question": 1953
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 244,
+    "shortlist_recall": 0.9959,
+    "accuracy": 0.39,
+    "accuracy_with_match": 0.3607,
+    "accuracy_no_match": 0.5179,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.8729650425772477,
+      "share_of_matched_records": 0.0082
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.0,
+        "precision": null
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.2525,
+    "seconds_per_question": 0.16
+  },
+  "questions": [
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-b",
+      "true": [
+        "R-bmg"
+      ],
+      "pick": [],
+      "p": 0.8617504722677761
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-c",
+      "true": [
+        "R-cuh"
+      ],
+      "pick": [],
+      "p": 0.3814728216962797
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-e",
+      "true": [],
+      "pick": [
+        "R-k"
+      ],
+      "p": 0.5264456978056439
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-m",
+      "true": [
+        "R-dgp"
+      ],
+      "pick": [],
+      "p": 0.7524688273436522
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-p",
+      "true": [
+        "R-cuv"
+      ],
+      "pick": [],
+      "p": 0.4809879731725167
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-r",
+      "true": [
+        "R-bdp"
+      ],
+      "pick": [],
+      "p": 0.47308203106379204
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-s",
+      "true": [
+        "R-dfl"
+      ],
+      "pick": [],
+      "p": 0.9278065932459393
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bf",
+      "true": [
+        "R-dtf"
+      ],
+      "pick": [],
+      "p": 0.5540529555033463
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bh",
+      "true": [
+        "R-cll"
+      ],
+      "pick": [],
+      "p": 0.6337413492215329
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bl",
+      "true": [
+        "R-cdc"
+      ],
+      "pick": [],
+      "p": 0.5078432672363375
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bp",
+      "true": [],
+      "pick": [
+        "R-efz"
+      ],
+      "p": 0.6524222741316459
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bu",
+      "true": [],
+      "pick": [],
+      "p": 0.5186844345869609
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bw",
+      "true": [
+        "R-bvb"
+      ],
+      "pick": [
+        "R-crk"
+      ],
+      "p": 0.43771167330987926
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bx",
+      "true": [],
+      "pick": [],
+      "p": 0.5472457483759918
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bz",
+      "true": [],
+      "pick": [
+        "R-btp"
+      ],
+      "p": 0.8440349019186784
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ch",
+      "true": [
+        "R-sl"
+      ],
+      "pick": [],
+      "p": 0.7036884282959639
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-cm",
+      "true": [
+        "R-bo"
+      ],
+      "pick": [],
+      "p": 0.5705977957584107
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-cr",
+      "true": [
+        "R-bmm"
+      ],
+      "pick": [],
+      "p": 0.7481132608387249
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-cx",
+      "true": [
+        "R-cm"
+      ],
+      "pick": [],
+      "p": 0.5000677769791333
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-cz",
+      "true": [
+        "R-kz"
+      ],
+      "pick": [
+        "R-kz"
+      ],
+      "p": 0.9079790963013249
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-dh",
+      "true": [
+        "R-btb"
+      ],
+      "pick": [
+        "R-btb"
+      ],
+      "p": 0.8729650425772477
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-dj",
+      "true": [
+        "R-dsd"
+      ],
+      "pick": [
+        "R-dsd"
+      ],
+      "p": 0.7010304153465432
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-dn",
+      "true": [
+        "R-mo"
+      ],
+      "pick": [],
+      "p": 0.8770541371744546
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-dx",
+      "true": [
+        "R-bpj"
+      ],
+      "pick": [
+        "R-bpj"
+      ],
+      "p": 0.33545092456636083
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-em",
+      "true": [
+        "R-br",
+        "R-esq"
+      ],
+      "pick": [],
+      "p": 0.900274703879261
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-eo",
+      "true": [],
+      "pick": [
+        "R-ie"
+      ],
+      "p": 0.49445989061294116
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-eq",
+      "true": [
+        "R-pj"
+      ],
+      "pick": [
+        "R-pj"
+      ],
+      "p": 0.7135226848552334
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-es",
+      "true": [
+        "R-bvc",
+        "R-qz"
+      ],
+      "pick": [],
+      "p": 0.7938344601444286
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ew",
+      "true": [
+        "R-brd"
+      ],
+      "pick": [],
+      "p": 0.4926040433175899
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-fk",
+      "true": [
+        "R-bux"
+      ],
+      "pick": [
+        "R-bux"
+      ],
+      "p": 0.4996195629712943
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-fm",
+      "true": [
+        "R-no"
+      ],
+      "pick": [
+        "R-no"
+      ],
+      "p": 0.7168558303974515
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-fu",
+      "true": [
+        "R-btq",
+        "R-dxl",
+        "R-ens"
+      ],
+      "pick": [],
+      "p": 0.8387256602292165
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-fx",
+      "true": [
+        "R-dfy"
+      ],
+      "pick": [],
+      "p": 0.5803987501326595
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ga",
+      "true": [
+        "R-ddp"
+      ],
+      "pick": [
+        "R-ddp"
+      ],
+      "p": 0.7141759710438362
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-gh",
+      "true": [
+        "R-cla"
+      ],
+      "pick": [
+        "R-cla"
+      ],
+      "p": 0.706161475417805
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-gm",
+      "true": [
+        "R-bzj"
+      ],
+      "pick": [],
+      "p": 0.33593875444524707
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-go",
+      "true": [
+        "R-ejd"
+      ],
+      "pick": [],
+      "p": 0.43264159503523264
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-gp",
+      "true": [
+        "R-cze"
+      ],
+      "pick": [],
+      "p": 0.6710077531230598
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-gv",
+      "true": [],
+      "pick": [
+        "R-dwi"
+      ],
+      "p": 0.49756316014985497
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-gw",
+      "true": [
+        "R-eey"
+      ],
+      "pick": [],
+      "p": 0.5906027113330523
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-gy",
+      "true": [
+        "R-dtz"
+      ],
+      "pick": [
+        "R-dtz"
+      ],
+      "p": 0.5177917643131695
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-hb",
+      "true": [
+        "R-brh"
+      ],
+      "pick": [],
+      "p": 0.711949358950023
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-hf",
+      "true": [
+        "R-bop",
+        "R-eub"
+      ],
+      "pick": [],
+      "p": 0.4875315809072615
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-hh",
+      "true": [
+        "R-cjv"
+      ],
+      "pick": [],
+      "p": 0.7914916568939542
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-hq",
+      "true": [
+        "R-dq"
+      ],
+      "pick": [
+        "R-dq"
+      ],
+      "p": 0.5301842388023028
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-hv",
+      "true": [
+        "R-deo"
+      ],
+      "pick": [
+        "R-elx"
+      ],
+      "p": 0.3804057968000681
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-hy",
+      "true": [
+        "R-dxt"
+      ],
+      "pick": [],
+      "p": 0.8981075668598585
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-il",
+      "true": [
+        "R-ji"
+      ],
+      "pick": [
+        "R-ji"
+      ],
+      "p": 0.5387901724223422
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-im",
+      "true": [
+        "R-dgt"
+      ],
+      "pick": [],
+      "p": 0.9631679678188134
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-io",
+      "true": [
+        "R-bim"
+      ],
+      "pick": [],
+      "p": 0.7477693552563844
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-iu",
+      "true": [],
+      "pick": [],
+      "p": 0.6168173056916855
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ja",
+      "true": [
+        "R-cuw"
+      ],
+      "pick": [],
+      "p": 0.707268481971023
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-jc",
+      "true": [
+        "R-cer"
+      ],
+      "pick": [
+        "R-cer"
+      ],
+      "p": 0.7642473563629066
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-je",
+      "true": [
+        "R-cpm"
+      ],
+      "pick": [],
+      "p": 0.48620876406089003
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-jf",
+      "true": [
+        "R-zy"
+      ],
+      "pick": [
+        "R-zy"
+      ],
+      "p": 0.48809565473209865
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-jg",
+      "true": [],
+      "pick": [
+        "R-tx"
+      ],
+      "p": 0.6529552943804423
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ji",
+      "true": [],
+      "pick": [],
+      "p": 0.7531297946117653
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-jk",
+      "true": [
+        "R-df"
+      ],
+      "pick": [],
+      "p": 0.5061717739197449
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-jq",
+      "true": [
+        "R-dls"
+      ],
+      "pick": [
+        "R-esg"
+      ],
+      "p": 0.5044660100185754
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-jt",
+      "true": [
+        "R-lb"
+      ],
+      "pick": [
+        "R-lb"
+      ],
+      "p": 0.5311622555334101
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-jy",
+      "true": [
+        "R-fk"
+      ],
+      "pick": [],
+      "p": 0.546629716292862
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-kk",
+      "true": [
+        "R-cfv"
+      ],
+      "pick": [
+        "R-cfv"
+      ],
+      "p": 0.8401852499369371
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-kn",
+      "true": [],
+      "pick": [],
+      "p": 0.9421964211739182
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-kp",
+      "true": [
+        "R-bws"
+      ],
+      "pick": [],
+      "p": 0.6686476314021929
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-kq",
+      "true": [],
+      "pick": [
+        "R-ekr"
+      ],
+      "p": 0.8269199257834278
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-kr",
+      "true": [
+        "R-efr"
+      ],
+      "pick": [],
+      "p": 0.7081808439052603
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-kx",
+      "true": [
+        "R-cvs"
+      ],
+      "pick": [],
+      "p": 0.679399610462561
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-lh",
+      "true": [
+        "R-dfu"
+      ],
+      "pick": [
+        "R-dpi"
+      ],
+      "p": 0.4284788664194741
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-lk",
+      "true": [
+        "R-dtg"
+      ],
+      "pick": [],
+      "p": 0.6291049207788226
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ls",
+      "true": [
+        "R-bjk"
+      ],
+      "pick": [],
+      "p": 0.6544558605547262
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-lt",
+      "true": [
+        "R-byw"
+      ],
+      "pick": [
+        "R-byw"
+      ],
+      "p": 0.6608848861730412
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-lu",
+      "true": [],
+      "pick": [
+        "R-cly"
+      ],
+      "p": 0.8276496245690933
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ly",
+      "true": [],
+      "pick": [],
+      "p": 0.7179673533152211
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-lz",
+      "true": [
+        "R-emm"
+      ],
+      "pick": [],
+      "p": 0.5734162903715487
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-mf",
+      "true": [
+        "R-wh"
+      ],
+      "pick": [],
+      "p": 0.6847936989251854
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ml",
+      "true": [],
+      "pick": [
+        "R-eeq"
+      ],
+      "p": 0.6631712379375266
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-mp",
+      "true": [
+        "R-drp",
+        "R-emo"
+      ],
+      "pick": [
+        "R-emo"
+      ],
+      "p": 0.8029878043759748
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-my",
+      "true": [
+        "R-ecm"
+      ],
+      "pick": [],
+      "p": 0.7371125979671059
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-nf",
+      "true": [
+        "R-ejl"
+      ],
+      "pick": [
+        "R-ejl"
+      ],
+      "p": 0.8375343159781058
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ny",
+      "true": [],
+      "pick": [],
+      "p": 0.785514090112449
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-od",
+      "true": [
+        "R-ert"
+      ],
+      "pick": [],
+      "p": 0.5853283124836408
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-oj",
+      "true": [
+        "R-wq"
+      ],
+      "pick": [
+        "R-cqr"
+      ],
+      "p": 0.5031932053111604
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-om",
+      "true": [
+        "R-chw"
+      ],
+      "pick": [
+        "R-chw"
+      ],
+      "p": 0.5273835271554108
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-os",
+      "true": [
+        "R-dqf"
+      ],
+      "pick": [],
+      "p": 0.6680990519832235
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ou",
+      "true": [
+        "R-bcn"
+      ],
+      "pick": [],
+      "p": 0.5705809420216654
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-pr",
+      "true": [
+        "R-cci"
+      ],
+      "pick": [],
+      "p": 0.7464620253835916
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-qf",
+      "true": [
+        "R-nj"
+      ],
+      "pick": [
+        "R-nj"
+      ],
+      "p": 0.519872196683412
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-qn",
+      "true": [
+        "R-bcs"
+      ],
+      "pick": [],
+      "p": 0.6688592912205718
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-qr",
+      "true": [],
+      "pick": [
+        "R-cdv"
+      ],
+      "p": 0.6114633439770049
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-qw",
+      "true": [
+        "R-dsh"
+      ],
+      "pick": [],
+      "p": 0.8113228790628791
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-rv",
+      "true": [
+        "R-rd"
+      ],
+      "pick": [],
+      "p": 0.8481780016067931
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-rw",
+      "true": [
+        "R-epn"
+      ],
+      "pick": [],
+      "p": 0.8268164163439834
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-rx",
+      "true": [
+        "R-eri"
+      ],
+      "pick": [],
+      "p": 0.8752480559939914
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ry",
+      "true": [
+        "R-bmf"
+      ],
+      "pick": [],
+      "p": 0.6587995220482635
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-sd",
+      "true": [
+        "R-dpc"
+      ],
+      "pick": [],
+      "p": 0.4874458051542176
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-sg",
+      "true": [
+        "R-cq"
+      ],
+      "pick": [],
+      "p": 0.5895513122184168
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-sp",
+      "true": [
+        "R-ctb",
+        "R-etc"
+      ],
+      "pick": [
+        "R-etc"
+      ],
+      "p": 0.46294280632941254
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-sq",
+      "true": [
+        "R-blw",
+        "R-dsw"
+      ],
+      "pick": [
+        "R-dsw"
+      ],
+      "p": 0.4935693597138575
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-sr",
+      "true": [
+        "R-dwh",
+        "R-fo"
+      ],
+      "pick": [
+        "R-fo"
+      ],
+      "p": 0.5076082268517288
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-sw",
+      "true": [],
+      "pick": [],
+      "p": 0.5642320092055834
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-sz",
+      "true": [
+        "R-czj"
+      ],
+      "pick": [
+        "R-czj"
+      ],
+      "p": 0.6776464027311702
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-tb",
+      "true": [
+        "R-dif"
+      ],
+      "pick": [],
+      "p": 0.6451055015712512
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-tj",
+      "true": [
+        "R-ky"
+      ],
+      "pick": [],
+      "p": 0.7201944399928883
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-tn",
+      "true": [
+        "R-bgb"
+      ],
+      "pick": [],
+      "p": 0.8032714177466781
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-tv",
+      "true": [
+        "R-dzc"
+      ],
+      "pick": [],
+      "p": 0.8261711544044406
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-tw",
+      "true": [
+        "R-rm"
+      ],
+      "pick": [
+        "R-rm"
+      ],
+      "p": 0.5829158252644135
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-tz",
+      "true": [
+        "R-emq"
+      ],
+      "pick": [],
+      "p": 0.5281432073646013
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ua",
+      "true": [
+        "R-oz"
+      ],
+      "pick": [
+        "R-oz"
+      ],
+      "p": 0.8580495104599787
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-uc",
+      "true": [],
+      "pick": [],
+      "p": 0.549224309880271
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-uf",
+      "true": [
+        "R-brl"
+      ],
+      "pick": [
+        "R-brl"
+      ],
+      "p": 0.8063030952654184
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-uw",
+      "true": [
+        "R-dps"
+      ],
+      "pick": [
+        "R-dps"
+      ],
+      "p": 0.6165573358826716
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-va",
+      "true": [
+        "R-dhv"
+      ],
+      "pick": [],
+      "p": 0.6212507928621982
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-vi",
+      "true": [],
+      "pick": [
+        "R-dtx"
+      ],
+      "p": 0.5152865393140207
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-vk",
+      "true": [
+        "R-bzv"
+      ],
+      "pick": [
+        "R-bzv"
+      ],
+      "p": 0.574709277309884
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-vn",
+      "true": [
+        "R-mz"
+      ],
+      "pick": [
+        "R-mz"
+      ],
+      "p": 0.5270958836349636
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-vq",
+      "true": [
+        "R-dkk"
+      ],
+      "pick": [],
+      "p": 0.8048073082846777
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-vv",
+      "true": [
+        "R-dce",
+        "R-tj",
+        "R-x"
+      ],
+      "pick": [
+        "R-tj"
+      ],
+      "p": 0.48365595265941946
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-vz",
+      "true": [],
+      "pick": [],
+      "p": 0.5024490262047396
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-wa",
+      "true": [
+        "R-czg",
+        "R-fb"
+      ],
+      "pick": [
+        "R-cbq"
+      ],
+      "p": 0.5591800005557988
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-wc",
+      "true": [
+        "R-dfq"
+      ],
+      "pick": [],
+      "p": 0.8483003732244574
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-wf",
+      "true": [
+        "R-jz"
+      ],
+      "pick": [],
+      "p": 0.6332500637339782
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-wm",
+      "true": [
+        "R-xu"
+      ],
+      "pick": [],
+      "p": 0.9399137946983624
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-wq",
+      "true": [
+        "R-ga"
+      ],
+      "pick": [
+        "R-bee"
+      ],
+      "p": 0.35646607110055517
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ww",
+      "true": [
+        "R-kq"
+      ],
+      "pick": [],
+      "p": 0.47423202932456593
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-xe",
+      "true": [],
+      "pick": [],
+      "p": 0.6346549381439894
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-xf",
+      "true": [],
+      "pick": [
+        "R-cho"
+      ],
+      "p": 0.7622986735119283
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-xk",
+      "true": [
+        "R-im"
+      ],
+      "pick": [],
+      "p": 0.672721442639507
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-xo",
+      "true": [
+        "R-cev"
+      ],
+      "pick": [],
+      "p": 0.7718846352461682
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-xs",
+      "true": [
+        "R-cqu"
+      ],
+      "pick": [],
+      "p": 0.8795022038376856
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-xt",
+      "true": [
+        "R-oi"
+      ],
+      "pick": [],
+      "p": 0.5603145521437176
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-xu",
+      "true": [
+        "R-bgs"
+      ],
+      "pick": [
+        "R-bgs"
+      ],
+      "p": 0.8362823524887868
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-xv",
+      "true": [
+        "R-csg"
+      ],
+      "pick": [],
+      "p": 0.7783047898851655
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-xw",
+      "true": [
+        "R-cow"
+      ],
+      "pick": [],
+      "p": 0.7889368418489
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-yb",
+      "true": [
+        "R-bmn"
+      ],
+      "pick": [
+        "R-bmn"
+      ],
+      "p": 0.4512769499480113
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-yc",
+      "true": [
+        "R-bch"
+      ],
+      "pick": [],
+      "p": 0.8370000073415884
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-yd",
+      "true": [
+        "R-bnw"
+      ],
+      "pick": [
+        "R-bnw"
+      ],
+      "p": 0.5339970258118192
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-yg",
+      "true": [],
+      "pick": [
+        "R-bjs"
+      ],
+      "p": 0.4780275384372131
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ym",
+      "true": [
+        "R-bke"
+      ],
+      "pick": [
+        "R-bke"
+      ],
+      "p": 0.6035473510951102
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ys",
+      "true": [
+        "R-oy"
+      ],
+      "pick": [],
+      "p": 0.6119036070736518
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-yu",
+      "true": [
+        "R-bka"
+      ],
+      "pick": [],
+      "p": 0.7613699296188035
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-yz",
+      "true": [
+        "R-bht",
+        "R-brc",
+        "R-cjm",
+        "R-egt"
+      ],
+      "pick": [],
+      "p": 0.8004088553190668
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-zb",
+      "true": [
+        "R-dua",
+        "R-nr"
+      ],
+      "pick": [],
+      "p": 0.4179933422412011
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-zm",
+      "true": [
+        "R-epl"
+      ],
+      "pick": [],
+      "p": 0.9530560391209628
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-zs",
+      "true": [],
+      "pick": [],
+      "p": 0.8371226352126062
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-zy",
+      "true": [
+        "R-qp"
+      ],
+      "pick": [],
+      "p": 0.608124495705538
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bag",
+      "true": [
+        "R-cyn"
+      ],
+      "pick": [],
+      "p": 0.7621593821478786
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bah",
+      "true": [],
+      "pick": [
+        "R-dud"
+      ],
+      "p": 0.8046061848758768
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bal",
+      "true": [
+        "R-eda"
+      ],
+      "pick": [
+        "R-eda"
+      ],
+      "p": 0.7272272030881802
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-ban",
+      "true": [
+        "R-bga"
+      ],
+      "pick": [],
+      "p": 0.8416436147575226
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bap",
+      "true": [
+        "R-eis"
+      ],
+      "pick": [],
+      "p": 0.77714811070511
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-baq",
+      "true": [
+        "R-dij"
+      ],
+      "pick": [
+        "R-fr"
+      ],
+      "p": 0.4452705388797958
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bat",
+      "true": [
+        "R-eov"
+      ],
+      "pick": [
+        "R-eov"
+      ],
+      "p": 0.7252348655963214
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bav",
+      "true": [
+        "R-dyx"
+      ],
+      "pick": [
+        "R-dyx"
+      ],
+      "p": 0.7315350463400887
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bbb",
+      "true": [
+        "R-bfq"
+      ],
+      "pick": [],
+      "p": 0.6988037243313779
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bbh",
+      "true": [
+        "R-tw"
+      ],
+      "pick": [
+        "R-tw"
+      ],
+      "p": 0.5509062960754523
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bbi",
+      "true": [
+        "R-enn"
+      ],
+      "pick": [],
+      "p": 0.8909747168461296
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bbj",
+      "true": [
+        "R-dqz"
+      ],
+      "pick": [],
+      "p": 0.6575234178218791
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bbm",
+      "true": [],
+      "pick": [],
+      "p": 0.8102952968982192
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bbn",
+      "true": [
+        "R-ere"
+      ],
+      "pick": [
+        "R-ere"
+      ],
+      "p": 0.6685671762890637
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bbx",
+      "true": [
+        "R-egf"
+      ],
+      "pick": [
+        "R-egf"
+      ],
+      "p": 0.6495750578702071
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bcd",
+      "true": [
+        "R-kg"
+      ],
+      "pick": [],
+      "p": 0.6771352667343349
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bcf",
+      "true": [
+        "R-dul"
+      ],
+      "pick": [
+        "R-dul"
+      ],
+      "p": 0.6542581925848846
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bcg",
+      "true": [
+        "R-bpd"
+      ],
+      "pick": [
+        "R-bpd"
+      ],
+      "p": 0.5534474517240787
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bck",
+      "true": [
+        "R-bnb"
+      ],
+      "pick": [],
+      "p": 0.5149229609146161
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bcl",
+      "true": [
+        "R-un",
+        "R-xd"
+      ],
+      "pick": [],
+      "p": 0.4755535286535781
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bcp",
+      "true": [
+        "R-bts"
+      ],
+      "pick": [
+        "R-bts"
+      ],
+      "p": 0.7336470936876552
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bcr",
+      "true": [],
+      "pick": [
+        "R-bnk"
+      ],
+      "p": 0.49248110922370647
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bcx",
+      "true": [
+        "R-cgv"
+      ],
+      "pick": [],
+      "p": 0.8579824425217337
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bcy",
+      "true": [],
+      "pick": [
+        "R-czk"
+      ],
+      "p": 0.5190785532052883
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bdd",
+      "true": [
+        "R-bfp"
+      ],
+      "pick": [],
+      "p": 0.903702632577906
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bdi",
+      "true": [
+        "R-cek"
+      ],
+      "pick": [],
+      "p": 0.601341924454918
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bdl",
+      "true": [
+        "R-djp",
+        "R-uo"
+      ],
+      "pick": [
+        "R-uo"
+      ],
+      "p": 0.6388673283778761
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bdo",
+      "true": [
+        "R-bvp",
+        "R-ehz"
+      ],
+      "pick": [],
+      "p": 0.4987621824233417
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bdr",
+      "true": [
+        "R-bod"
+      ],
+      "pick": [],
+      "p": 0.5136484290366242
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bdu",
+      "true": [
+        "R-xp"
+      ],
+      "pick": [],
+      "p": 0.8581922603236765
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bdx",
+      "true": [],
+      "pick": [
+        "R-blj"
+      ],
+      "p": 0.45043146511794646
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bdz",
+      "true": [
+        "R-dxx"
+      ],
+      "pick": [
+        "R-bnh"
+      ],
+      "p": 0.6642152490253783
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-beg",
+      "true": [
+        "R-ekl"
+      ],
+      "pick": [
+        "R-ekl"
+      ],
+      "p": 0.5719190979028009
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bei",
+      "true": [
+        "R-cre",
+        "R-dui"
+      ],
+      "pick": [
+        "R-dui"
+      ],
+      "p": 0.7941039573191547
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bej",
+      "true": [
+        "R-bnr"
+      ],
+      "pick": [
+        "R-bnr"
+      ],
+      "p": 0.6783665942343922
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-beo",
+      "true": [
+        "R-bqp"
+      ],
+      "pick": [],
+      "p": 0.6337387820704293
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bep",
+      "true": [
+        "R-dqo"
+      ],
+      "pick": [
+        "R-dqo"
+      ],
+      "p": 0.6641503217709982
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bev",
+      "true": [
+        "R-bax"
+      ],
+      "pick": [
+        "R-bax"
+      ],
+      "p": 0.5091587340146154
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bfg",
+      "true": [
+        "R-bhp"
+      ],
+      "pick": [],
+      "p": 0.8947825139589268
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bfk",
+      "true": [
+        "R-dre"
+      ],
+      "pick": [
+        "R-dre"
+      ],
+      "p": 0.5665349294073723
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bfo",
+      "true": [
+        "R-dyg"
+      ],
+      "pick": [],
+      "p": 0.49621146602474714
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bft",
+      "true": [
+        "R-dai"
+      ],
+      "pick": [],
+      "p": 0.690783901496983
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bfv",
+      "true": [
+        "R-ebw"
+      ],
+      "pick": [],
+      "p": 0.41383423191037594
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bfx",
+      "true": [
+        "R-cyu"
+      ],
+      "pick": [
+        "R-cyu"
+      ],
+      "p": 0.5646539858492374
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bfy",
+      "true": [
+        "R-cfo"
+      ],
+      "pick": [],
+      "p": 0.7752533795239968
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bgk",
+      "true": [],
+      "pick": [
+        "R-rf"
+      ],
+      "p": 0.611310237338705
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bgx",
+      "true": [
+        "R-dt"
+      ],
+      "pick": [
+        "R-dt"
+      ],
+      "p": 0.5310860852843373
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bgy",
+      "true": [
+        "R-cwh"
+      ],
+      "pick": [],
+      "p": 0.5159787797717376
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bha",
+      "true": [
+        "R-bxh"
+      ],
+      "pick": [
+        "R-bxh"
+      ],
+      "p": 0.6126342130632604
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bhd",
+      "true": [
+        "R-eas"
+      ],
+      "pick": [],
+      "p": 0.6128547315824033
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bhf",
+      "true": [
+        "R-bac",
+        "R-bys"
+      ],
+      "pick": [],
+      "p": 0.8041602718515874
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bhh",
+      "true": [
+        "R-bdo"
+      ],
+      "pick": [
+        "R-bdo"
+      ],
+      "p": 0.4883123548175278
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bhm",
+      "true": [
+        "R-ean"
+      ],
+      "pick": [],
+      "p": 0.9319486224757665
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bhn",
+      "true": [
+        "R-dxf"
+      ],
+      "pick": [
+        "R-dxf"
+      ],
+      "p": 0.7399870328551528
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bhu",
+      "true": [
+        "R-bdr"
+      ],
+      "pick": [],
+      "p": 0.6306478785643201
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bhv",
+      "true": [],
+      "pick": [
+        "R-chl"
+      ],
+      "p": 0.7665053415691848
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bhz",
+      "true": [],
+      "pick": [
+        "R-cbp"
+      ],
+      "p": 0.5642570031310516
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bib",
+      "true": [
+        "R-xn"
+      ],
+      "pick": [],
+      "p": 0.48780302668105335
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bie",
+      "true": [
+        "R-cdg"
+      ],
+      "pick": [],
+      "p": 0.5914568862829072
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bih",
+      "true": [
+        "R-cbs"
+      ],
+      "pick": [
+        "R-dch"
+      ],
+      "p": 0.6156922227009268
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-biq",
+      "true": [
+        "R-chv",
+        "R-dlg"
+      ],
+      "pick": [
+        "R-dlg"
+      ],
+      "p": 0.5125666353465941
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-biv",
+      "true": [
+        "R-clz"
+      ],
+      "pick": [],
+      "p": 0.5241893466469097
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bja",
+      "true": [
+        "R-byh"
+      ],
+      "pick": [
+        "R-byh"
+      ],
+      "p": 0.550107710501122
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bjb",
+      "true": [
+        "R-bfk"
+      ],
+      "pick": [],
+      "p": 0.4854223283996853
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bjq",
+      "true": [],
+      "pick": [],
+      "p": 0.6066549925602894
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bju",
+      "true": [
+        "R-cdb"
+      ],
+      "pick": [
+        "R-cdb"
+      ],
+      "p": 0.6884277322262219
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bjy",
+      "true": [
+        "R-bip",
+        "R-pz"
+      ],
+      "pick": [],
+      "p": 0.6556809058815809
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bke",
+      "true": [
+        "R-ddl",
+        "R-duh"
+      ],
+      "pick": [
+        "R-ddl"
+      ],
+      "p": 0.751785550997071
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bkg",
+      "true": [
+        "R-dks"
+      ],
+      "pick": [
+        "R-csv"
+      ],
+      "p": 0.36790497444592024
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bkm",
+      "true": [
+        "R-bml"
+      ],
+      "pick": [],
+      "p": 0.6162150367185841
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bkq",
+      "true": [
+        "R-nk"
+      ],
+      "pick": [
+        "R-nk"
+      ],
+      "p": 0.707826478646209
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bkr",
+      "true": [
+        "R-cxj"
+      ],
+      "pick": [
+        "R-cxj"
+      ],
+      "p": 0.4947476734740643
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bkv",
+      "true": [
+        "R-bkn"
+      ],
+      "pick": [],
+      "p": 0.8602538080372932
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bkx",
+      "true": [],
+      "pick": [],
+      "p": 0.44377531596174635
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bla",
+      "true": [],
+      "pick": [],
+      "p": 0.8925588930037187
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-blc",
+      "true": [],
+      "pick": [],
+      "p": 0.6373162910237185
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-blf",
+      "true": [
+        "R-bbu"
+      ],
+      "pick": [],
+      "p": 0.5530084738564738
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bli",
+      "true": [
+        "R-blp",
+        "R-ekc"
+      ],
+      "pick": [
+        "R-blp"
+      ],
+      "p": 0.46128043620127135
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-blj",
+      "true": [],
+      "pick": [],
+      "p": 0.8071208797600359
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bll",
+      "true": [
+        "R-ent",
+        "R-m"
+      ],
+      "pick": [
+        "R-m"
+      ],
+      "p": 0.44235775888426926
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-blr",
+      "true": [],
+      "pick": [],
+      "p": 0.7702399757253778
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-blz",
+      "true": [
+        "R-bey"
+      ],
+      "pick": [
+        "R-bey"
+      ],
+      "p": 0.6156684017402844
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bma",
+      "true": [
+        "R-dnz"
+      ],
+      "pick": [
+        "R-dnz"
+      ],
+      "p": 0.7119413974616402
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bmc",
+      "true": [],
+      "pick": [
+        "R-cvj"
+      ],
+      "p": 0.49428943677141857
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bmh",
+      "true": [
+        "R-cth"
+      ],
+      "pick": [
+        "R-cth"
+      ],
+      "p": 0.5432970105355666
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bml",
+      "true": [
+        "R-bpt",
+        "R-czv"
+      ],
+      "pick": [
+        "R-czv"
+      ],
+      "p": 0.697464238901094
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bmt",
+      "true": [
+        "R-ol"
+      ],
+      "pick": [
+        "R-ol"
+      ],
+      "p": 0.5803550261798218
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bmu",
+      "true": [
+        "R-bvl"
+      ],
+      "pick": [],
+      "p": 0.7881081015180924
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bnb",
+      "true": [
+        "R-clg"
+      ],
+      "pick": [],
+      "p": 0.6319993077056069
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bnf",
+      "true": [
+        "R-edw"
+      ],
+      "pick": [
+        "R-crp"
+      ],
+      "p": 0.6730851160847198
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bnk",
+      "true": [],
+      "pick": [],
+      "p": 0.8450192624963364
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bnm",
+      "true": [
+        "R-bw"
+      ],
+      "pick": [
+        "R-bw"
+      ],
+      "p": 0.5030926515974434
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bnr",
+      "true": [
+        "R-brw",
+        "R-ckm",
+        "R-dwm",
+        "R-ejv"
+      ],
+      "pick": [],
+      "p": 0.7220634113325947
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bnt",
+      "true": [
+        "R-bzs"
+      ],
+      "pick": [],
+      "p": 0.5506117744536719
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bnw",
+      "true": [
+        "R-eeh"
+      ],
+      "pick": [],
+      "p": 0.7667534881234552
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-boc",
+      "true": [
+        "R-bgx"
+      ],
+      "pick": [],
+      "p": 0.5041660322807672
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-boe",
+      "true": [
+        "R-cba"
+      ],
+      "pick": [
+        "R-cba"
+      ],
+      "p": 0.7386809402091533
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bos",
+      "true": [
+        "R-civ",
+        "R-du"
+      ],
+      "pick": [
+        "R-civ"
+      ],
+      "p": 0.42226748276788306
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-boz",
+      "true": [
+        "R-ehf"
+      ],
+      "pick": [],
+      "p": 0.7342671009694205
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bpf",
+      "true": [],
+      "pick": [
+        "R-eqc"
+      ],
+      "p": 0.4943676418234771
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bph",
+      "true": [
+        "R-csm"
+      ],
+      "pick": [
+        "R-csm"
+      ],
+      "p": 0.4564419158066309
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bqd",
+      "true": [
+        "R-egc"
+      ],
+      "pick": [
+        "R-egc"
+      ],
+      "p": 0.5497935346011871
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bqg",
+      "true": [
+        "R-clr",
+        "R-eal"
+      ],
+      "pick": [
+        "R-eal"
+      ],
+      "p": 0.6523760667516415
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bqn",
+      "true": [
+        "R-ekb"
+      ],
+      "pick": [],
+      "p": 0.7570134867582075
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bqo",
+      "true": [],
+      "pick": [],
+      "p": 0.8583709308630733
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bqv",
+      "true": [
+        "R-eef"
+      ],
+      "pick": [],
+      "p": 0.78854741023599
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bqx",
+      "true": [
+        "R-bor",
+        "R-cfu"
+      ],
+      "pick": [
+        "R-bor"
+      ],
+      "p": 0.4585795356116132
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bra",
+      "true": [
+        "R-cxa"
+      ],
+      "pick": [],
+      "p": 0.7143596930768775
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-brd",
+      "true": [
+        "R-dcb",
+        "R-des"
+      ],
+      "pick": [],
+      "p": 0.38157291029199786
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-brf",
+      "true": [
+        "R-bdk"
+      ],
+      "pick": [
+        "R-bdk"
+      ],
+      "p": 0.7772716732386175
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-brg",
+      "true": [
+        "R-dcy"
+      ],
+      "pick": [],
+      "p": 0.5394072169855992
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-brk",
+      "true": [
+        "R-eid",
+        "R-lp",
+        "R-ud"
+      ],
+      "pick": [],
+      "p": 0.7941257385031131
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-brp",
+      "true": [
+        "R-dxb"
+      ],
+      "pick": [],
+      "p": 0.7703529912171367
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-brq",
+      "true": [],
+      "pick": [],
+      "p": 0.7005500471497703
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bsf",
+      "true": [],
+      "pick": [],
+      "p": 0.5630018660363313
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bsp",
+      "true": [],
+      "pick": [
+        "R-ces"
+      ],
+      "p": 0.5825666591348619
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bsq",
+      "true": [
+        "R-esr"
+      ],
+      "pick": [
+        "R-esr"
+      ],
+      "p": 0.6605305447637346
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-btb",
+      "true": [],
+      "pick": [],
+      "p": 0.8737753654570998
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-btc",
+      "true": [
+        "R-mr"
+      ],
+      "pick": [],
+      "p": 0.5296131152184923
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-btf",
+      "true": [
+        "R-dvq"
+      ],
+      "pick": [],
+      "p": 0.34645778765501045
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-btn",
+      "true": [],
+      "pick": [
+        "R-eqe"
+      ],
+      "p": 0.8638274732671195
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-btw",
+      "true": [
+        "R-fy"
+      ],
+      "pick": [
+        "R-fy"
+      ],
+      "p": 0.726560173811931
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bud",
+      "true": [
+        "R-ecf"
+      ],
+      "pick": [],
+      "p": 0.5875712527135359
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-buf",
+      "true": [
+        "R-dnr"
+      ],
+      "pick": [],
+      "p": 0.4852291779835088
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-buh",
+      "true": [],
+      "pick": [
+        "R-ebo"
+      ],
+      "p": 0.5308024682858773
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bun",
+      "true": [],
+      "pick": [],
+      "p": 0.5517028507112143
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-buu",
+      "true": [
+        "R-ug"
+      ],
+      "pick": [],
+      "p": 0.8135294719296365
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-buy",
+      "true": [
+        "R-sa"
+      ],
+      "pick": [],
+      "p": 0.5153809555474322
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-buz",
+      "true": [
+        "R-cxx"
+      ],
+      "pick": [],
+      "p": 0.6536619089959664
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bvc",
+      "true": [],
+      "pick": [
+        "R-clm"
+      ],
+      "p": 0.5786901367204363
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bvh",
+      "true": [],
+      "pick": [],
+      "p": 0.661502416877016
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bvk",
+      "true": [
+        "R-bnx"
+      ],
+      "pick": [],
+      "p": 0.8393356765386891
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bvl",
+      "true": [
+        "R-esa"
+      ],
+      "pick": [
+        "R-esa"
+      ],
+      "p": 0.689333194760296
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bvp",
+      "true": [
+        "R-zw"
+      ],
+      "pick": [
+        "R-bri"
+      ],
+      "p": 0.46922275531230007
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bvq",
+      "true": [],
+      "pick": [],
+      "p": 0.49068469290306266
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bvr",
+      "true": [],
+      "pick": [
+        "R-biq"
+      ],
+      "p": 0.6474283673334167
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bvs",
+      "true": [
+        "R-dff"
+      ],
+      "pick": [
+        "R-dff"
+      ],
+      "p": 0.5430984634729661
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bvw",
+      "true": [
+        "R-dks"
+      ],
+      "pick": [],
+      "p": 0.5159543598868145
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bwh",
+      "true": [
+        "R-ejh"
+      ],
+      "pick": [],
+      "p": 0.8373466858351316
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bwm",
+      "true": [
+        "R-rw"
+      ],
+      "pick": [
+        "R-rw"
+      ],
+      "p": 0.690682209192049
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bwn",
+      "true": [
+        "R-egu"
+      ],
+      "pick": [],
+      "p": 0.5148488534348515
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bwz",
+      "true": [],
+      "pick": [],
+      "p": 0.6198822784634174
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bxe",
+      "true": [
+        "R-bsb"
+      ],
+      "pick": [],
+      "p": 0.8090434455190578
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bxx",
+      "true": [
+        "R-cnk"
+      ],
+      "pick": [],
+      "p": 0.7012263983986118
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-byb",
+      "true": [
+        "R-mh"
+      ],
+      "pick": [],
+      "p": 0.5456090604494508
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-byf",
+      "true": [
+        "R-eqa"
+      ],
+      "pick": [],
+      "p": 0.6772572220251998
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-byg",
+      "true": [
+        "R-bti"
+      ],
+      "pick": [
+        "R-bti"
+      ],
+      "p": 0.5285077526759475
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-byk",
+      "true": [
+        "R-ks"
+      ],
+      "pick": [
+        "R-ks"
+      ],
+      "p": 0.6104104434271824
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-byp",
+      "true": [
+        "R-xc"
+      ],
+      "pick": [],
+      "p": 0.6594171542812681
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-byq",
+      "true": [
+        "R-eki",
+        "R-erz"
+      ],
+      "pick": [
+        "R-eki"
+      ],
+      "p": 0.5022555757600521
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-byt",
+      "true": [],
+      "pick": [],
+      "p": 0.47339732830165887
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-byv",
+      "true": [
+        "R-bad",
+        "R-doa"
+      ],
+      "pick": [],
+      "p": 0.4833227686707658
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bzh",
+      "true": [
+        "R-bzl"
+      ],
+      "pick": [
+        "R-bzl"
+      ],
+      "p": 0.5661850594414598
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bzv",
+      "true": [
+        "R-cns"
+      ],
+      "pick": [
+        "R-cns"
+      ],
+      "p": 0.4955952414004369
+    },
+    {
+      "case": "leipzig-amazon-google",
+      "id": "L-bzw",
+      "true": [
+        "R-cy"
+      ],
+      "pick": [],
+      "p": 0.51665213711421
+    }
+  ]
+}

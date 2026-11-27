@@ -1,0 +1,67 @@
+{
+  "config": {
+    "dataset": "gleif-companies-house",
+    "source": {
+      "url": "https://download.companieshouse.gov.uk/BasicCompanyDataAsOneFile-2026-11-01.zip",
+      "sha256": "c64fb0b5538d9b7a1e1ae4d8388f9c414b550270645f7f71837708c718ed78cb",
+      "licence": "GLEIF: CC0 1.0. Companies House Free Company Data Product: no formal licence; Companies House states use is unrestricted (not under the OGL); owner approved use, including training",
+      "attribution": "GLEIF Golden Copy 2026-11-25; Companies House Free Company Data Product, snapshot 2026-11-01",
+      "training_admitted": false,
+      "truth_note": "company numbers GLEIF records carry for Companies House (RA000585), withheld from both sides; test half"
+    },
+    "baseline": "rules",
+    "blocking_k": 30,
+    "embed": null,
+    "commit": "0d82f3e-dirty",
+    "records": 10813
+  },
+  "metrics": {
+    "groups_truth": 2546,
+    "groups_predicted": 2446,
+    "precision": 0.9988,
+    "recall": 0.9595,
+    "f1": 0.9788,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.9,
+      "share_of_truth_groups": 0.9595
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.0988,
+    "per_family": {
+      "name_differs": {
+        "correct": 0,
+        "total": 44,
+        "accuracy": 0.0
+      },
+      "not_on_register": {
+        "correct": 453,
+        "total": 454,
+        "accuracy": 0.9978
+      },
+      "register_negative": {
+        "correct": 5264,
+        "total": 5267,
+        "accuracy": 0.9994
+      },
+      "renamed": {
+        "correct": 0,
+        "total": 59,
+        "accuracy": 0.0
+      },
+      "same_name": {
+        "correct": 2443,
+        "total": 2443,
+        "accuracy": 1.0
+      }
+    },
+    "blocking_recall": 0.9988,
+    "candidates_per_record": 56.2,
+    "violations": 0,
+    "seconds_per_1k_records": 0.3702,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0
+  },
+  "violation_examples": []
+}

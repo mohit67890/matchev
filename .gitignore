@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.egg-info/
+data/raw/
+data/fast/
+reports/fast/pod-*/
+data/reason/
+hf/*/adapter_model.safetensors
+hf/*/merged/

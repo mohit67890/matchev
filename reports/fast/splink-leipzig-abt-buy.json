@@ -1,0 +1,2787 @@
+{
+  "config": {
+    "chooser": "splink",
+    "dataset": "leipzig-abt-buy",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": null,
+    "commit": "0d82f3e-dirty"
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 300,
+    "shortlist_recall": 1.0,
+    "accuracy": 0.0367,
+    "accuracy_with_match": 0.0367,
+    "accuracy_no_match": null,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.6802765137699035,
+      "share_of_matched_records": 0.0133
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.0,
+        "precision": null
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.1022,
+    "seconds_per_question": 0.009
+  },
+  "questions": [
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-b",
+      "true": [
+        "R-bn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-c",
+      "true": [
+        "R-bil"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-e",
+      "true": [
+        "R-cu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-m",
+      "true": [
+        "R-kp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-p",
+      "true": [
+        "R-yz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-r",
+      "true": [
+        "R-go"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-s",
+      "true": [
+        "R-qa"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ba",
+      "true": [
+        "R-je"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bc",
+      "true": [
+        "R-ek"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bd",
+      "true": [
+        "R-bjn",
+        "R-mo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bf",
+      "true": [
+        "R-fz",
+        "R-uf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bg",
+      "true": [
+        "R-il"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bh",
+      "true": [
+        "R-fv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bl",
+      "true": [
+        "R-rq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bp",
+      "true": [
+        "R-bbj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bu",
+      "true": [
+        "R-bgp"
+      ],
+      "pick": [
+        "R-bha"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bw",
+      "true": [
+        "R-mt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bx",
+      "true": [
+        "R-np"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bz",
+      "true": [
+        "R-he"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ce",
+      "true": [
+        "R-bkw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ch",
+      "true": [
+        "R-kj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-cm",
+      "true": [
+        "R-sz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-cr",
+      "true": [
+        "R-blf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-cx",
+      "true": [
+        "R-ha"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-cz",
+      "true": [
+        "R-vm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-dh",
+      "true": [
+        "R-bnk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-dj",
+      "true": [
+        "R-bie"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-dn",
+      "true": [
+        "R-bly"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-dx",
+      "true": [
+        "R-bgn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-em",
+      "true": [
+        "R-qw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-eo",
+      "true": [
+        "R-bjj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-eq",
+      "true": [
+        "R-vn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-es",
+      "true": [
+        "R-bni",
+        "R-ll"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ew",
+      "true": [
+        "R-bcj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-fk",
+      "true": [
+        "R-bch",
+        "R-oo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-fm",
+      "true": [
+        "R-qn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-fu",
+      "true": [
+        "R-bpn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-fx",
+      "true": [
+        "R-mp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ga",
+      "true": [
+        "R-bav"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-gh",
+      "true": [
+        "R-bhg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-gi",
+      "true": [
+        "R-bct"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-gm",
+      "true": [
+        "R-bcx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-go",
+      "true": [
+        "R-zu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-gp",
+      "true": [
+        "R-l"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-gv",
+      "true": [
+        "R-bpk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-gw",
+      "true": [
+        "R-xw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-gy",
+      "true": [
+        "R-rf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-hb",
+      "true": [
+        "R-blt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-hf",
+      "true": [
+        "R-biz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-hh",
+      "true": [
+        "R-zx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-hq",
+      "true": [
+        "R-bow"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-hr",
+      "true": [
+        "R-big"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-hv",
+      "true": [
+        "R-qp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-hy",
+      "true": [
+        "R-u"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-il",
+      "true": [
+        "R-bed"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-im",
+      "true": [
+        "R-ul"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-io",
+      "true": [
+        "R-hd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-iu",
+      "true": [
+        "R-ru"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ja",
+      "true": [
+        "R-bhq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-jc",
+      "true": [
+        "R-bdc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-je",
+      "true": [
+        "R-ju"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-jf",
+      "true": [
+        "R-ge"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-jg",
+      "true": [
+        "R-bhr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ji",
+      "true": [
+        "R-tx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-jk",
+      "true": [
+        "R-yp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-jm",
+      "true": [
+        "R-ms"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-jq",
+      "true": [
+        "R-bdu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-jt",
+      "true": [
+        "R-beg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-jy",
+      "true": [
+        "R-bgc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-kb",
+      "true": [
+        "R-bkj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-kk",
+      "true": [
+        "R-bja"
+      ],
+      "pick": [
+        "R-bja"
+      ],
+      "p": 0.6802765137699035
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-kn",
+      "true": [
+        "R-bjp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-kp",
+      "true": [
+        "R-mk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-kq",
+      "true": [
+        "R-wz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-kr",
+      "true": [
+        "R-yb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-kx",
+      "true": [
+        "R-bjo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-lh",
+      "true": [
+        "R-blo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-lk",
+      "true": [
+        "R-rt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ln",
+      "true": [
+        "R-sh"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ls",
+      "true": [
+        "R-nw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-lt",
+      "true": [
+        "R-wl"
+      ],
+      "pick": [
+        "R-wl"
+      ],
+      "p": 0.6802765137699035
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-lu",
+      "true": [
+        "R-di"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ly",
+      "true": [
+        "R-bmf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-lz",
+      "true": [
+        "R-no"
+      ],
+      "pick": [
+        "R-ol"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-mf",
+      "true": [
+        "R-bda"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ml",
+      "true": [
+        "R-nv"
+      ],
+      "pick": [
+        "R-nv"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-mp",
+      "true": [
+        "R-hg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-mw",
+      "true": [
+        "R-cc"
+      ],
+      "pick": [
+        "R-bnd"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-my",
+      "true": [
+        "R-xj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-nf",
+      "true": [
+        "R-gi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ng",
+      "true": [
+        "R-bhc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-nj",
+      "true": [
+        "R-bdn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-nq",
+      "true": [
+        "R-bma"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ny",
+      "true": [
+        "R-bfo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-od",
+      "true": [
+        "R-box"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-oj",
+      "true": [
+        "R-su"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-om",
+      "true": [
+        "R-h"
+      ],
+      "pick": [
+        "R-h"
+      ],
+      "p": 0.75185640967571
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-os",
+      "true": [
+        "R-wy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ou",
+      "true": [
+        "R-yw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-pl",
+      "true": [
+        "R-lc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-pr",
+      "true": [
+        "R-fw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-qa",
+      "true": [
+        "R-dq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-qf",
+      "true": [
+        "R-bcl"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-qn",
+      "true": [
+        "R-ew"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-qr",
+      "true": [
+        "R-bdd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-qw",
+      "true": [
+        "R-db"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-qx",
+      "true": [
+        "R-qt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-qz",
+      "true": [
+        "R-bcw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-rl",
+      "true": [
+        "R-bgj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-rv",
+      "true": [
+        "R-zd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-rw",
+      "true": [
+        "R-uw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-rx",
+      "true": [
+        "R-nu"
+      ],
+      "pick": [
+        "R-a"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ry",
+      "true": [
+        "R-bcz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-sd",
+      "true": [
+        "R-bah"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-sg",
+      "true": [
+        "R-gk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-sp",
+      "true": [
+        "R-bgt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-sq",
+      "true": [
+        "R-beb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-sr",
+      "true": [
+        "R-bmg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-sw",
+      "true": [
+        "R-bbb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-sz",
+      "true": [
+        "R-bex"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-tb",
+      "true": [
+        "R-bbl"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ti",
+      "true": [
+        "R-lg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-tj",
+      "true": [
+        "R-bek"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-tn",
+      "true": [
+        "R-df"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ts",
+      "true": [
+        "R-bme"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-tv",
+      "true": [
+        "R-bff"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-tw",
+      "true": [
+        "R-qv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-tz",
+      "true": [
+        "R-gr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ua",
+      "true": [
+        "R-bai"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-uc",
+      "true": [
+        "R-yd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-uf",
+      "true": [
+        "R-ei"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ul",
+      "true": [
+        "R-bnf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-um",
+      "true": [
+        "R-gx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-uw",
+      "true": [
+        "R-ih"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-uz",
+      "true": [
+        "R-bey"
+      ],
+      "pick": [
+        "R-wf"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-va",
+      "true": [
+        "R-of"
+      ],
+      "pick": [
+        "R-of"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-vg",
+      "true": [
+        "R-nr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-vi",
+      "true": [
+        "R-bki"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-vk",
+      "true": [
+        "R-bib"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-vn",
+      "true": [
+        "R-bmj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-vq",
+      "true": [
+        "R-ud"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-vs",
+      "true": [
+        "R-bgi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-vv",
+      "true": [
+        "R-fi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-vz",
+      "true": [
+        "R-jj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-wa",
+      "true": [
+        "R-fb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-wc",
+      "true": [
+        "R-bpf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-wf",
+      "true": [
+        "R-n"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-wm",
+      "true": [
+        "R-rw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-wq",
+      "true": [
+        "R-zc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-wt",
+      "true": [
+        "R-cl"
+      ],
+      "pick": [
+        "R-cl"
+      ],
+      "p": 0.575218431770492
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ww",
+      "true": [
+        "R-ph"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xe",
+      "true": [
+        "R-kg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xf",
+      "true": [
+        "R-ta"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xk",
+      "true": [
+        "R-ni"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xl",
+      "true": [
+        "R-cj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xn",
+      "true": [
+        "R-bga"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xo",
+      "true": [
+        "R-baw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xp",
+      "true": [
+        "R-gb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xs",
+      "true": [
+        "R-pf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xt",
+      "true": [
+        "R-blm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xu",
+      "true": [
+        "R-sj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xv",
+      "true": [
+        "R-wm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-xw",
+      "true": [
+        "R-ja"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-yb",
+      "true": [
+        "R-bmy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-yc",
+      "true": [
+        "R-oc"
+      ],
+      "pick": [
+        "R-oc"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-yd",
+      "true": [
+        "R-bbs"
+      ],
+      "pick": [
+        "R-bbs"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-yg",
+      "true": [
+        "R-xv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-yi",
+      "true": [
+        "R-bko"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ym",
+      "true": [
+        "R-bfg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ys",
+      "true": [
+        "R-xu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-yu",
+      "true": [
+        "R-bnu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-yy",
+      "true": [
+        "R-xe"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-yz",
+      "true": [
+        "R-bic"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-zb",
+      "true": [
+        "R-bhs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-zm",
+      "true": [
+        "R-bo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-zs",
+      "true": [
+        "R-bhy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-zy",
+      "true": [
+        "R-qo"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-baa",
+      "true": [
+        "R-bem"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bag",
+      "true": [
+        "R-fq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bah",
+      "true": [
+        "R-ro"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bal",
+      "true": [
+        "R-tq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-ban",
+      "true": [
+        "R-xg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bap",
+      "true": [
+        "R-ba"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-baq",
+      "true": [
+        "R-dt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bar",
+      "true": [
+        "R-uv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bat",
+      "true": [
+        "R-bpt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bav",
+      "true": [
+        "R-fx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bbb",
+      "true": [
+        "R-bkk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bbh",
+      "true": [
+        "R-bez"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bbi",
+      "true": [
+        "R-bjv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bbj",
+      "true": [
+        "R-cp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bbm",
+      "true": [
+        "R-nf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bbn",
+      "true": [
+        "R-ua"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bbp",
+      "true": [
+        "R-xh"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bbx",
+      "true": [
+        "R-mq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bcd",
+      "true": [
+        "R-dk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bcf",
+      "true": [
+        "R-gd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bcg",
+      "true": [
+        "R-do"
+      ],
+      "pick": [
+        "R-do"
+      ],
+      "p": 0.75185640967571
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bck",
+      "true": [
+        "R-bpe"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bcl",
+      "true": [
+        "R-bny"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bcp",
+      "true": [
+        "R-re"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bcq",
+      "true": [
+        "R-hk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bcr",
+      "true": [
+        "R-baf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bcx",
+      "true": [
+        "R-pw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bcy",
+      "true": [
+        "R-ss"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bdd",
+      "true": [
+        "R-lb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bdi",
+      "true": [
+        "R-beq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bdl",
+      "true": [
+        "R-bjc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bdo",
+      "true": [
+        "R-bpy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bdq",
+      "true": [
+        "R-bhp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bdr",
+      "true": [
+        "R-bng"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bdu",
+      "true": [
+        "R-bq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bdx",
+      "true": [
+        "R-fd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bdz",
+      "true": [
+        "R-es"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bef",
+      "true": [
+        "R-bh"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-beg",
+      "true": [
+        "R-cw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bei",
+      "true": [
+        "R-po"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bej",
+      "true": [
+        "R-bbe"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-beo",
+      "true": [
+        "R-th"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bep",
+      "true": [
+        "R-oi"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bev",
+      "true": [
+        "R-ce"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bfg",
+      "true": [
+        "R-bmd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bfk",
+      "true": [
+        "R-pq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bfo",
+      "true": [
+        "R-ht"
+      ],
+      "pick": [
+        "R-ht"
+      ],
+      "p": 0.575218431770492
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bft",
+      "true": [
+        "R-bkc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bfv",
+      "true": [
+        "R-bay"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bfx",
+      "true": [
+        "R-wb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bfy",
+      "true": [
+        "R-tc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bgc",
+      "true": [
+        "R-kk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bgk",
+      "true": [
+        "R-zm"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bgx",
+      "true": [
+        "R-bmu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bgy",
+      "true": [
+        "R-ct"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bha",
+      "true": [
+        "R-bap"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhd",
+      "true": [
+        "R-bkv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhf",
+      "true": [
+        "R-tf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhh",
+      "true": [
+        "R-bnl"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhi",
+      "true": [
+        "R-fa"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhj",
+      "true": [
+        "R-na"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhm",
+      "true": [
+        "R-jd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhn",
+      "true": [
+        "R-bcc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhu",
+      "true": [
+        "R-bl"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhv",
+      "true": [
+        "R-xt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bhz",
+      "true": [
+        "R-kq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bib",
+      "true": [
+        "R-oy"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bie",
+      "true": [
+        "R-bat"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bih",
+      "true": [
+        "R-baj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bij",
+      "true": [
+        "R-blq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-biq",
+      "true": [
+        "R-ga"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-biv",
+      "true": [
+        "R-mr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bja",
+      "true": [
+        "R-bhv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bjb",
+      "true": [
+        "R-ow"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bjf",
+      "true": [
+        "R-bgz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bjq",
+      "true": [
+        "R-bba"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bjs",
+      "true": [
+        "R-bmv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bju",
+      "true": [
+        "R-mx"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bjy",
+      "true": [
+        "R-fg",
+        "R-va"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bke",
+      "true": [
+        "R-dc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bkg",
+      "true": [
+        "R-kl"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bkm",
+      "true": [
+        "R-ble"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bkq",
+      "true": [
+        "R-ov"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bkr",
+      "true": [
+        "R-zv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bkv",
+      "true": [
+        "R-bgg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bkx",
+      "true": [
+        "R-bml"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bla",
+      "true": [
+        "R-bc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-blc",
+      "true": [
+        "R-mv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-blf",
+      "true": [
+        "R-t"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bli",
+      "true": [
+        "R-bip"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-blj",
+      "true": [
+        "R-bno"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bll",
+      "true": [
+        "R-kz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-blr",
+      "true": [
+        "R-pn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-blz",
+      "true": [
+        "R-oa"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bma",
+      "true": [
+        "R-bnz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bmc",
+      "true": [
+        "R-x"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bmh",
+      "true": [
+        "R-bdj"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bml",
+      "true": [
+        "R-tt"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bms",
+      "true": [
+        "R-gs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bmt",
+      "true": [
+        "R-bcz"
+      ],
+      "pick": [
+        "R-bcz"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bmu",
+      "true": [
+        "R-vu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bmv",
+      "true": [
+        "R-vg"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bmx",
+      "true": [
+        "R-bod"
+      ],
+      "pick": [
+        "R-jw"
+      ],
+      "p": 0.5864681789508226
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bmz",
+      "true": [
+        "R-vd"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bnb",
+      "true": [
+        "R-te"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bnf",
+      "true": [
+        "R-uz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bnh",
+      "true": [
+        "R-bpv"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bnk",
+      "true": [
+        "R-bkb"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bnm",
+      "true": [
+        "R-fl"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bnr",
+      "true": [
+        "R-wp"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bnt",
+      "true": [
+        "R-blz"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bnw",
+      "true": [
+        "R-bgs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bny",
+      "true": [
+        "R-qq"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-boc",
+      "true": [
+        "R-pk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-boe",
+      "true": [
+        "R-ob"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-boj",
+      "true": [
+        "R-ban"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bol",
+      "true": [
+        "R-yk"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bos",
+      "true": [
+        "R-bei"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-boz",
+      "true": [
+        "R-tn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bpd",
+      "true": [
+        "R-lw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bpf",
+      "true": [
+        "R-bes"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bpg",
+      "true": [
+        "R-ut"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-abt-buy",
+      "id": "L-bph",
+      "true": [
+        "R-hu"
+      ],
+      "pick": [],
+      "p": null
+    }
+  ]
+}

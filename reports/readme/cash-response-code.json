@@ -1,0 +1,78 @@
+{
+ "model": "matchev-0.1.0",
+ "answers": {
+  "cash": {
+   "type": "match",
+   "groups": [
+    {
+     "from": [
+      "PAY-9"
+     ],
+     "to": [
+      "INV-101",
+      "INV-102"
+     ],
+     "p": 0.8,
+     "adjustments": [
+      {
+       "type": "withholding_tax",
+       "on": "INV-101",
+       "amount": 10000.0
+      },
+      {
+       "type": "withholding_tax",
+       "on": "INV-102",
+       "amount": 5000.0
+      },
+      {
+       "type": "bank_fee",
+       "amount": 25.0
+      }
+     ],
+     "open": {},
+     "residual": 0.0,
+     "alternatives": []
+    },
+    {
+     "from": [
+      "PAY-14"
+     ],
+     "to": [
+      "INV-103"
+     ],
+     "p": 0.77,
+     "adjustments": [],
+     "open": {
+      "INV-103": 9000.0
+     },
+     "residual": 0.0,
+     "alternatives": []
+    }
+   ],
+   "unmatched": {
+    "from": [
+     {
+      "id": "PAY-15",
+      "reason": "no_match"
+     }
+    ],
+    "to": []
+   }
+  }
+ },
+ "usage": {
+  "records": 7,
+  "candidates": 9,
+  "settled_by_code": 0,
+  "record_questions": 0,
+  "group_questions": 0,
+  "seconds": 0.002,
+  "seconds_by_layer": {
+   "candidates": 0.001,
+   "proposals": 0.001,
+   "judgment": 0.0,
+   "assignment": 0.0,
+   "verification": 0.0
+  }
+ }
+}

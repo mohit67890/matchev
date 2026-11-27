@@ -1,0 +1,52 @@
+{
+  "config": {
+    "dataset": "leipzig-amazon-google",
+    "source": {
+      "url": "https://dbs.uni-leipzig.de/files/datasets/Amazon-GoogleProducts.zip",
+      "sha256": "fcd72e223d51ce5b0d6b1d68034a438ba95cf2940431e209a57910b067cc4811",
+      "licence": "CC-BY-4.0, as stated by the Leipzig database group (Prof. Erhard Rahm), January 2019",
+      "attribution": "K\u00f6pcke, Thor, Rahm: Evaluation of entity resolution approaches on real-world match problems. PVLDB 3(1), 2010. https://dbs.uni-leipzig.de/research/projects/benchmark-datasets-for-entity-resolution",
+      "training_admitted": false,
+      "truth_note": "complete mapping between the two tables"
+    },
+    "baseline": "rules",
+    "blocking_k": 30,
+    "embed": null,
+    "commit": "0d82f3e-dirty",
+    "records": 4589
+  },
+  "metrics": {
+    "groups_truth": 1105,
+    "groups_predicted": 120,
+    "precision": 0.3833,
+    "recall": 0.0416,
+    "f1": 0.0751,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_truth_groups": 0.0
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.5167,
+    "per_family": {
+      "leipzig-amazon-google": {
+        "correct": 46,
+        "total": 1105,
+        "accuracy": 0.0416
+      },
+      "leipzig-amazon-google-unmatched": {
+        "correct": 2081,
+        "total": 2185,
+        "accuracy": 0.9524
+      }
+    },
+    "blocking_recall": 0.9954,
+    "candidates_per_record": 58.2,
+    "violations": 0,
+    "seconds_per_1k_records": 0.3802,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0
+  },
+  "violation_examples": []
+}

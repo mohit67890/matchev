@@ -1,0 +1,52 @@
+{
+  "config": {
+    "dataset": "gleif-duplicates",
+    "source": {
+      "url": "https://goldencopy.gleif.org/storage/golden-copy-files/2026/11/25/1305242/20261125-0000-gleif-goldencopy-lei2-golden-copy.csv.zip",
+      "sha256": "2dbd9afef40b6ac6b3f32aaf4af0f19d7d674f26d017716cb2d4a423835cc59a",
+      "licence": "CC0 1.0, GLEIF LEI Data Terms of Use (https://www.gleif.org/en/meta/lei-data-terms-of-use)",
+      "attribution": "GLEIF Golden Copy, 2026-11-25 publication (Level 1 LEI-CDF 3.1 and Level 2 RR-CDF)",
+      "training_admitted": false,
+      "truth_note": "GLEIF's own DUPLICATE flags (test half by hash of the surviving LEI); unflagged duplicates among the hard negatives count as non-matches"
+    },
+    "baseline": "oracle",
+    "blocking_k": 30,
+    "embed": "BAAI/bge-small-en-v1.5",
+    "commit": "0d82f3e-dirty",
+    "records": 11348
+  },
+  "metrics": {
+    "groups_truth": 3125,
+    "groups_predicted": 3125,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auto_accept_at_99_precision": {
+      "threshold": 1.0,
+      "share_of_truth_groups": 1.0
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.0,
+    "per_family": {
+      "gleif-duplicates": {
+        "correct": 3125,
+        "total": 3125,
+        "accuracy": 1.0
+      },
+      "gleif-duplicates-negative": {
+        "correct": 5032,
+        "total": 5032,
+        "accuracy": 1.0
+      }
+    },
+    "blocking_recall": 0.9878,
+    "candidates_per_record": 72.3,
+    "violations": 0,
+    "seconds_per_1k_records": 8.2198,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0
+  },
+  "violation_examples": []
+}

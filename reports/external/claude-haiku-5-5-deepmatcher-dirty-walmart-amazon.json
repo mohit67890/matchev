@@ -1,0 +1,2805 @@
+{
+ "config": {
+  "chooser": "claude-haiku-5-5",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "eval_set": "deepmatcher-dirty-walmart-amazon",
+  "file": "data/fast/eval.jsonl.gz",
+  "questions": 300,
+  "usd_so_far": 1.0141
+ },
+ "metrics": {
+  "questions": 300,
+  "with_match": 105,
+  "shortlist_recall": 1.0,
+  "accuracy": 0.6033,
+  "accuracy_with_match": 0.981,
+  "accuracy_no_match": 0.4,
+  "auto_accept_at_99_precision": {
+   "threshold": null,
+   "share_of_matched_records": 0.0
+  },
+  "at_fixed_p": {
+   "0.95": {
+    "coverage": 0.6857,
+    "precision": 0.8472
+   },
+   "0.99": {
+    "coverage": 0.0,
+    "precision": null
+   }
+  },
+  "ece": 0.1391,
+  "unreadable_or_failed": 0
+ },
+ "questions": [
+  {
+   "id": "L-c",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-f",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-i",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-nre"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-j",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bzu"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-z",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-bf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-pto"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-bi",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-yvv"
+   ],
+   "pick": [
+    "R-yvv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bj",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-iwn"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-bk",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-cp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-rir"
+   ],
+   "pick": [
+    "R-rir"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bfra"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-de",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-dp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-jnc"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-ds",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-du",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bdzz"
+   ],
+   "pick": [
+    "R-bdzz"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-dy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bfzk"
+   ],
+   "pick": [
+    "R-bfzk"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ep",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ojx"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-ez",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-nw"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-fj",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-lvr"
+   ],
+   "pick": [
+    "R-lvr"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-fv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-exm"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-fz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bcid"
+   ],
+   "pick": [
+    "R-bcid"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-go",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-gs",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ydf"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-hb",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "L-hv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-iy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-qkr"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-jd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bamy"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-jh",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-rhl"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-jk",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-epq"
+   ],
+   "pick": [
+    "R-epq"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-js",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bcvt"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-kv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-xzv"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-kz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bcoo",
+    "R-dyp",
+    "R-tjw"
+   ],
+   "pick": [
+    "R-dyp"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-lo",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bvj"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-lv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-ma",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bcgk"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-mp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-mz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ptq"
+   ],
+   "pick": [
+    "R-ptq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-nd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-kzd"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ne",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bcio"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-nr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bajz"
+   ],
+   "pick": [
+    "R-bajz"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-nt",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-hnz"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-nw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-jut"
+   ],
+   "pick": [
+    "R-ues"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-od",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ktk"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-ok",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-hap"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-oo",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-njx"
+   ],
+   "pick": [
+    "R-njx"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-pg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-xgt"
+   ],
+   "pick": [
+    "R-xgt"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-pr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-pw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-tap"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-qx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bczf"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-qz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bbaz"
+   ],
+   "pick": [
+    "R-bbaz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-rc",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-rd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-ro",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ijk"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-sb",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-se",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bbx",
+    "R-mqj"
+   ],
+   "pick": [
+    "R-bbx"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-si",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-uzc"
+   ],
+   "pick": [
+    "R-uzc"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-sk",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-mcm"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-sm",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-hgn"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-sr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-dix"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-sv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-rds"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-tg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-vbn"
+   ],
+   "pick": [
+    "R-vbn"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-tm",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-siz"
+   ],
+   "pick": [
+    "R-siz"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-tw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bbzz"
+   ],
+   "pick": [
+    "R-bbzz"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-uv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-oan"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-va",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ety"
+   ],
+   "pick": [
+    "R-ety"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-vb",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-vf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-iod"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-vg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-gnp"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-vi",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-lmz"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-vv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-evt"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-wp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-wv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-tfd"
+   ],
+   "pick": [
+    "R-tfd"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-xk",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-xm",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-sqj"
+   ],
+   "pick": [
+    "R-sqj"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-xp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-xx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-xy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-hvu"
+   ],
+   "pick": [
+    "R-hvu"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-yl",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ctq"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-yx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-ze",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-uts"
+   ],
+   "pick": [
+    "R-uts"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-zw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-mj",
+    "R-pdw"
+   ],
+   "pick": [
+    "R-mj"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-bak",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-bbx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-gzw",
+    "R-nrx"
+   ],
+   "pick": [
+    "R-gzw"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-bch",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-beuy"
+   ],
+   "pick": [
+    "R-beuy"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-bct",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-oro"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-bcz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-bdk",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-bdo",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-bfi",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ofd"
+   ],
+   "pick": [
+    "R-ofd"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-bfj",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-bgl",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-jyv"
+   ],
+   "pick": [
+    "R-jyv"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-bha",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-hwa"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-bhi",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-fez"
+   ],
+   "pick": [
+    "R-fez"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-bht",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-pkt"
+   ],
+   "pick": [
+    "R-pkt"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bjq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ooy"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-bjs",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-mzc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bjv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-bjw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bfwg"
+   ],
+   "pick": [
+    "R-bfwg"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-bjx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ytj"
+   ],
+   "pick": [
+    "R-ytj"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-bkh",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-vdp"
+   ],
+   "pick": [
+    "R-vdp"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-bkm",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bcnp"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-bkn",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bgoj",
+    "R-swb"
+   ],
+   "pick": [
+    "R-swb"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-blf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-oqi"
+   ],
+   "pick": [
+    "R-oqi"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-blg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-bli",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-htz"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-bls",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-uqz"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-bly",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-xjl"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-blz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-iah"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-bmd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-rwc"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-bmt",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ssm"
+   ],
+   "pick": [
+    "R-ssm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bna",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-dod"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-bnq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ohp"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-bns",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bcov"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-bny",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-bof",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-bok",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-dhm"
+   ],
+   "pick": [
+    "R-dhm"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-bps",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-upi"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-bqa",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ncc"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-bqr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-rop"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-bqv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-yfe"
+   ],
+   "pick": [
+    "R-yfe"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-brb",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-qhq"
+   ],
+   "pick": [
+    "R-qhq"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-brh",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-yyl"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-brr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-kiv"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-brz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-uao"
+   ],
+   "pick": [
+    "R-uao"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bsa",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-uqx"
+   ],
+   "pick": [
+    "R-uqx"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-bse",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-bsk",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-dmn"
+   ],
+   "pick": [
+    "R-dmn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bsz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-rkf",
+    "R-ucj"
+   ],
+   "pick": [
+    "R-rkf"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-btg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-umq"
+   ],
+   "pick": [
+    "R-umq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-btt",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-dpp"
+   ],
+   "pick": [
+    "R-dpp"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bui",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-buj",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-zda"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-bul",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-cvk"
+   ],
+   "pick": [
+    "R-cvk"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-buv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-baos"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-bvd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-bvl",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bfiy"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-bvm",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-hvw"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bvq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-hqt"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-bvt",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bero"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-bwd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-bwf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bbhe"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-bwn",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-kaa"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-bwy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bdws"
+   ],
+   "pick": [
+    "R-bdws"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bxl",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ttw"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-bxp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-qea"
+   ],
+   "pick": [
+    "R-qea"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bxy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-bxz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.5
+  },
+  {
+   "id": "L-byd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-rhc"
+   ],
+   "pick": [
+    "R-rhc"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-byy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-bzk",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.92
+  },
+  {
+   "id": "L-bzw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.95
+  },
+  {
+   "id": "L-bzx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-uyt"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-can",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-cap",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-caw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bcyg"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-cbb",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bcbi"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-cbf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-cbg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-lzr"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-cbn",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-kbj"
+   ],
+   "pick": [
+    "R-kbj"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cbr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-wla"
+   ],
+   "pick": [
+    "R-wla"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-ccc",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-hr"
+   ],
+   "pick": [
+    "R-hr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ccp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ord"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-ccq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.45
+  },
+  {
+   "id": "L-cct",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-gbx"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ccy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-znb"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-cda",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ghh"
+   ],
+   "pick": [
+    "R-ghh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cdv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-tro"
+   ],
+   "pick": [
+    "R-tro"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ceh",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bfkb"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-cel",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-lse"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-cem",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-kpj"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-cex",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-cfe",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-hmt"
+   ],
+   "pick": [
+    "R-hmt"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-cfi",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-cfv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-baty"
+   ],
+   "pick": [
+    "R-baty"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-cfx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-wai"
+   ],
+   "pick": [
+    "R-wai"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cgh",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-tnr"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-cgq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-tip"
+   ],
+   "pick": [
+    "R-tip"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-chi",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-gue"
+   ],
+   "pick": [
+    "R-gue"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-chp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-kux"
+   ],
+   "pick": [
+    "R-kux"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-chu",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-chy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-chz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-tsm"
+   ],
+   "pick": [
+    "R-tsm"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cim",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ikn"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-cin",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-cir",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-rey"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-cis",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bafw",
+    "R-bclk"
+   ],
+   "pick": [
+    "R-bclk"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-cjc",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-rfv"
+   ],
+   "pick": [
+    "R-rfv"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cje",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ubg"
+   ],
+   "pick": [
+    "R-ubg"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-cjf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-cjq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-pwn"
+   ],
+   "pick": [
+    "R-pwn"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cjr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-ckn",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-dqt"
+   ],
+   "pick": [
+    "R-dqt"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-ckv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-neq"
+   ],
+   "pick": [
+    "R-neq"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-clc",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-byn"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-cld",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ooi"
+   ],
+   "pick": [
+    "R-ooi"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-clm",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-tkr"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-clq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-clu",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-yop"
+   ],
+   "pick": [
+    "R-yop"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-clw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-szx"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-cmv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-cnv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-cnx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bbyb",
+    "R-xiu"
+   ],
+   "pick": [
+    "R-bbyb"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-cob",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-vux"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-cog",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-gwf"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-col",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bdei"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-coo",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-coy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-balu"
+   ],
+   "pick": [
+    "R-balu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cpa",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-rxj"
+   ],
+   "pick": [
+    "R-rxj"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cpo",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-hjo"
+   ],
+   "pick": [
+    "R-hjo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cpr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-cqc",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bcko"
+   ],
+   "pick": [
+    "R-bcko"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-cqd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-hwn"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-cqi",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ccf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-crg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-baca",
+    "R-oss",
+    "R-vsv"
+   ],
+   "pick": [
+    "R-oss"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-crr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ekw"
+   ],
+   "pick": [
+    "R-ekw"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-csb",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.72
+  },
+  {
+   "id": "L-csd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-djl"
+   ],
+   "pick": [
+    "R-djl"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ctg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-hqi"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-cto",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-gnv"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-ctw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-mlm"
+   ],
+   "pick": [
+    "R-mlm"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-cui",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-rtz"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-cun",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bale"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-cuy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bfxy"
+   ],
+   "pick": [
+    "R-bfxy"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-cvg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.92
+  },
+  {
+   "id": "L-cvi",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bcta"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-cvq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-cvu",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ely"
+   ],
+   "pick": [
+    "R-ely"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cvv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-nks"
+   ],
+   "pick": [
+    "R-nks"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-cwb",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-uap"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-cwe",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-wsl"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-cwl",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "L-cwq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-qjq"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-cwr",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-stc"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-cws",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-fng"
+   ],
+   "pick": [
+    "R-fng"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cwx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-uwu"
+   ],
+   "pick": [
+    "R-uwu"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cxj",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-pys"
+   ],
+   "pick": [
+    "R-pys"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-cxy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bdko"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-cya",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-cye",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-cyw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-czm",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-rau"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-czn",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-beik"
+   ],
+   "pick": [
+    "R-beik"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-czo",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-qrw"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-dad",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bccz"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-dal",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-myf"
+   ],
+   "pick": [
+    "R-myf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dav",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bdew"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-daz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-dbi",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bbzh",
+    "R-bfix",
+    "R-fht"
+   ],
+   "pick": [
+    "R-fht"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-dbm",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-tl"
+   ],
+   "pick": [
+    "R-tl"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dbn",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-lgq",
+    "R-mmc"
+   ],
+   "pick": [
+    "R-lgq"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-dbs",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bgml"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-dcf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-dcj",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-cty"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ddk",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.4
+  },
+  {
+   "id": "L-ddy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ijw"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-dek",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-cgm"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-dep",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-mbw"
+   ],
+   "pick": [
+    "R-mbw"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dgg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-dgn",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-vjz"
+   ],
+   "pick": [
+    "R-vjz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dha",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-mas"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-dhb",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-lue"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-dhc",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-sw"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-dhq",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-ktp"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-dhv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-zmm"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-dia",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-gwt"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-dig",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-dih",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bboc"
+   ],
+   "pick": [
+    "R-bboc"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dil",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "L-dim",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-yyr"
+   ],
+   "pick": [
+    "R-yyr"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-diu",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-rpw"
+   ],
+   "pick": [
+    "R-rpw"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-dje",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-djg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-yjy"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-dlf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-dlg",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-dlh",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-dmd",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-wuw"
+   ],
+   "pick": [
+    "R-wuw"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-dmf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.7
+  },
+  {
+   "id": "L-dml",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-dna",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-xpu"
+   ],
+   "pick": [
+    "R-spq"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-dns",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-jrn"
+   ],
+   "pick": [
+    "R-jrn"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-dog",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-kug"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dol",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-jog"
+   ],
+   "pick": [
+    "R-jog"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-dop",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-ddy"
+   ],
+   "pick": [
+    "R-ddy"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-dpa",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-dpp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-qyy"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-dpx",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-kiq"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-dpy",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-yvf"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-dqf",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-dqp",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-dyb"
+   ],
+   "pick": [
+    "R-dyb"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-dqv",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-qgt"
+   ],
+   "pick": [
+    "R-qgt"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-dqw",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-bamn"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-dre",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-cof"
+   ],
+   "pick": [
+    "R-cof"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-drh",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "L-dri",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-fqs"
+   ],
+   "pick": [
+    "R-fqs"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-drk",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-kbo"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-drt",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-dso",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-doq"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-dsz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-gvl"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-dtb",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [
+    "R-bfex"
+   ],
+   "pick": [
+    "R-bfex"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-dtz",
+   "case": "deepmatcher-dirty-walmart-amazon",
+   "true": [],
+   "pick": [
+    "R-vfe"
+   ],
+   "p": 0.35
+  }
+ ]
+}

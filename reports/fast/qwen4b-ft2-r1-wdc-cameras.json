@@ -1,0 +1,2704 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "wdc-cameras",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "77fd3d7-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "torch",
+    "adapter": "/workspace/out/train/best",
+    "temperature": 1.3133,
+    "rotations": 1,
+    "tokens_per_question": 2683
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 194,
+    "shortlist_recall": 0.933,
+    "accuracy": 0.3033,
+    "accuracy_with_match": 0.067,
+    "accuracy_no_match": 0.7358,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_matched_records": 0.0
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.0,
+        "precision": null
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.2588,
+    "seconds_per_question": 0.218
+  },
+  "questions": [
+    {
+      "case": "wdc-cameras",
+      "id": "L-a",
+      "true": [
+        "R-bjg"
+      ],
+      "pick": [],
+      "p": 0.49604324766909597
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-b",
+      "true": [
+        "R-ms"
+      ],
+      "pick": [],
+      "p": 0.7057744370421388
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-c",
+      "true": [
+        "R-lk"
+      ],
+      "pick": [],
+      "p": 0.36321884395374465
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-e",
+      "true": [
+        "R-yd"
+      ],
+      "pick": [
+        "R-bfx"
+      ],
+      "p": 0.4780567924330405
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-f",
+      "true": [
+        "R-bhp"
+      ],
+      "pick": [],
+      "p": 0.561386196200501
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-g",
+      "true": [
+        "R-hk"
+      ],
+      "pick": [],
+      "p": 0.5098589904113804
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-h",
+      "true": [],
+      "pick": [],
+      "p": 0.6850953004526124
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-i",
+      "true": [
+        "R-bgi"
+      ],
+      "pick": [],
+      "p": 0.425538826665938
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-j",
+      "true": [],
+      "pick": [],
+      "p": 0.5981212335572882
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-k",
+      "true": [],
+      "pick": [],
+      "p": 0.43710339288253486
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-l",
+      "true": [
+        "R-rd"
+      ],
+      "pick": [],
+      "p": 0.5028430117244805
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-m",
+      "true": [
+        "R-bcw"
+      ],
+      "pick": [],
+      "p": 0.43359909171719013
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-o",
+      "true": [],
+      "pick": [],
+      "p": 0.6407426217277113
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-p",
+      "true": [],
+      "pick": [],
+      "p": 0.7343007113847084
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-r",
+      "true": [
+        "R-a",
+        "R-lr"
+      ],
+      "pick": [],
+      "p": 0.4915942978585534
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-s",
+      "true": [],
+      "pick": [],
+      "p": 0.5898816395903294
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-t",
+      "true": [],
+      "pick": [],
+      "p": 0.6424449323746174
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-u",
+      "true": [
+        "R-do",
+        "R-ei"
+      ],
+      "pick": [],
+      "p": 0.6387739294581555
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-v",
+      "true": [
+        "R-nb",
+        "R-qq"
+      ],
+      "pick": [],
+      "p": 0.46693326498192567
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-w",
+      "true": [],
+      "pick": [
+        "R-c"
+      ],
+      "p": 0.4966468678465116
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-z",
+      "true": [
+        "R-bbc",
+        "R-zf"
+      ],
+      "pick": [],
+      "p": 0.7641792303329414
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bb",
+      "true": [
+        "R-bf"
+      ],
+      "pick": [],
+      "p": 0.3494283407216013
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bd",
+      "true": [
+        "R-bfp"
+      ],
+      "pick": [],
+      "p": 0.5090896635145531
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-be",
+      "true": [
+        "R-bch"
+      ],
+      "pick": [],
+      "p": 0.3341256015169021
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bj",
+      "true": [],
+      "pick": [],
+      "p": 0.6047717958978568
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bk",
+      "true": [],
+      "pick": [
+        "R-rb"
+      ],
+      "p": 0.38994851494116284
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bl",
+      "true": [
+        "R-pl"
+      ],
+      "pick": [],
+      "p": 0.6552834036794172
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bm",
+      "true": [
+        "R-mb"
+      ],
+      "pick": [],
+      "p": 0.6139481657059949
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bn",
+      "true": [],
+      "pick": [],
+      "p": 0.49513133371015233
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bo",
+      "true": [],
+      "pick": [],
+      "p": 0.5002946646675493
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bq",
+      "true": [
+        "R-bjs"
+      ],
+      "pick": [],
+      "p": 0.7433203770854324
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-br",
+      "true": [],
+      "pick": [],
+      "p": 0.5308328723296702
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bs",
+      "true": [
+        "R-bjl"
+      ],
+      "pick": [],
+      "p": 0.40663100959217385
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bt",
+      "true": [
+        "R-yj"
+      ],
+      "pick": [],
+      "p": 0.37068521057295
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bu",
+      "true": [],
+      "pick": [],
+      "p": 0.6404360579496362
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bv",
+      "true": [],
+      "pick": [],
+      "p": 0.38356519564008945
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bw",
+      "true": [
+        "R-biu"
+      ],
+      "pick": [],
+      "p": 0.811404760159669
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-bx",
+      "true": [
+        "R-bgg"
+      ],
+      "pick": [],
+      "p": 0.8604421343655569
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-by",
+      "true": [
+        "R-rx",
+        "R-xc"
+      ],
+      "pick": [],
+      "p": 0.33932512029680345
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cd",
+      "true": [
+        "R-by"
+      ],
+      "pick": [],
+      "p": 0.6866574053254073
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cf",
+      "true": [
+        "R-vj"
+      ],
+      "pick": [
+        "R-vj"
+      ],
+      "p": 0.40534300048287586
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cg",
+      "true": [],
+      "pick": [],
+      "p": 0.45941902893679976
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ch",
+      "true": [],
+      "pick": [],
+      "p": 0.38056593145770207
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ci",
+      "true": [
+        "R-rg"
+      ],
+      "pick": [],
+      "p": 0.545079633444887
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cj",
+      "true": [
+        "R-bjp",
+        "R-ea"
+      ],
+      "pick": [],
+      "p": 0.48318857712194574
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ck",
+      "true": [],
+      "pick": [],
+      "p": 0.6059351585185371
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cl",
+      "true": [
+        "R-md"
+      ],
+      "pick": [],
+      "p": 0.8264587214995592
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cm",
+      "true": [],
+      "pick": [],
+      "p": 0.42350342030311744
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cn",
+      "true": [
+        "R-qo"
+      ],
+      "pick": [],
+      "p": 0.31916869616066784
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cp",
+      "true": [
+        "R-ca",
+        "R-pk"
+      ],
+      "pick": [],
+      "p": 0.31427361982986074
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cq",
+      "true": [],
+      "pick": [],
+      "p": 0.6660475093901391
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cr",
+      "true": [],
+      "pick": [],
+      "p": 0.5969869996694107
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ct",
+      "true": [
+        "R-gb"
+      ],
+      "pick": [],
+      "p": 0.7424267747949607
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cu",
+      "true": [],
+      "pick": [
+        "R-db"
+      ],
+      "p": 0.37818226521221004
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cv",
+      "true": [
+        "R-vz"
+      ],
+      "pick": [],
+      "p": 0.9235580834381046
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cx",
+      "true": [
+        "R-gy",
+        "R-kk"
+      ],
+      "pick": [
+        "R-gy"
+      ],
+      "p": 0.3152271920677637
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cy",
+      "true": [
+        "R-ks"
+      ],
+      "pick": [],
+      "p": 0.5907707021278689
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-cz",
+      "true": [
+        "R-il"
+      ],
+      "pick": [
+        "R-bgr"
+      ],
+      "p": 0.46797349596101356
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-da",
+      "true": [
+        "R-biu"
+      ],
+      "pick": [],
+      "p": 0.7486598758410303
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dc",
+      "true": [
+        "R-se",
+        "R-t"
+      ],
+      "pick": [],
+      "p": 0.5949536529499503
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dd",
+      "true": [
+        "R-bgo"
+      ],
+      "pick": [],
+      "p": 0.9369259019890591
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-de",
+      "true": [
+        "R-bhz"
+      ],
+      "pick": [
+        "R-bhz"
+      ],
+      "p": 0.4261138070646197
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-df",
+      "true": [
+        "R-bgr"
+      ],
+      "pick": [],
+      "p": 0.7701127662697278
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dg",
+      "true": [
+        "R-lu"
+      ],
+      "pick": [],
+      "p": 0.5222107664636718
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dh",
+      "true": [
+        "R-sl",
+        "R-vl"
+      ],
+      "pick": [],
+      "p": 0.5884988379933597
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-di",
+      "true": [
+        "R-bay"
+      ],
+      "pick": [],
+      "p": 0.7429251468357657
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dj",
+      "true": [],
+      "pick": [],
+      "p": 0.5836013665717645
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dk",
+      "true": [
+        "R-bgo"
+      ],
+      "pick": [],
+      "p": 0.9454237891012267
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dl",
+      "true": [],
+      "pick": [
+        "R-uz"
+      ],
+      "p": 0.44955744293448696
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dm",
+      "true": [
+        "R-bjy"
+      ],
+      "pick": [],
+      "p": 0.7941744750486046
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dn",
+      "true": [
+        "R-vs"
+      ],
+      "pick": [],
+      "p": 0.5004404818622799
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-do",
+      "true": [
+        "R-bv"
+      ],
+      "pick": [],
+      "p": 0.6344166638660503
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dp",
+      "true": [
+        "R-dy",
+        "R-yr"
+      ],
+      "pick": [],
+      "p": 0.5017963154074995
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dq",
+      "true": [
+        "R-bjg"
+      ],
+      "pick": [],
+      "p": 0.4339085620797705
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dr",
+      "true": [],
+      "pick": [],
+      "p": 0.9347219218128637
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ds",
+      "true": [],
+      "pick": [],
+      "p": 0.6173667463493026
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dv",
+      "true": [
+        "R-xf"
+      ],
+      "pick": [],
+      "p": 0.37222706998738186
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dw",
+      "true": [
+        "R-fj"
+      ],
+      "pick": [],
+      "p": 0.48049211987646434
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-dz",
+      "true": [
+        "R-rb"
+      ],
+      "pick": [],
+      "p": 0.42861854792445
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-eb",
+      "true": [
+        "R-ch"
+      ],
+      "pick": [],
+      "p": 0.6284114253526786
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ed",
+      "true": [
+        "R-bcp"
+      ],
+      "pick": [],
+      "p": 0.4987317102967276
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ee",
+      "true": [],
+      "pick": [],
+      "p": 0.2985922999991469
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ef",
+      "true": [],
+      "pick": [],
+      "p": 0.4696204947547754
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-eg",
+      "true": [
+        "R-bhs"
+      ],
+      "pick": [],
+      "p": 0.5338462692413877
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-eh",
+      "true": [
+        "R-bbj"
+      ],
+      "pick": [
+        "R-up"
+      ],
+      "p": 0.44702814093428644
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ei",
+      "true": [
+        "R-qb"
+      ],
+      "pick": [],
+      "p": 0.27438428665846104
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ej",
+      "true": [
+        "R-oi"
+      ],
+      "pick": [],
+      "p": 0.4864804770909823
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ek",
+      "true": [
+        "R-yl"
+      ],
+      "pick": [],
+      "p": 0.564079881447706
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-el",
+      "true": [
+        "R-sw"
+      ],
+      "pick": [
+        "R-bgt"
+      ],
+      "p": 0.3647429654080872
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-em",
+      "true": [],
+      "pick": [
+        "R-gk"
+      ],
+      "p": 0.36986528577156286
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-en",
+      "true": [],
+      "pick": [
+        "R-ia"
+      ],
+      "p": 0.5105658868574647
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-eo",
+      "true": [
+        "R-yh"
+      ],
+      "pick": [],
+      "p": 0.9310058624465002
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ep",
+      "true": [
+        "R-bau",
+        "R-ov"
+      ],
+      "pick": [],
+      "p": 0.766710771544301
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-eq",
+      "true": [
+        "R-bhg"
+      ],
+      "pick": [],
+      "p": 0.8483337264439379
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-er",
+      "true": [
+        "R-eq"
+      ],
+      "pick": [],
+      "p": 0.855178188745058
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-es",
+      "true": [],
+      "pick": [
+        "R-bdz"
+      ],
+      "p": 0.37967122600303144
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-et",
+      "true": [],
+      "pick": [],
+      "p": 0.43272457024273037
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-eu",
+      "true": [
+        "R-beh",
+        "R-bhh"
+      ],
+      "pick": [],
+      "p": 0.6899506628050188
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ev",
+      "true": [],
+      "pick": [],
+      "p": 0.5908083839027335
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ex",
+      "true": [],
+      "pick": [],
+      "p": 0.37975001204001896
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ey",
+      "true": [],
+      "pick": [
+        "R-bae"
+      ],
+      "p": 0.36965337698807227
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ez",
+      "true": [
+        "R-hi"
+      ],
+      "pick": [],
+      "p": 0.5149652651727507
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fa",
+      "true": [
+        "R-xy"
+      ],
+      "pick": [],
+      "p": 0.5537442913933652
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fb",
+      "true": [],
+      "pick": [],
+      "p": 0.612972523642846
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fd",
+      "true": [
+        "R-bff"
+      ],
+      "pick": [],
+      "p": 0.8509039734716214
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ff",
+      "true": [
+        "R-bb"
+      ],
+      "pick": [],
+      "p": 0.7131828329266735
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fh",
+      "true": [],
+      "pick": [],
+      "p": 0.6192133806711968
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fi",
+      "true": [
+        "R-dm"
+      ],
+      "pick": [],
+      "p": 0.45669065687939653
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fj",
+      "true": [
+        "R-bjq"
+      ],
+      "pick": [],
+      "p": 0.8536328834550946
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fk",
+      "true": [
+        "R-bbf",
+        "R-biw"
+      ],
+      "pick": [],
+      "p": 0.30328258049434104
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fl",
+      "true": [
+        "R-bha"
+      ],
+      "pick": [],
+      "p": 0.3032942527835293
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fm",
+      "true": [],
+      "pick": [],
+      "p": 0.48402404759197076
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fo",
+      "true": [
+        "R-fi"
+      ],
+      "pick": [],
+      "p": 0.8046025618665954
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fp",
+      "true": [],
+      "pick": [],
+      "p": 0.8849214442158087
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fq",
+      "true": [
+        "R-up"
+      ],
+      "pick": [],
+      "p": 0.5117066442819831
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fr",
+      "true": [
+        "R-rp"
+      ],
+      "pick": [],
+      "p": 0.8217065815569706
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fs",
+      "true": [
+        "R-baf"
+      ],
+      "pick": [],
+      "p": 0.42787748691764904
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ft",
+      "true": [
+        "R-bcr"
+      ],
+      "pick": [],
+      "p": 0.5677264825516645
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fu",
+      "true": [
+        "R-ob",
+        "R-zg"
+      ],
+      "pick": [],
+      "p": 0.8929054060640036
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fw",
+      "true": [
+        "R-je",
+        "R-xk"
+      ],
+      "pick": [],
+      "p": 0.5401349774520592
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fx",
+      "true": [
+        "R-nu"
+      ],
+      "pick": [
+        "R-bhi"
+      ],
+      "p": 0.3740812013828866
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fy",
+      "true": [],
+      "pick": [],
+      "p": 0.5218437000717707
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-fz",
+      "true": [
+        "R-bch"
+      ],
+      "pick": [],
+      "p": 0.41652246810379745
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ga",
+      "true": [
+        "R-bff"
+      ],
+      "pick": [],
+      "p": 0.8641463830784577
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gb",
+      "true": [],
+      "pick": [],
+      "p": 0.4343285735213724
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gc",
+      "true": [
+        "R-zr"
+      ],
+      "pick": [],
+      "p": 0.5163898928370266
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gd",
+      "true": [],
+      "pick": [
+        "R-qe"
+      ],
+      "p": 0.4728400912157329
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ge",
+      "true": [
+        "R-us"
+      ],
+      "pick": [
+        "R-tl"
+      ],
+      "p": 0.6499121577301971
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gf",
+      "true": [
+        "R-ts",
+        "R-wm"
+      ],
+      "pick": [],
+      "p": 0.6684576924943425
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gg",
+      "true": [],
+      "pick": [
+        "R-gx"
+      ],
+      "p": 0.38066518093694246
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gh",
+      "true": [],
+      "pick": [
+        "R-nu"
+      ],
+      "p": 0.4430930901171381
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gi",
+      "true": [
+        "R-fh"
+      ],
+      "pick": [],
+      "p": 0.32207584554171
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gj",
+      "true": [],
+      "pick": [],
+      "p": 0.5678124666157344
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gm",
+      "true": [],
+      "pick": [],
+      "p": 0.8001576294655703
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-go",
+      "true": [
+        "R-ly",
+        "R-wa"
+      ],
+      "pick": [],
+      "p": 0.5377001474377702
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gp",
+      "true": [],
+      "pick": [],
+      "p": 0.528632083508012
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gq",
+      "true": [],
+      "pick": [
+        "R-nk"
+      ],
+      "p": 0.2934361331733049
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gs",
+      "true": [
+        "R-bdu"
+      ],
+      "pick": [],
+      "p": 0.639554871902239
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gt",
+      "true": [],
+      "pick": [
+        "R-db"
+      ],
+      "p": 0.3637422372162795
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gu",
+      "true": [
+        "R-fk",
+        "R-zy"
+      ],
+      "pick": [],
+      "p": 0.8313638783689122
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gv",
+      "true": [
+        "R-vq"
+      ],
+      "pick": [],
+      "p": 0.8970510802682505
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gx",
+      "true": [
+        "R-sa"
+      ],
+      "pick": [],
+      "p": 0.3603914885557595
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gy",
+      "true": [],
+      "pick": [
+        "R-mj"
+      ],
+      "p": 0.3042085626270729
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-gz",
+      "true": [
+        "R-bfs"
+      ],
+      "pick": [],
+      "p": 0.5297977645125382
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hb",
+      "true": [
+        "R-jy"
+      ],
+      "pick": [],
+      "p": 0.43826285135045745
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hc",
+      "true": [],
+      "pick": [
+        "R-bcs"
+      ],
+      "p": 0.4334378293524545
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-he",
+      "true": [
+        "R-bcn",
+        "R-bcv",
+        "R-bit"
+      ],
+      "pick": [
+        "R-jm"
+      ],
+      "p": 0.30688517741480564
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hf",
+      "true": [
+        "R-bis"
+      ],
+      "pick": [],
+      "p": 0.3400932920388954
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hg",
+      "true": [],
+      "pick": [],
+      "p": 0.6628189713557613
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hh",
+      "true": [],
+      "pick": [
+        "R-bbk"
+      ],
+      "p": 0.45641839501423265
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hk",
+      "true": [],
+      "pick": [],
+      "p": 0.5711978073878383
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hl",
+      "true": [
+        "R-bfv"
+      ],
+      "pick": [],
+      "p": 0.4519545718260343
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hm",
+      "true": [
+        "R-ct",
+        "R-ns"
+      ],
+      "pick": [],
+      "p": 0.6440028682727459
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ho",
+      "true": [
+        "R-gn"
+      ],
+      "pick": [],
+      "p": 0.850378348653486
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hp",
+      "true": [],
+      "pick": [
+        "R-hv"
+      ],
+      "p": 0.28952394349118826
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hq",
+      "true": [],
+      "pick": [],
+      "p": 0.8119026193428718
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hr",
+      "true": [],
+      "pick": [],
+      "p": 0.5858208787930786
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hs",
+      "true": [
+        "R-baj"
+      ],
+      "pick": [],
+      "p": 0.4255934367787499
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ht",
+      "true": [
+        "R-hn"
+      ],
+      "pick": [],
+      "p": 0.7146100569036171
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hu",
+      "true": [],
+      "pick": [
+        "R-bcz"
+      ],
+      "p": 0.3185747290170525
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hv",
+      "true": [
+        "R-bcf"
+      ],
+      "pick": [],
+      "p": 0.6379947445918484
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hw",
+      "true": [
+        "R-bic"
+      ],
+      "pick": [],
+      "p": 0.6347562493325362
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hx",
+      "true": [
+        "R-ve"
+      ],
+      "pick": [],
+      "p": 0.3836627586489804
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-hz",
+      "true": [],
+      "pick": [],
+      "p": 0.6473477101810831
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ia",
+      "true": [
+        "R-biz",
+        "R-dq"
+      ],
+      "pick": [
+        "R-dq"
+      ],
+      "p": 0.4246321633076506
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ic",
+      "true": [],
+      "pick": [],
+      "p": 0.4299137958069133
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ie",
+      "true": [
+        "R-is"
+      ],
+      "pick": [
+        "R-tl"
+      ],
+      "p": 0.5449094536688925
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-if",
+      "true": [
+        "R-fh"
+      ],
+      "pick": [],
+      "p": 0.3283493554614283
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ig",
+      "true": [
+        "R-zt"
+      ],
+      "pick": [],
+      "p": 0.8036958390314132
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ih",
+      "true": [
+        "R-rg"
+      ],
+      "pick": [],
+      "p": 0.6621862177880369
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ii",
+      "true": [],
+      "pick": [],
+      "p": 0.5112291925666247
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-il",
+      "true": [],
+      "pick": [],
+      "p": 0.5034615998625125
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-im",
+      "true": [
+        "R-jo"
+      ],
+      "pick": [],
+      "p": 0.5027035815890906
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-in",
+      "true": [
+        "R-bf"
+      ],
+      "pick": [],
+      "p": 0.5447662772987515
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-io",
+      "true": [
+        "R-bbt"
+      ],
+      "pick": [
+        "R-rs"
+      ],
+      "p": 0.39810214558331847
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-iq",
+      "true": [
+        "R-bgu",
+        "R-er"
+      ],
+      "pick": [],
+      "p": 0.8805493901645562
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ir",
+      "true": [],
+      "pick": [],
+      "p": 0.913681629293479
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-it",
+      "true": [
+        "R-bcr"
+      ],
+      "pick": [],
+      "p": 0.876637448411416
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-iv",
+      "true": [
+        "R-k"
+      ],
+      "pick": [],
+      "p": 0.510221759413122
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ix",
+      "true": [],
+      "pick": [
+        "R-rs"
+      ],
+      "p": 0.3335275992222357
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-iy",
+      "true": [
+        "R-bke",
+        "R-dn"
+      ],
+      "pick": [],
+      "p": 0.5560676082329647
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-iz",
+      "true": [],
+      "pick": [
+        "R-qe"
+      ],
+      "p": 0.5511903811061436
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ja",
+      "true": [
+        "R-sp"
+      ],
+      "pick": [],
+      "p": 0.6050518181435048
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jb",
+      "true": [
+        "R-bbh",
+        "R-tj"
+      ],
+      "pick": [
+        "R-tj"
+      ],
+      "p": 0.348639000861625
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jc",
+      "true": [
+        "R-bdj",
+        "R-bfn"
+      ],
+      "pick": [
+        "R-bdj"
+      ],
+      "p": 0.30677136590915044
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jd",
+      "true": [
+        "R-gn"
+      ],
+      "pick": [],
+      "p": 0.6975010983105078
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jf",
+      "true": [],
+      "pick": [],
+      "p": 0.5596932177656159
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jg",
+      "true": [],
+      "pick": [],
+      "p": 0.43439045910750634
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jh",
+      "true": [],
+      "pick": [],
+      "p": 0.6179447269429541
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ji",
+      "true": [
+        "R-bhg"
+      ],
+      "pick": [],
+      "p": 0.6506435824780401
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jk",
+      "true": [
+        "R-lw"
+      ],
+      "pick": [],
+      "p": 0.7088611987711843
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jm",
+      "true": [],
+      "pick": [],
+      "p": 0.46526988299501015
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jn",
+      "true": [],
+      "pick": [],
+      "p": 0.4665617797357056
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jo",
+      "true": [
+        "R-lz"
+      ],
+      "pick": [],
+      "p": 0.5315642828946678
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jp",
+      "true": [
+        "R-vx"
+      ],
+      "pick": [
+        "R-bfp"
+      ],
+      "p": 0.5191279353000092
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jr",
+      "true": [
+        "R-pj"
+      ],
+      "pick": [],
+      "p": 0.8203132306304156
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-js",
+      "true": [],
+      "pick": [],
+      "p": 0.6175908348110027
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jt",
+      "true": [
+        "R-cw"
+      ],
+      "pick": [],
+      "p": 0.3642500178708255
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jv",
+      "true": [
+        "R-vw"
+      ],
+      "pick": [],
+      "p": 0.959471228248102
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jx",
+      "true": [
+        "R-bbg"
+      ],
+      "pick": [],
+      "p": 0.38401226924072607
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-jy",
+      "true": [
+        "R-bdf",
+        "R-tw"
+      ],
+      "pick": [
+        "R-tw"
+      ],
+      "p": 0.4494505546065007
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ka",
+      "true": [
+        "R-hs"
+      ],
+      "pick": [],
+      "p": 0.8347764478137721
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kb",
+      "true": [
+        "R-mi"
+      ],
+      "pick": [
+        "R-bjl"
+      ],
+      "p": 0.3011204764888718
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kc",
+      "true": [],
+      "pick": [],
+      "p": 0.4375273686475886
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kg",
+      "true": [
+        "R-iz"
+      ],
+      "pick": [
+        "R-iz"
+      ],
+      "p": 0.46187499257352466
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kh",
+      "true": [
+        "R-bef"
+      ],
+      "pick": [],
+      "p": 0.6283323006087616
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kj",
+      "true": [
+        "R-bam"
+      ],
+      "pick": [],
+      "p": 0.43008900544611356
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kk",
+      "true": [
+        "R-dh",
+        "R-sz"
+      ],
+      "pick": [
+        "R-sz"
+      ],
+      "p": 0.403457702185798
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kl",
+      "true": [
+        "R-bcb"
+      ],
+      "pick": [],
+      "p": 0.5070036591395946
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-km",
+      "true": [
+        "R-pj"
+      ],
+      "pick": [],
+      "p": 0.6522355926176793
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kn",
+      "true": [],
+      "pick": [
+        "R-bil"
+      ],
+      "p": 0.4400121756623231
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ko",
+      "true": [
+        "R-bbg"
+      ],
+      "pick": [],
+      "p": 0.9025617136997938
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kp",
+      "true": [],
+      "pick": [],
+      "p": 0.35263812994377214
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kq",
+      "true": [
+        "R-bkd",
+        "R-no"
+      ],
+      "pick": [
+        "R-kc"
+      ],
+      "p": 0.36441792426825115
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kr",
+      "true": [],
+      "pick": [],
+      "p": 0.8871057095103543
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ks",
+      "true": [],
+      "pick": [],
+      "p": 0.6455218842264558
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kt",
+      "true": [
+        "R-gb"
+      ],
+      "pick": [],
+      "p": 0.550029902444892
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ku",
+      "true": [
+        "R-vu"
+      ],
+      "pick": [],
+      "p": 0.8597410822679509
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kv",
+      "true": [
+        "R-bfu"
+      ],
+      "pick": [
+        "R-bfu"
+      ],
+      "p": 0.5175769423933974
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kx",
+      "true": [
+        "R-bfb",
+        "R-bh"
+      ],
+      "pick": [],
+      "p": 0.9034691807224804
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ky",
+      "true": [],
+      "pick": [],
+      "p": 0.5965743093561823
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-kz",
+      "true": [
+        "R-bm"
+      ],
+      "pick": [],
+      "p": 0.8915087392054948
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-la",
+      "true": [
+        "R-bjv",
+        "R-vo"
+      ],
+      "pick": [],
+      "p": 0.4803697575808872
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lb",
+      "true": [],
+      "pick": [],
+      "p": 0.46711681562458685
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lc",
+      "true": [
+        "R-bgv"
+      ],
+      "pick": [],
+      "p": 0.42512471176416083
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ld",
+      "true": [],
+      "pick": [],
+      "p": 0.4086179899557667
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-le",
+      "true": [
+        "R-of",
+        "R-yz"
+      ],
+      "pick": [],
+      "p": 0.7608167706869079
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lf",
+      "true": [
+        "R-bed"
+      ],
+      "pick": [],
+      "p": 0.7490173944835143
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lh",
+      "true": [],
+      "pick": [],
+      "p": 0.5525656925776781
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-li",
+      "true": [
+        "R-bhf"
+      ],
+      "pick": [],
+      "p": 0.641744988299776
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lj",
+      "true": [],
+      "pick": [],
+      "p": 0.6690723898561406
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lk",
+      "true": [],
+      "pick": [
+        "R-bcz"
+      ],
+      "p": 0.4797232398995762
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ll",
+      "true": [],
+      "pick": [
+        "R-cv"
+      ],
+      "p": 0.4750215263825831
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lm",
+      "true": [
+        "R-go"
+      ],
+      "pick": [
+        "R-bim"
+      ],
+      "p": 0.6666138368245135
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lo",
+      "true": [
+        "R-bgm"
+      ],
+      "pick": [],
+      "p": 0.5291322711390588
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ls",
+      "true": [
+        "R-g"
+      ],
+      "pick": [],
+      "p": 0.4427826187917092
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lt",
+      "true": [
+        "R-vw"
+      ],
+      "pick": [],
+      "p": 0.9594899234364775
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lv",
+      "true": [
+        "R-co",
+        "R-pv"
+      ],
+      "pick": [
+        "R-co"
+      ],
+      "p": 0.37208859415650075
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lw",
+      "true": [
+        "R-qb"
+      ],
+      "pick": [],
+      "p": 0.45398924671453056
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lx",
+      "true": [
+        "R-beo"
+      ],
+      "pick": [],
+      "p": 0.5524405130763976
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-lz",
+      "true": [],
+      "pick": [],
+      "p": 0.44652879010716423
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ma",
+      "true": [
+        "R-lo"
+      ],
+      "pick": [],
+      "p": 0.4602125969385693
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mb",
+      "true": [
+        "R-bez",
+        "R-zn"
+      ],
+      "pick": [],
+      "p": 0.3961959545398958
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mc",
+      "true": [
+        "R-hz"
+      ],
+      "pick": [],
+      "p": 0.4322213997657557
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-md",
+      "true": [
+        "R-ug",
+        "R-z"
+      ],
+      "pick": [],
+      "p": 0.4794821330708182
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-me",
+      "true": [
+        "R-bl"
+      ],
+      "pick": [],
+      "p": 0.497998359901352
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mf",
+      "true": [
+        "R-xm"
+      ],
+      "pick": [
+        "R-ep"
+      ],
+      "p": 0.4888455594220071
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mg",
+      "true": [],
+      "pick": [],
+      "p": 0.46075285311835523
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mh",
+      "true": [
+        "R-vs"
+      ],
+      "pick": [],
+      "p": 0.8122636930152203
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mi",
+      "true": [
+        "R-px"
+      ],
+      "pick": [],
+      "p": 0.9311712581640537
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mk",
+      "true": [],
+      "pick": [
+        "R-cv"
+      ],
+      "p": 0.4784297668366275
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ml",
+      "true": [
+        "R-yb"
+      ],
+      "pick": [],
+      "p": 0.3980013595546327
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mm",
+      "true": [],
+      "pick": [],
+      "p": 0.7097172884086055
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mn",
+      "true": [
+        "R-bgv"
+      ],
+      "pick": [],
+      "p": 0.7529842128262365
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mo",
+      "true": [
+        "R-bjq"
+      ],
+      "pick": [],
+      "p": 0.7510203244306362
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mp",
+      "true": [
+        "R-db"
+      ],
+      "pick": [
+        "R-rs"
+      ],
+      "p": 0.36198997768590374
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mr",
+      "true": [
+        "R-bfl"
+      ],
+      "pick": [],
+      "p": 0.681514545721393
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ms",
+      "true": [],
+      "pick": [],
+      "p": 0.6450643408011898
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mu",
+      "true": [
+        "R-zu"
+      ],
+      "pick": [],
+      "p": 0.95287968543698
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mv",
+      "true": [
+        "R-ds"
+      ],
+      "pick": [],
+      "p": 0.44025347414729565
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mw",
+      "true": [
+        "R-bat"
+      ],
+      "pick": [],
+      "p": 0.5974792272043294
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mx",
+      "true": [
+        "R-bcn",
+        "R-bcv",
+        "R-bit"
+      ],
+      "pick": [
+        "R-mm"
+      ],
+      "p": 0.34614915214068814
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-my",
+      "true": [],
+      "pick": [
+        "R-my"
+      ],
+      "p": 0.5423412744960509
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-mz",
+      "true": [
+        "R-bn"
+      ],
+      "pick": [],
+      "p": 0.31588678820002386
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-na",
+      "true": [],
+      "pick": [],
+      "p": 0.6313899437575963
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nb",
+      "true": [
+        "R-bay"
+      ],
+      "pick": [],
+      "p": 0.7001184344835546
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nc",
+      "true": [],
+      "pick": [],
+      "p": 0.7786092988908502
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nd",
+      "true": [
+        "R-pl"
+      ],
+      "pick": [],
+      "p": 0.5642138035637525
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ne",
+      "true": [],
+      "pick": [],
+      "p": 0.4472847263422377
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nf",
+      "true": [],
+      "pick": [
+        "R-nt"
+      ],
+      "p": 0.3340411292021359
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ni",
+      "true": [
+        "R-lv",
+        "R-rl"
+      ],
+      "pick": [],
+      "p": 0.505545832046484
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nj",
+      "true": [
+        "R-mk"
+      ],
+      "pick": [
+        "R-dp"
+      ],
+      "p": 0.4732693613362388
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nk",
+      "true": [
+        "R-beg"
+      ],
+      "pick": [],
+      "p": 0.6450612609044177
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nm",
+      "true": [],
+      "pick": [],
+      "p": 0.38254975260399254
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nn",
+      "true": [
+        "R-bfh"
+      ],
+      "pick": [],
+      "p": 0.86533324345128
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nq",
+      "true": [
+        "R-jo"
+      ],
+      "pick": [],
+      "p": 0.41819660076989096
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nr",
+      "true": [],
+      "pick": [],
+      "p": 0.6257179078804204
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ns",
+      "true": [
+        "R-ben"
+      ],
+      "pick": [],
+      "p": 0.7242684329031315
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nt",
+      "true": [
+        "R-jn",
+        "R-jw"
+      ],
+      "pick": [],
+      "p": 0.5785953622411713
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nu",
+      "true": [
+        "R-zc"
+      ],
+      "pick": [],
+      "p": 0.49883172366158274
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nx",
+      "true": [],
+      "pick": [],
+      "p": 0.7902526308560004
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ny",
+      "true": [],
+      "pick": [],
+      "p": 0.6207891211771804
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-nz",
+      "true": [],
+      "pick": [],
+      "p": 0.5211956572149736
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ob",
+      "true": [
+        "R-bhx"
+      ],
+      "pick": [],
+      "p": 0.5434109844383499
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-od",
+      "true": [
+        "R-ge",
+        "R-sq"
+      ],
+      "pick": [],
+      "p": 0.9139242798507664
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-oe",
+      "true": [
+        "R-bce",
+        "R-jf"
+      ],
+      "pick": [],
+      "p": 0.5846226765415302
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-of",
+      "true": [
+        "R-tc"
+      ],
+      "pick": [
+        "R-tc"
+      ],
+      "p": 0.42706581285804823
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-oh",
+      "true": [],
+      "pick": [],
+      "p": 0.38020010833418827
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-oi",
+      "true": [
+        "R-bfh"
+      ],
+      "pick": [],
+      "p": 0.4589243531747484
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-oj",
+      "true": [
+        "R-wu"
+      ],
+      "pick": [],
+      "p": 0.8627494016107305
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ok",
+      "true": [],
+      "pick": [],
+      "p": 0.5596752599732995
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ol",
+      "true": [],
+      "pick": [
+        "R-bb"
+      ],
+      "p": 0.4188784136718943
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-om",
+      "true": [
+        "R-ka"
+      ],
+      "pick": [],
+      "p": 0.821337250032207
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-on",
+      "true": [],
+      "pick": [],
+      "p": 0.3619039085347358
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-op",
+      "true": [
+        "R-nu"
+      ],
+      "pick": [],
+      "p": 0.47590021250981085
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-oq",
+      "true": [],
+      "pick": [],
+      "p": 0.488679854249689
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-or",
+      "true": [],
+      "pick": [
+        "R-de"
+      ],
+      "p": 0.7095697806763394
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-os",
+      "true": [
+        "R-ep"
+      ],
+      "pick": [
+        "R-ep"
+      ],
+      "p": 0.4839878952190757
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ou",
+      "true": [],
+      "pick": [],
+      "p": 0.5612202651021415
+    },
+    {
+      "case": "wdc-cameras",
+      "id": "L-ov",
+      "true": [],
+      "pick": [],
+      "p": 0.6054340002870507
+    }
+  ]
+}

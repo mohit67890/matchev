@@ -1,0 +1,3596 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "deepmatcher-dirty-dblp-scholar",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "0d82f3e-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "mlx",
+    "adapter": "reports/fast/pod-4b-ft/out/train/best",
+    "temperature": 1.379,
+    "rotations": 1,
+    "tokens_per_question": 1310
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 275,
+    "shortlist_recall": 0.9964,
+    "accuracy": 0.95,
+    "accuracy_with_match": 0.96,
+    "accuracy_no_match": 0.84,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.5900807335195567,
+      "share_of_matched_records": 0.7745
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.3709,
+        "precision": 1.0
+      },
+      "0.99": {
+        "coverage": 0.0291,
+        "precision": 1.0
+      }
+    },
+    "ece": 0.1543,
+    "seconds_per_question": 0.901
+  },
+  "questions": [
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-c",
+      "true": [
+        "R-cwkm"
+      ],
+      "pick": [
+        "R-cwkm"
+      ],
+      "p": 0.9887201378266554
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-f",
+      "true": [],
+      "pick": [],
+      "p": 0.7550245289589739
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-i",
+      "true": [
+        "R-cjpt"
+      ],
+      "pick": [
+        "R-cjpt"
+      ],
+      "p": 0.9884604035841553
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-j",
+      "true": [],
+      "pick": [
+        "R-dkb"
+      ],
+      "p": 0.46857780922800285
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-z",
+      "true": [],
+      "pick": [],
+      "p": 0.9066797972251707
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bf",
+      "true": [
+        "R-bdgl",
+        "R-bee",
+        "R-bfhg",
+        "R-buec",
+        "R-bxfp",
+        "R-cbny",
+        "R-cjrc",
+        "R-cqzs",
+        "R-dgpi",
+        "R-dlga",
+        "R-dsj"
+      ],
+      "pick": [
+        "R-bee"
+      ],
+      "p": 0.8617375612621747
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bi",
+      "true": [
+        "R-bwgv"
+      ],
+      "pick": [
+        "R-bwgv"
+      ],
+      "p": 0.8778841638554773
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bj",
+      "true": [
+        "R-crba"
+      ],
+      "pick": [
+        "R-crba"
+      ],
+      "p": 0.9605972140270719
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bk",
+      "true": [
+        "R-bbxv"
+      ],
+      "pick": [
+        "R-bbxv"
+      ],
+      "p": 0.9841337973548792
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cp",
+      "true": [
+        "R-biec",
+        "R-dqtf"
+      ],
+      "pick": [
+        "R-dqtf"
+      ],
+      "p": 0.753307691149742
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cx",
+      "true": [],
+      "pick": [],
+      "p": 0.5536340675154974
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-de",
+      "true": [
+        "R-bzkf"
+      ],
+      "pick": [
+        "R-bzkf"
+      ],
+      "p": 0.9749837315919623
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dp",
+      "true": [],
+      "pick": [],
+      "p": 0.8710852008831937
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ds",
+      "true": [
+        "R-bpdj",
+        "R-bvap"
+      ],
+      "pick": [
+        "R-bvap"
+      ],
+      "p": 0.9904286503462694
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-du",
+      "true": [
+        "R-dhfl"
+      ],
+      "pick": [],
+      "p": 0.6912147443846519
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dy",
+      "true": [
+        "R-biaf"
+      ],
+      "pick": [
+        "R-biaf"
+      ],
+      "p": 0.9803315666373479
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ep",
+      "true": [
+        "R-bxqk"
+      ],
+      "pick": [
+        "R-bxqk"
+      ],
+      "p": 0.9725610744300661
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ez",
+      "true": [
+        "R-dchi",
+        "R-dqgw",
+        "R-pxh"
+      ],
+      "pick": [
+        "R-dqgw"
+      ],
+      "p": 0.7323868655669051
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-fj",
+      "true": [
+        "R-cbju",
+        "R-crbo",
+        "R-kee"
+      ],
+      "pick": [
+        "R-kee"
+      ],
+      "p": 0.543271748598041
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-fv",
+      "true": [
+        "R-xnx"
+      ],
+      "pick": [
+        "R-xnx"
+      ],
+      "p": 0.9681871618310479
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-fz",
+      "true": [
+        "R-eqm"
+      ],
+      "pick": [
+        "R-eqm"
+      ],
+      "p": 0.8900870017086029
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-go",
+      "true": [],
+      "pick": [],
+      "p": 0.8338051323630401
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-gs",
+      "true": [],
+      "pick": [],
+      "p": 0.6985926985280269
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-hb",
+      "true": [
+        "R-bcus",
+        "R-liy",
+        "R-xws"
+      ],
+      "pick": [
+        "R-bcus"
+      ],
+      "p": 0.3660642166995724
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-hv",
+      "true": [
+        "R-cewf",
+        "R-crhi"
+      ],
+      "pick": [
+        "R-cewf"
+      ],
+      "p": 0.8215653360368511
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-iy",
+      "true": [
+        "R-bmtk"
+      ],
+      "pick": [
+        "R-bmtk"
+      ],
+      "p": 0.9742680839431861
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-jd",
+      "true": [
+        "R-bahk",
+        "R-qty"
+      ],
+      "pick": [
+        "R-bahk"
+      ],
+      "p": 0.753872955516213
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-jh",
+      "true": [
+        "R-dinj"
+      ],
+      "pick": [
+        "R-dinj"
+      ],
+      "p": 0.8913857437337607
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-jk",
+      "true": [
+        "R-bgzb",
+        "R-dpap"
+      ],
+      "pick": [
+        "R-dpap"
+      ],
+      "p": 0.7274836652766508
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-js",
+      "true": [
+        "R-btzm"
+      ],
+      "pick": [
+        "R-dhho"
+      ],
+      "p": 0.5836561842234741
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-kv",
+      "true": [
+        "R-cjkw"
+      ],
+      "pick": [
+        "R-cjkw"
+      ],
+      "p": 0.9815460247554962
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-kz",
+      "true": [
+        "R-bema"
+      ],
+      "pick": [
+        "R-bema"
+      ],
+      "p": 0.4442608186284198
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-lo",
+      "true": [
+        "R-chrx"
+      ],
+      "pick": [
+        "R-chrx"
+      ],
+      "p": 0.9907776087525383
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-lv",
+      "true": [
+        "R-czrl"
+      ],
+      "pick": [
+        "R-czrl"
+      ],
+      "p": 0.9176298745301441
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ma",
+      "true": [
+        "R-cbew",
+        "R-dfly",
+        "R-xqi"
+      ],
+      "pick": [
+        "R-cbew"
+      ],
+      "p": 0.8977960605752515
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-mp",
+      "true": [
+        "R-bhaa"
+      ],
+      "pick": [
+        "R-bhaa"
+      ],
+      "p": 0.986428833420381
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-mz",
+      "true": [
+        "R-bgqd",
+        "R-cgmc",
+        "R-chwi",
+        "R-dhqh"
+      ],
+      "pick": [
+        "R-cgmc"
+      ],
+      "p": 0.3449116025682838
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-nd",
+      "true": [
+        "R-ghn"
+      ],
+      "pick": [
+        "R-ghn"
+      ],
+      "p": 0.9844524718725275
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ne",
+      "true": [
+        "R-bsam"
+      ],
+      "pick": [
+        "R-bsam"
+      ],
+      "p": 0.9185273051132501
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-nr",
+      "true": [],
+      "pick": [],
+      "p": 0.9368364286950467
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-nt",
+      "true": [
+        "R-uko"
+      ],
+      "pick": [
+        "R-uko"
+      ],
+      "p": 0.8812019444168584
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-nw",
+      "true": [
+        "R-bckq",
+        "R-bhwt",
+        "R-bvwv",
+        "R-chuj",
+        "R-ciqm",
+        "R-cjmc",
+        "R-csjh",
+        "R-cvbv",
+        "R-dkla",
+        "R-dkth",
+        "R-nbo",
+        "R-rtp",
+        "R-yaa"
+      ],
+      "pick": [
+        "R-rtp"
+      ],
+      "p": 0.2325225701608296
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-od",
+      "true": [
+        "R-cexe"
+      ],
+      "pick": [
+        "R-cexe"
+      ],
+      "p": 0.980532078173513
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ok",
+      "true": [
+        "R-mtr"
+      ],
+      "pick": [
+        "R-mtr"
+      ],
+      "p": 0.993455754655063
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-oo",
+      "true": [
+        "R-ykk"
+      ],
+      "pick": [
+        "R-ykk"
+      ],
+      "p": 0.9873351107658949
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-pg",
+      "true": [
+        "R-cfbv"
+      ],
+      "pick": [],
+      "p": 0.7979482941628874
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-pr",
+      "true": [
+        "R-bdqx"
+      ],
+      "pick": [
+        "R-bdqx"
+      ],
+      "p": 0.990081046567678
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-pw",
+      "true": [
+        "R-baoe",
+        "R-bpdq",
+        "R-ohs"
+      ],
+      "pick": [
+        "R-baoe"
+      ],
+      "p": 0.7059147836863281
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-qx",
+      "true": [],
+      "pick": [],
+      "p": 0.9187936148727383
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-qz",
+      "true": [
+        "R-cnxl"
+      ],
+      "pick": [
+        "R-cnxl"
+      ],
+      "p": 0.9685591578387771
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-rc",
+      "true": [],
+      "pick": [],
+      "p": 0.8588155224899962
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-rd",
+      "true": [
+        "R-cnac"
+      ],
+      "pick": [
+        "R-cnac"
+      ],
+      "p": 0.9304591852975214
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ro",
+      "true": [
+        "R-fbg",
+        "R-hck"
+      ],
+      "pick": [
+        "R-hck"
+      ],
+      "p": 0.9628766526127599
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-sb",
+      "true": [
+        "R-bwnv",
+        "R-tlc"
+      ],
+      "pick": [
+        "R-bwnv"
+      ],
+      "p": 0.46451807913112747
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-se",
+      "true": [
+        "R-dlbs"
+      ],
+      "pick": [
+        "R-dlbs"
+      ],
+      "p": 0.9386876378003044
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-si",
+      "true": [
+        "R-btsl",
+        "R-hvt"
+      ],
+      "pick": [
+        "R-btsl"
+      ],
+      "p": 0.520044624448867
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-sk",
+      "true": [
+        "R-bhjp"
+      ],
+      "pick": [
+        "R-bhjp"
+      ],
+      "p": 0.9409345437060622
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-sm",
+      "true": [
+        "R-clag"
+      ],
+      "pick": [
+        "R-clag"
+      ],
+      "p": 0.9850150148414433
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-sr",
+      "true": [],
+      "pick": [],
+      "p": 0.8300427354787288
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-sv",
+      "true": [
+        "R-bcxb"
+      ],
+      "pick": [
+        "R-bcxb"
+      ],
+      "p": 0.9803494635043332
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-tg",
+      "true": [
+        "R-hoi",
+        "R-lcr"
+      ],
+      "pick": [
+        "R-lcr"
+      ],
+      "p": 0.7737293687231592
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-tm",
+      "true": [
+        "R-cmvs"
+      ],
+      "pick": [
+        "R-cmvs"
+      ],
+      "p": 0.6924341440931042
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-tw",
+      "true": [
+        "R-bhrs",
+        "R-cbaf",
+        "R-cstg"
+      ],
+      "pick": [
+        "R-cstg"
+      ],
+      "p": 0.3178533565877374
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-uv",
+      "true": [],
+      "pick": [],
+      "p": 0.4980393624110397
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-va",
+      "true": [
+        "R-dbjc"
+      ],
+      "pick": [
+        "R-dbjc"
+      ],
+      "p": 0.9693295383584879
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-vb",
+      "true": [
+        "R-ceo",
+        "R-cfbf",
+        "R-clex",
+        "R-dmut",
+        "R-gpr"
+      ],
+      "pick": [
+        "R-cfbf"
+      ],
+      "p": 0.7878583511835671
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-vf",
+      "true": [
+        "R-bvle",
+        "R-syo"
+      ],
+      "pick": [
+        "R-syo"
+      ],
+      "p": 0.6324345433430648
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-vg",
+      "true": [
+        "R-bcyq",
+        "R-bsif",
+        "R-cjnd",
+        "R-kqq"
+      ],
+      "pick": [
+        "R-cjnd"
+      ],
+      "p": 0.43579583961693913
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-vi",
+      "true": [
+        "R-dnpn",
+        "R-guo"
+      ],
+      "pick": [
+        "R-dnpn"
+      ],
+      "p": 0.8098544977144481
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-vv",
+      "true": [
+        "R-bqao",
+        "R-crfq"
+      ],
+      "pick": [
+        "R-crfq"
+      ],
+      "p": 0.8385948617268483
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-wp",
+      "true": [
+        "R-bpmt"
+      ],
+      "pick": [
+        "R-bpmt"
+      ],
+      "p": 0.9881187840170529
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-wv",
+      "true": [
+        "R-bije"
+      ],
+      "pick": [
+        "R-bije"
+      ],
+      "p": 0.9892087631143371
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-xk",
+      "true": [],
+      "pick": [],
+      "p": 0.9104530435415996
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-xm",
+      "true": [
+        "R-bphj",
+        "R-ctbc"
+      ],
+      "pick": [
+        "R-ctbc"
+      ],
+      "p": 0.539649356671817
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-xp",
+      "true": [
+        "R-bavq",
+        "R-cqlv"
+      ],
+      "pick": [
+        "R-cqlv"
+      ],
+      "p": 0.7015869729897666
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-xx",
+      "true": [
+        "R-csit",
+        "R-dpkx",
+        "R-hlh"
+      ],
+      "pick": [
+        "R-hlh"
+      ],
+      "p": 0.5126109836132285
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-xy",
+      "true": [
+        "R-cpxw",
+        "R-dkpz",
+        "R-dmk"
+      ],
+      "pick": [
+        "R-cpxw"
+      ],
+      "p": 0.7655787092531879
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-yl",
+      "true": [],
+      "pick": [],
+      "p": 0.7623597465334667
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-yx",
+      "true": [
+        "R-bebe"
+      ],
+      "pick": [
+        "R-bebe"
+      ],
+      "p": 0.9907361102835565
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ze",
+      "true": [
+        "R-cvep"
+      ],
+      "pick": [
+        "R-cvep"
+      ],
+      "p": 0.9430677274576503
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-zw",
+      "true": [
+        "R-cl",
+        "R-cxqf"
+      ],
+      "pick": [
+        "R-cxqf"
+      ],
+      "p": 0.5225502590687621
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bak",
+      "true": [
+        "R-bchs"
+      ],
+      "pick": [
+        "R-bchs"
+      ],
+      "p": 0.9823752413755612
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bbx",
+      "true": [],
+      "pick": [],
+      "p": 0.7962517552189164
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bch",
+      "true": [
+        "R-blav",
+        "R-dig"
+      ],
+      "pick": [
+        "R-blav"
+      ],
+      "p": 0.9109147897840404
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bct",
+      "true": [
+        "R-psv"
+      ],
+      "pick": [
+        "R-psv"
+      ],
+      "p": 0.9764929465910615
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bcz",
+      "true": [
+        "R-bovf",
+        "R-civl"
+      ],
+      "pick": [
+        "R-bovf"
+      ],
+      "p": 0.8178592553252781
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bdk",
+      "true": [
+        "R-cojx"
+      ],
+      "pick": [
+        "R-cojx"
+      ],
+      "p": 0.9775265170189362
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bdo",
+      "true": [
+        "R-dcia",
+        "R-dovt"
+      ],
+      "pick": [
+        "R-dovt"
+      ],
+      "p": 0.8869372106883795
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bfi",
+      "true": [
+        "R-btqq",
+        "R-bysa",
+        "R-cfp",
+        "R-cnlx",
+        "R-cqag",
+        "R-cwoh",
+        "R-cxtx",
+        "R-dgwi",
+        "R-dnhi",
+        "R-nnq",
+        "R-vbk"
+      ],
+      "pick": [],
+      "p": 0.7315370614137893
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bfj",
+      "true": [
+        "R-dmoz"
+      ],
+      "pick": [
+        "R-dmoz"
+      ],
+      "p": 0.9448121800767716
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bgl",
+      "true": [
+        "R-dhdd",
+        "R-dhkc",
+        "R-hwi"
+      ],
+      "pick": [
+        "R-dhdd"
+      ],
+      "p": 0.9235244272660602
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bha",
+      "true": [
+        "R-chvn",
+        "R-cksg"
+      ],
+      "pick": [
+        "R-cksg"
+      ],
+      "p": 0.6200997224237912
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bhi",
+      "true": [],
+      "pick": [],
+      "p": 0.9430929208230787
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bht",
+      "true": [
+        "R-dqqv",
+        "R-nxi"
+      ],
+      "pick": [
+        "R-nxi"
+      ],
+      "p": 0.44515896332416194
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bjq",
+      "true": [
+        "R-cstb"
+      ],
+      "pick": [
+        "R-ddym"
+      ],
+      "p": 0.5660445054423071
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bjs",
+      "true": [
+        "R-ctyk",
+        "R-dwn",
+        "R-xzi"
+      ],
+      "pick": [
+        "R-dwn"
+      ],
+      "p": 0.5593765574353878
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bjv",
+      "true": [
+        "R-bfus",
+        "R-dbnc"
+      ],
+      "pick": [
+        "R-bfus"
+      ],
+      "p": 0.6494599531743644
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bjw",
+      "true": [
+        "R-baqn"
+      ],
+      "pick": [
+        "R-baqn"
+      ],
+      "p": 0.9883445958871269
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bjx",
+      "true": [
+        "R-blgk"
+      ],
+      "pick": [
+        "R-blgk"
+      ],
+      "p": 0.914919544598756
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bkh",
+      "true": [
+        "R-dbam"
+      ],
+      "pick": [
+        "R-dbam"
+      ],
+      "p": 0.9844343983823242
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bkm",
+      "true": [
+        "R-lkk"
+      ],
+      "pick": [
+        "R-lkk"
+      ],
+      "p": 0.5174407058551366
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bkn",
+      "true": [
+        "R-ceuz",
+        "R-stx"
+      ],
+      "pick": [
+        "R-ceuz"
+      ],
+      "p": 0.6409136698825211
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-blf",
+      "true": [
+        "R-bnlw",
+        "R-bwvp",
+        "R-bxyf",
+        "R-chgf",
+        "R-cwhn",
+        "R-dent",
+        "R-dnde",
+        "R-hyh",
+        "R-ppe"
+      ],
+      "pick": [
+        "R-ppe"
+      ],
+      "p": 0.5827905905860699
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-blg",
+      "true": [
+        "R-bejw"
+      ],
+      "pick": [],
+      "p": 0.504803587809532
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bli",
+      "true": [
+        "R-cnnu"
+      ],
+      "pick": [
+        "R-cnnu"
+      ],
+      "p": 0.9363333671141164
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bls",
+      "true": [
+        "R-cuqv"
+      ],
+      "pick": [
+        "R-cuqv"
+      ],
+      "p": 0.9870454381695288
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bly",
+      "true": [
+        "R-cfgz"
+      ],
+      "pick": [
+        "R-cfgz"
+      ],
+      "p": 0.9879947134915215
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-blz",
+      "true": [
+        "R-pwt"
+      ],
+      "pick": [
+        "R-pwt"
+      ],
+      "p": 0.9876565928544593
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bmd",
+      "true": [
+        "R-bgpm",
+        "R-bsdm"
+      ],
+      "pick": [
+        "R-bgpm"
+      ],
+      "p": 0.9515291878324375
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bmt",
+      "true": [
+        "R-cvqa",
+        "R-cwes",
+        "R-dllm",
+        "R-qsw",
+        "R-yoa"
+      ],
+      "pick": [
+        "R-cwes"
+      ],
+      "p": 0.2572385534783925
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bna",
+      "true": [
+        "R-bxfl",
+        "R-zun"
+      ],
+      "pick": [
+        "R-bxfl"
+      ],
+      "p": 0.5033301368608125
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bnq",
+      "true": [
+        "R-cchu",
+        "R-mpo"
+      ],
+      "pick": [
+        "R-mpo"
+      ],
+      "p": 0.6561196460971689
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bns",
+      "true": [
+        "R-bgfi",
+        "R-didw"
+      ],
+      "pick": [
+        "R-bgfi"
+      ],
+      "p": 0.43792829291727864
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bny",
+      "true": [],
+      "pick": [
+        "R-bhic"
+      ],
+      "p": 0.8319234663869386
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bof",
+      "true": [
+        "R-xu"
+      ],
+      "pick": [
+        "R-xu"
+      ],
+      "p": 0.94286357851729
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bok",
+      "true": [
+        "R-cgzm"
+      ],
+      "pick": [
+        "R-cgzm"
+      ],
+      "p": 0.9695355822979507
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bps",
+      "true": [
+        "R-ykg"
+      ],
+      "pick": [
+        "R-ykg"
+      ],
+      "p": 0.9802637489920083
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bqa",
+      "true": [
+        "R-bfom"
+      ],
+      "pick": [
+        "R-bfom"
+      ],
+      "p": 0.9528297023096133
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bqr",
+      "true": [
+        "R-dozb"
+      ],
+      "pick": [
+        "R-dozb"
+      ],
+      "p": 0.988549730018968
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bqv",
+      "true": [
+        "R-vbv"
+      ],
+      "pick": [
+        "R-vbv"
+      ],
+      "p": 0.9260899086567718
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-brb",
+      "true": [
+        "R-dayh"
+      ],
+      "pick": [
+        "R-dayh"
+      ],
+      "p": 0.9593924981606399
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-brh",
+      "true": [
+        "R-bqyh"
+      ],
+      "pick": [
+        "R-bqyh"
+      ],
+      "p": 0.9882878591190781
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-brr",
+      "true": [
+        "R-bmfa",
+        "R-dgnt"
+      ],
+      "pick": [
+        "R-bmfa"
+      ],
+      "p": 0.9454944593739391
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-brz",
+      "true": [
+        "R-crrz",
+        "R-ddeg"
+      ],
+      "pick": [
+        "R-crrz"
+      ],
+      "p": 0.9504909769293347
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bsa",
+      "true": [
+        "R-bdsq",
+        "R-bsft",
+        "R-cxxw",
+        "R-dcvp"
+      ],
+      "pick": [
+        "R-bsft"
+      ],
+      "p": 0.8722456912900882
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bsk",
+      "true": [
+        "R-bcji",
+        "R-bhrn",
+        "R-bjio",
+        "R-bpsv",
+        "R-bxwi",
+        "R-dcyw"
+      ],
+      "pick": [
+        "R-bxwi"
+      ],
+      "p": 0.7633053209874863
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bsz",
+      "true": [
+        "R-bii",
+        "R-bpdi",
+        "R-bug",
+        "R-svg"
+      ],
+      "pick": [
+        "R-bii"
+      ],
+      "p": 0.40258375688120107
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-btg",
+      "true": [
+        "R-cubs"
+      ],
+      "pick": [
+        "R-cubs"
+      ],
+      "p": 0.9714328637704593
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-btt",
+      "true": [
+        "R-biou",
+        "R-jkt",
+        "R-mlr"
+      ],
+      "pick": [
+        "R-biou"
+      ],
+      "p": 0.7236643407167245
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bui",
+      "true": [
+        "R-btst",
+        "R-bydm",
+        "R-cyxk"
+      ],
+      "pick": [
+        "R-btst"
+      ],
+      "p": 0.504470049798022
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-buj",
+      "true": [
+        "R-beew",
+        "R-bpcq",
+        "R-cdxq",
+        "R-dmtf"
+      ],
+      "pick": [
+        "R-beew"
+      ],
+      "p": 0.4164665725622969
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bul",
+      "true": [
+        "R-vxq",
+        "R-xvo"
+      ],
+      "pick": [
+        "R-xvo"
+      ],
+      "p": 0.626075529994143
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-buv",
+      "true": [
+        "R-biot",
+        "R-ghq",
+        "R-rzz",
+        "R-xoh"
+      ],
+      "pick": [
+        "R-ghq"
+      ],
+      "p": 0.9071238460362915
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bvd",
+      "true": [
+        "R-dbjr"
+      ],
+      "pick": [
+        "R-dbjr"
+      ],
+      "p": 0.9780441257396072
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bvl",
+      "true": [
+        "R-bzcy",
+        "R-cndi",
+        "R-gto",
+        "R-ixy",
+        "R-rtr"
+      ],
+      "pick": [
+        "R-bzcy"
+      ],
+      "p": 0.7379204112673273
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bvm",
+      "true": [
+        "R-cgkl",
+        "R-cjdb"
+      ],
+      "pick": [
+        "R-cgkl"
+      ],
+      "p": 0.9765259902212373
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bvq",
+      "true": [
+        "R-dgob"
+      ],
+      "pick": [
+        "R-dgob"
+      ],
+      "p": 0.9836265366434449
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bvt",
+      "true": [
+        "R-csh"
+      ],
+      "pick": [
+        "R-csh"
+      ],
+      "p": 0.9829345795247245
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bwd",
+      "true": [
+        "R-cupk",
+        "R-doav",
+        "R-sg"
+      ],
+      "pick": [
+        "R-doav"
+      ],
+      "p": 0.35005044903778465
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bwf",
+      "true": [
+        "R-cuta"
+      ],
+      "pick": [],
+      "p": 0.8209924595081847
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bwn",
+      "true": [],
+      "pick": [],
+      "p": 0.36401804534219934
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bwy",
+      "true": [
+        "R-dmmc"
+      ],
+      "pick": [
+        "R-dmmc"
+      ],
+      "p": 0.9661349615288839
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bxl",
+      "true": [
+        "R-bwsi"
+      ],
+      "pick": [
+        "R-bwsi"
+      ],
+      "p": 0.9906533904139275
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bxp",
+      "true": [
+        "R-csls",
+        "R-cwht",
+        "R-cwza"
+      ],
+      "pick": [
+        "R-cwht"
+      ],
+      "p": 0.867666112807452
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bxy",
+      "true": [
+        "R-biuc"
+      ],
+      "pick": [
+        "R-biuc"
+      ],
+      "p": 0.9717145210470408
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-byd",
+      "true": [
+        "R-bszl",
+        "R-budy",
+        "R-kj"
+      ],
+      "pick": [
+        "R-budy"
+      ],
+      "p": 0.6925789185532637
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-byy",
+      "true": [
+        "R-wbu"
+      ],
+      "pick": [
+        "R-wbu"
+      ],
+      "p": 0.9211773309555422
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bzk",
+      "true": [
+        "R-bcyt",
+        "R-bmor",
+        "R-yya"
+      ],
+      "pick": [
+        "R-bmor"
+      ],
+      "p": 0.6116834385012394
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bzw",
+      "true": [
+        "R-cjkc",
+        "R-cwhs"
+      ],
+      "pick": [
+        "R-cjkc"
+      ],
+      "p": 0.8614360662659831
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-bzx",
+      "true": [
+        "R-ckgx"
+      ],
+      "pick": [
+        "R-ckgx"
+      ],
+      "p": 0.9695996212468887
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-can",
+      "true": [
+        "R-dohf"
+      ],
+      "pick": [
+        "R-dohf"
+      ],
+      "p": 0.9448188854379294
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cap",
+      "true": [
+        "R-dgcd",
+        "R-hsy",
+        "R-sai"
+      ],
+      "pick": [
+        "R-sai"
+      ],
+      "p": 0.7374297263543788
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-caw",
+      "true": [],
+      "pick": [],
+      "p": 0.3949862510809149
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cbb",
+      "true": [
+        "R-baiv",
+        "R-cqrx",
+        "R-ctbu",
+        "R-dqsk",
+        "R-vut"
+      ],
+      "pick": [
+        "R-ctbu"
+      ],
+      "p": 0.6267478561224977
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cbf",
+      "true": [
+        "R-cslh"
+      ],
+      "pick": [
+        "R-cslh"
+      ],
+      "p": 0.9883032352604962
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cbg",
+      "true": [
+        "R-clzk"
+      ],
+      "pick": [
+        "R-clzk"
+      ],
+      "p": 0.986965988217645
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cbn",
+      "true": [
+        "R-tib"
+      ],
+      "pick": [],
+      "p": 0.8161815127875719
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cbr",
+      "true": [
+        "R-ciuc",
+        "R-gys",
+        "R-rkc"
+      ],
+      "pick": [
+        "R-rkc"
+      ],
+      "p": 0.6743925698071414
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ccc",
+      "true": [
+        "R-dqsu"
+      ],
+      "pick": [
+        "R-dqsu"
+      ],
+      "p": 0.9788706644679419
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ccp",
+      "true": [
+        "R-bjub",
+        "R-whb"
+      ],
+      "pick": [
+        "R-bjub"
+      ],
+      "p": 0.869361542129279
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ccq",
+      "true": [
+        "R-dcue"
+      ],
+      "pick": [
+        "R-dcue"
+      ],
+      "p": 0.8199632946119986
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cct",
+      "true": [
+        "R-daeb"
+      ],
+      "pick": [
+        "R-daeb"
+      ],
+      "p": 0.9514044824773769
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ccy",
+      "true": [
+        "R-dpof"
+      ],
+      "pick": [],
+      "p": 0.7495713453770981
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cda",
+      "true": [
+        "R-ceoq"
+      ],
+      "pick": [
+        "R-ceoq"
+      ],
+      "p": 0.98387820244195
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cdv",
+      "true": [
+        "R-caha",
+        "R-cexd",
+        "R-deww",
+        "R-diod",
+        "R-dncv",
+        "R-guw"
+      ],
+      "pick": [
+        "R-dncv"
+      ],
+      "p": 0.24715691083507701
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ceh",
+      "true": [
+        "R-bhpb",
+        "R-cuhz"
+      ],
+      "pick": [
+        "R-bhpb"
+      ],
+      "p": 0.5900807335195567
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cel",
+      "true": [
+        "R-cegw"
+      ],
+      "pick": [
+        "R-cegw"
+      ],
+      "p": 0.9589712032580213
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cem",
+      "true": [
+        "R-cjsa"
+      ],
+      "pick": [
+        "R-cjsa"
+      ],
+      "p": 0.8684390248611155
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cex",
+      "true": [
+        "R-cwb"
+      ],
+      "pick": [
+        "R-cwb"
+      ],
+      "p": 0.9513073058727919
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cfe",
+      "true": [
+        "R-baac"
+      ],
+      "pick": [
+        "R-baac"
+      ],
+      "p": 0.925537772016263
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cfi",
+      "true": [
+        "R-bxeu",
+        "R-jkw"
+      ],
+      "pick": [
+        "R-jkw"
+      ],
+      "p": 0.9687314713199267
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cfv",
+      "true": [
+        "R-bxie",
+        "R-cjrn",
+        "R-dcgx",
+        "R-ska"
+      ],
+      "pick": [
+        "R-dcgx"
+      ],
+      "p": 0.7910305579769875
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cfx",
+      "true": [
+        "R-bcxm",
+        "R-bmii",
+        "R-bohd",
+        "R-bpto",
+        "R-devk",
+        "R-qnv",
+        "R-vcp",
+        "R-ydv"
+      ],
+      "pick": [
+        "R-bohd"
+      ],
+      "p": 0.8110475301800135
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cgh",
+      "true": [
+        "R-bhil",
+        "R-bns",
+        "R-bten",
+        "R-bxlh",
+        "R-clhm",
+        "R-cuoo",
+        "R-docc"
+      ],
+      "pick": [
+        "R-cuoo"
+      ],
+      "p": 0.3224314559688453
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-chi",
+      "true": [],
+      "pick": [
+        "R-ipb"
+      ],
+      "p": 0.5387469924720755
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-chp",
+      "true": [
+        "R-crov"
+      ],
+      "pick": [
+        "R-crov"
+      ],
+      "p": 0.9735100476541856
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-chu",
+      "true": [
+        "R-bmnp",
+        "R-bphu",
+        "R-btho",
+        "R-fzi",
+        "R-tlw"
+      ],
+      "pick": [
+        "R-btho"
+      ],
+      "p": 0.39660858297344725
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-chy",
+      "true": [
+        "R-ceiv"
+      ],
+      "pick": [
+        "R-ceiv"
+      ],
+      "p": 0.9496691621644289
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-chz",
+      "true": [
+        "R-gno"
+      ],
+      "pick": [
+        "R-gno"
+      ],
+      "p": 0.8381730805175716
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cim",
+      "true": [
+        "R-boui"
+      ],
+      "pick": [
+        "R-boui"
+      ],
+      "p": 0.8521837955307127
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cin",
+      "true": [
+        "R-diuv"
+      ],
+      "pick": [
+        "R-diuv"
+      ],
+      "p": 0.7972994120928883
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cir",
+      "true": [
+        "R-bgde",
+        "R-bhsd",
+        "R-pns",
+        "R-qpp"
+      ],
+      "pick": [
+        "R-bhsd"
+      ],
+      "p": 0.42398367500236583
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cis",
+      "true": [
+        "R-bgl",
+        "R-bisr",
+        "R-cabb",
+        "R-nkf"
+      ],
+      "pick": [
+        "R-nkf"
+      ],
+      "p": 0.5929311884685028
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cjc",
+      "true": [
+        "R-bhdi",
+        "R-btwe",
+        "R-cfyh"
+      ],
+      "pick": [
+        "R-cfyh"
+      ],
+      "p": 0.7480511635583081
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cje",
+      "true": [
+        "R-bjkf",
+        "R-dgls"
+      ],
+      "pick": [
+        "R-dgls"
+      ],
+      "p": 0.940920866536031
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cjf",
+      "true": [
+        "R-cixp",
+        "R-ctts",
+        "R-dqbm"
+      ],
+      "pick": [
+        "R-ctts"
+      ],
+      "p": 0.6961253524529435
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cjq",
+      "true": [
+        "R-bckp",
+        "R-ryo"
+      ],
+      "pick": [
+        "R-ryo"
+      ],
+      "p": 0.6404228799350132
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cjr",
+      "true": [
+        "R-bfbh",
+        "R-csjk",
+        "R-dntt"
+      ],
+      "pick": [
+        "R-dntt"
+      ],
+      "p": 0.9405443070877595
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ckn",
+      "true": [
+        "R-cfee",
+        "R-dbjn"
+      ],
+      "pick": [
+        "R-dbjn"
+      ],
+      "p": 0.48012200848585673
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ckv",
+      "true": [
+        "R-bjto",
+        "R-cjot",
+        "R-cmuw",
+        "R-dgfl",
+        "R-dmdk",
+        "R-domp",
+        "R-gbd",
+        "R-rzj"
+      ],
+      "pick": [
+        "R-dmdk"
+      ],
+      "p": 0.44620710102622213
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-clc",
+      "true": [
+        "R-bgri",
+        "R-gvq",
+        "R-kho",
+        "R-lgt"
+      ],
+      "pick": [
+        "R-gvq"
+      ],
+      "p": 0.7744051020118043
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cld",
+      "true": [
+        "R-djin",
+        "R-ugv"
+      ],
+      "pick": [
+        "R-ugv"
+      ],
+      "p": 0.9855665688639241
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-clm",
+      "true": [
+        "R-bicb"
+      ],
+      "pick": [
+        "R-bicb"
+      ],
+      "p": 0.971468134057733
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-clq",
+      "true": [
+        "R-boq",
+        "R-qfo"
+      ],
+      "pick": [
+        "R-qfo"
+      ],
+      "p": 0.5382478569069008
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-clu",
+      "true": [
+        "R-bmjf",
+        "R-cixb",
+        "R-cztd",
+        "R-koy"
+      ],
+      "pick": [
+        "R-koy"
+      ],
+      "p": 0.36992270635809177
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-clw",
+      "true": [
+        "R-dhyi"
+      ],
+      "pick": [
+        "R-dhyi"
+      ],
+      "p": 0.9776548258601745
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cmv",
+      "true": [],
+      "pick": [],
+      "p": 0.8992965218173277
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cnv",
+      "true": [
+        "R-bgeh",
+        "R-ckys",
+        "R-dfti",
+        "R-dqmt"
+      ],
+      "pick": [
+        "R-dfti"
+      ],
+      "p": 0.5360126885770412
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cnx",
+      "true": [
+        "R-cfdm",
+        "R-ckrk",
+        "R-siv"
+      ],
+      "pick": [
+        "R-siv"
+      ],
+      "p": 0.8402837199460528
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cob",
+      "true": [
+        "R-lv"
+      ],
+      "pick": [
+        "R-lv"
+      ],
+      "p": 0.817185280732175
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cog",
+      "true": [
+        "R-cqru"
+      ],
+      "pick": [
+        "R-cqru"
+      ],
+      "p": 0.9789768263867117
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-col",
+      "true": [
+        "R-btmg",
+        "R-cegx"
+      ],
+      "pick": [
+        "R-cegx"
+      ],
+      "p": 0.6398704737347852
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-coy",
+      "true": [
+        "R-bstr",
+        "R-cnrq",
+        "R-cvaz",
+        "R-pdd"
+      ],
+      "pick": [
+        "R-pdd"
+      ],
+      "p": 0.4888116466189715
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cpa",
+      "true": [
+        "R-bftk",
+        "R-bxjh",
+        "R-cwhz",
+        "R-cwqu"
+      ],
+      "pick": [
+        "R-cwhz"
+      ],
+      "p": 0.4776939326172097
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cpo",
+      "true": [
+        "R-bbnc",
+        "R-bguy",
+        "R-bqic",
+        "R-bwze",
+        "R-csgr",
+        "R-cwzu",
+        "R-dta",
+        "R-gkk",
+        "R-kbw",
+        "R-uox"
+      ],
+      "pick": [
+        "R-kbw"
+      ],
+      "p": 0.5000805082646125
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cpr",
+      "true": [
+        "R-dcty"
+      ],
+      "pick": [
+        "R-dcty"
+      ],
+      "p": 0.9590258231460145
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cqc",
+      "true": [
+        "R-crnm"
+      ],
+      "pick": [
+        "R-crnm"
+      ],
+      "p": 0.9857410534188215
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cqd",
+      "true": [
+        "R-biha",
+        "R-cpve",
+        "R-djkt"
+      ],
+      "pick": [
+        "R-biha"
+      ],
+      "p": 0.48062754618950376
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cqi",
+      "true": [
+        "R-caaz"
+      ],
+      "pick": [],
+      "p": 0.4714210273892066
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-crg",
+      "true": [
+        "R-blmm",
+        "R-cohw",
+        "R-coxh",
+        "R-dgbg",
+        "R-gmo"
+      ],
+      "pick": [
+        "R-blmm"
+      ],
+      "p": 0.46986825449200553
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-crr",
+      "true": [
+        "R-bvxe",
+        "R-cbef",
+        "R-cznz",
+        "R-dhgq",
+        "R-lfa"
+      ],
+      "pick": [
+        "R-lfa"
+      ],
+      "p": 0.5565017578712157
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-csb",
+      "true": [
+        "R-bigz",
+        "R-bkyk"
+      ],
+      "pick": [
+        "R-bigz"
+      ],
+      "p": 0.594359575116118
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-csd",
+      "true": [
+        "R-czpx"
+      ],
+      "pick": [
+        "R-czpx"
+      ],
+      "p": 0.9795077643476459
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ctg",
+      "true": [
+        "R-bxzt"
+      ],
+      "pick": [
+        "R-bxzt"
+      ],
+      "p": 0.9838507914906844
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cto",
+      "true": [
+        "R-dzs"
+      ],
+      "pick": [
+        "R-dzs"
+      ],
+      "p": 0.7651031142406911
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ctw",
+      "true": [
+        "R-bbjx",
+        "R-biag",
+        "R-bjar",
+        "R-bkrx",
+        "R-blgu",
+        "R-bupn",
+        "R-cdlw",
+        "R-cenk",
+        "R-crjt",
+        "R-cyjh",
+        "R-dbfy",
+        "R-dltf",
+        "R-dlyj",
+        "R-dnuy",
+        "R-dqcw",
+        "R-qyv",
+        "R-xym",
+        "R-ywr"
+      ],
+      "pick": [
+        "R-biag"
+      ],
+      "p": 0.8962911118269601
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cui",
+      "true": [
+        "R-lki"
+      ],
+      "pick": [
+        "R-lki"
+      ],
+      "p": 0.9653115059321709
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cun",
+      "true": [
+        "R-whq"
+      ],
+      "pick": [
+        "R-whq"
+      ],
+      "p": 0.9850904973310547
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cuy",
+      "true": [
+        "R-bujx",
+        "R-fse"
+      ],
+      "pick": [
+        "R-fse"
+      ],
+      "p": 0.9696853186231997
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cvg",
+      "true": [
+        "R-dmhf"
+      ],
+      "pick": [
+        "R-dmhf"
+      ],
+      "p": 0.9906956565329367
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cvi",
+      "true": [
+        "R-blko",
+        "R-breh"
+      ],
+      "pick": [
+        "R-blko"
+      ],
+      "p": 0.5375795752124806
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cvq",
+      "true": [
+        "R-clma"
+      ],
+      "pick": [
+        "R-clma"
+      ],
+      "p": 0.9727504029332764
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cvu",
+      "true": [
+        "R-bqmw"
+      ],
+      "pick": [
+        "R-bqmw"
+      ],
+      "p": 0.9201058303045299
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cvv",
+      "true": [
+        "R-caxm",
+        "R-zfl"
+      ],
+      "pick": [
+        "R-caxm"
+      ],
+      "p": 0.9688995308048868
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cwb",
+      "true": [
+        "R-bxat",
+        "R-cgam",
+        "R-nni",
+        "R-prk",
+        "R-xpp"
+      ],
+      "pick": [
+        "R-nni"
+      ],
+      "p": 0.5835078964224083
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cwe",
+      "true": [
+        "R-bksg",
+        "R-bslh",
+        "R-clsk",
+        "R-cmou",
+        "R-cqdj",
+        "R-dilh",
+        "R-dkel",
+        "R-dqaz",
+        "R-hl"
+      ],
+      "pick": [
+        "R-hl"
+      ],
+      "p": 0.23946026413759966
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cwl",
+      "true": [
+        "R-dqrb"
+      ],
+      "pick": [
+        "R-dqrb"
+      ],
+      "p": 0.9763399403362123
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cwq",
+      "true": [
+        "R-bncq",
+        "R-cwnk"
+      ],
+      "pick": [
+        "R-cwnk"
+      ],
+      "p": 0.7962698690189198
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cwr",
+      "true": [
+        "R-cxxy",
+        "R-dgsj",
+        "R-wnl"
+      ],
+      "pick": [
+        "R-dgsj"
+      ],
+      "p": 0.46709953861490683
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cws",
+      "true": [
+        "R-biiw",
+        "R-cltj",
+        "R-hda",
+        "R-rcc"
+      ],
+      "pick": [
+        "R-biiw"
+      ],
+      "p": 0.8551908952939411
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cwx",
+      "true": [
+        "R-ctck",
+        "R-pde"
+      ],
+      "pick": [
+        "R-pde"
+      ],
+      "p": 0.8932123899811207
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cxj",
+      "true": [
+        "R-dlae"
+      ],
+      "pick": [
+        "R-dlae"
+      ],
+      "p": 0.8459084417272233
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cxy",
+      "true": [
+        "R-bvta",
+        "R-cxbv",
+        "R-doed",
+        "R-dpbz"
+      ],
+      "pick": [
+        "R-doed"
+      ],
+      "p": 0.8523506398833779
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cya",
+      "true": [
+        "R-bnon",
+        "R-ryb"
+      ],
+      "pick": [
+        "R-ryb"
+      ],
+      "p": 0.9745828824377495
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cye",
+      "true": [
+        "R-dbsf",
+        "R-dkrm"
+      ],
+      "pick": [
+        "R-dbsf"
+      ],
+      "p": 0.9700617021145131
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-cyw",
+      "true": [
+        "R-dldw"
+      ],
+      "pick": [
+        "R-dldw"
+      ],
+      "p": 0.9798123963954489
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-czm",
+      "true": [
+        "R-cruw"
+      ],
+      "pick": [
+        "R-cruw"
+      ],
+      "p": 0.9792786559388862
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-czn",
+      "true": [
+        "R-bjvh",
+        "R-ccye",
+        "R-csgv",
+        "R-sxj",
+        "R-szk"
+      ],
+      "pick": [
+        "R-csgv"
+      ],
+      "p": 0.4449045904625587
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-czo",
+      "true": [
+        "R-rwf"
+      ],
+      "pick": [
+        "R-rwf"
+      ],
+      "p": 0.9726950094472882
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dad",
+      "true": [
+        "R-bkno",
+        "R-dean",
+        "R-lrl",
+        "R-tez"
+      ],
+      "pick": [
+        "R-tez"
+      ],
+      "p": 0.9440575278771394
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dal",
+      "true": [
+        "R-cjuq"
+      ],
+      "pick": [
+        "R-cjuq"
+      ],
+      "p": 0.9847118545843911
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dav",
+      "true": [
+        "R-bfdu",
+        "R-cutr",
+        "R-deem",
+        "R-dyi"
+      ],
+      "pick": [],
+      "p": 0.30287511244161347
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-daz",
+      "true": [
+        "R-chyp"
+      ],
+      "pick": [
+        "R-chyp"
+      ],
+      "p": 0.9153391195112919
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dbi",
+      "true": [
+        "R-fvc"
+      ],
+      "pick": [
+        "R-fvc"
+      ],
+      "p": 0.9759522300090118
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dbm",
+      "true": [
+        "R-iub"
+      ],
+      "pick": [
+        "R-iub"
+      ],
+      "p": 0.9513182842903191
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dbn",
+      "true": [
+        "R-cjxz"
+      ],
+      "pick": [
+        "R-cjxz"
+      ],
+      "p": 0.9528713784306063
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dbs",
+      "true": [
+        "R-bpxk",
+        "R-bznw",
+        "R-cbbi",
+        "R-cjdo",
+        "R-ckda",
+        "R-cpud",
+        "R-ctfs",
+        "R-cunn",
+        "R-cvpj",
+        "R-cwuc",
+        "R-msd",
+        "R-siw",
+        "R-slr",
+        "R-vol"
+      ],
+      "pick": [
+        "R-cjdo"
+      ],
+      "p": 0.327543260254679
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dcf",
+      "true": [
+        "R-bhsa",
+        "R-dmps",
+        "R-frv",
+        "R-zvc"
+      ],
+      "pick": [
+        "R-frv"
+      ],
+      "p": 0.9073444471554529
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dcj",
+      "true": [
+        "R-bgxg"
+      ],
+      "pick": [
+        "R-bgxg"
+      ],
+      "p": 0.9879876517109142
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ddk",
+      "true": [
+        "R-boy",
+        "R-cnap"
+      ],
+      "pick": [
+        "R-boy"
+      ],
+      "p": 0.9344304081915998
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-ddy",
+      "true": [],
+      "pick": [
+        "R-cjjp"
+      ],
+      "p": 0.6993444753988262
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dek",
+      "true": [
+        "R-buny"
+      ],
+      "pick": [
+        "R-buny"
+      ],
+      "p": 0.8970682946470795
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dep",
+      "true": [
+        "R-inr"
+      ],
+      "pick": [
+        "R-inr"
+      ],
+      "p": 0.973838286334431
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dgg",
+      "true": [
+        "R-citw"
+      ],
+      "pick": [
+        "R-citw"
+      ],
+      "p": 0.8077987939773632
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dgn",
+      "true": [
+        "R-dcvn",
+        "R-ruv",
+        "R-zd"
+      ],
+      "pick": [
+        "R-zd"
+      ],
+      "p": 0.7693167809076743
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dha",
+      "true": [
+        "R-blnq",
+        "R-gmr"
+      ],
+      "pick": [
+        "R-blnq"
+      ],
+      "p": 0.3856295917079032
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dhb",
+      "true": [
+        "R-dfzf",
+        "R-dla"
+      ],
+      "pick": [
+        "R-dla"
+      ],
+      "p": 0.5399686889415201
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dhc",
+      "true": [
+        "R-tka"
+      ],
+      "pick": [
+        "R-tka"
+      ],
+      "p": 0.9756624552829672
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dhv",
+      "true": [
+        "R-cait"
+      ],
+      "pick": [
+        "R-cait"
+      ],
+      "p": 0.9763545946824054
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dia",
+      "true": [
+        "R-cpf"
+      ],
+      "pick": [
+        "R-cpf"
+      ],
+      "p": 0.985601733156863
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dig",
+      "true": [
+        "R-bgbu"
+      ],
+      "pick": [
+        "R-bgbu"
+      ],
+      "p": 0.9312046366408322
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dih",
+      "true": [
+        "R-bej",
+        "R-bsfp",
+        "R-bylc",
+        "R-clac"
+      ],
+      "pick": [
+        "R-bej"
+      ],
+      "p": 0.5150045506184376
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dil",
+      "true": [
+        "R-cllb"
+      ],
+      "pick": [
+        "R-cllb"
+      ],
+      "p": 0.9563543046526405
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dim",
+      "true": [
+        "R-qpu"
+      ],
+      "pick": [
+        "R-qpu"
+      ],
+      "p": 0.9600053543913791
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-diu",
+      "true": [
+        "R-blll",
+        "R-cdcu",
+        "R-cxcy",
+        "R-dpme",
+        "R-hww",
+        "R-nui"
+      ],
+      "pick": [
+        "R-dpme"
+      ],
+      "p": 0.3450093564350424
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dje",
+      "true": [
+        "R-pkq"
+      ],
+      "pick": [
+        "R-pkq"
+      ],
+      "p": 0.9764766548549176
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-djg",
+      "true": [
+        "R-crbp"
+      ],
+      "pick": [
+        "R-crbp"
+      ],
+      "p": 0.9894353685924581
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dlf",
+      "true": [],
+      "pick": [],
+      "p": 0.8893729618431693
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dlg",
+      "true": [
+        "R-bpup"
+      ],
+      "pick": [
+        "R-bpup"
+      ],
+      "p": 0.9590398189981324
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dlh",
+      "true": [
+        "R-cqyf",
+        "R-dmxc"
+      ],
+      "pick": [
+        "R-cqyf"
+      ],
+      "p": 0.9260097486839235
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dmd",
+      "true": [
+        "R-booc",
+        "R-daxi",
+        "R-pyl"
+      ],
+      "pick": [
+        "R-daxi"
+      ],
+      "p": 0.36128910228668515
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dmf",
+      "true": [
+        "R-bgud",
+        "R-bwuk",
+        "R-ddrp",
+        "R-zxm"
+      ],
+      "pick": [
+        "R-bwuk"
+      ],
+      "p": 0.6158504756172521
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dml",
+      "true": [
+        "R-bshe",
+        "R-bygg",
+        "R-dghl"
+      ],
+      "pick": [
+        "R-dghl"
+      ],
+      "p": 0.8675618791389706
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dna",
+      "true": [
+        "R-biiw",
+        "R-cltj",
+        "R-hda",
+        "R-rcc"
+      ],
+      "pick": [
+        "R-rcc"
+      ],
+      "p": 0.9383134396543586
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dns",
+      "true": [
+        "R-dmpj",
+        "R-zez"
+      ],
+      "pick": [
+        "R-dmpj"
+      ],
+      "p": 0.5598135253035131
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dog",
+      "true": [
+        "R-cmx",
+        "R-cpwq"
+      ],
+      "pick": [
+        "R-cpwq"
+      ],
+      "p": 0.9127884098282802
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dol",
+      "true": [
+        "R-davf"
+      ],
+      "pick": [
+        "R-davf"
+      ],
+      "p": 0.9922573947341184
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dop",
+      "true": [
+        "R-bzru",
+        "R-crbr"
+      ],
+      "pick": [
+        "R-crbr"
+      ],
+      "p": 0.8282938991997489
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dpa",
+      "true": [],
+      "pick": [],
+      "p": 0.9212180879040578
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dpp",
+      "true": [
+        "R-btfd"
+      ],
+      "pick": [
+        "R-btfd"
+      ],
+      "p": 0.9526085430151314
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dpx",
+      "true": [
+        "R-dgfn",
+        "R-swh"
+      ],
+      "pick": [
+        "R-swh"
+      ],
+      "p": 0.9497112468514656
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dpy",
+      "true": [
+        "R-ctix"
+      ],
+      "pick": [
+        "R-ctix"
+      ],
+      "p": 0.9790083832686133
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dqf",
+      "true": [
+        "R-cpkw"
+      ],
+      "pick": [
+        "R-cpkw"
+      ],
+      "p": 0.9741429391245134
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dqp",
+      "true": [
+        "R-bswc"
+      ],
+      "pick": [
+        "R-bswc"
+      ],
+      "p": 0.9637709973292053
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dqv",
+      "true": [
+        "R-bwsf"
+      ],
+      "pick": [
+        "R-bwsf"
+      ],
+      "p": 0.9358661321265848
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dqw",
+      "true": [
+        "R-crrv",
+        "R-mfk"
+      ],
+      "pick": [
+        "R-crrv"
+      ],
+      "p": 0.6205548540919751
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dre",
+      "true": [
+        "R-clfx",
+        "R-fps",
+        "R-thh"
+      ],
+      "pick": [
+        "R-thh"
+      ],
+      "p": 0.40585475344047584
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-drh",
+      "true": [
+        "R-cvhe"
+      ],
+      "pick": [
+        "R-cvhe"
+      ],
+      "p": 0.8931720939347183
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dri",
+      "true": [
+        "R-dpfd"
+      ],
+      "pick": [
+        "R-dpfd"
+      ],
+      "p": 0.868755239774567
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-drk",
+      "true": [
+        "R-dkmg"
+      ],
+      "pick": [
+        "R-dkmg"
+      ],
+      "p": 0.9733492114857113
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-drt",
+      "true": [],
+      "pick": [],
+      "p": 0.7914939734069556
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dso",
+      "true": [
+        "R-bhaq",
+        "R-blkq",
+        "R-qub"
+      ],
+      "pick": [
+        "R-qub"
+      ],
+      "p": 0.7992322519797713
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dsz",
+      "true": [
+        "R-bnxj",
+        "R-dhep",
+        "R-dpnt"
+      ],
+      "pick": [
+        "R-dhep"
+      ],
+      "p": 0.6334054663205143
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dtb",
+      "true": [
+        "R-dfwu",
+        "R-dgt"
+      ],
+      "pick": [
+        "R-dfwu"
+      ],
+      "p": 0.8389017432301649
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dtz",
+      "true": [
+        "R-bxov"
+      ],
+      "pick": [
+        "R-bxov"
+      ],
+      "p": 0.9545063872796467
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dui",
+      "true": [
+        "R-bvfv",
+        "R-bwkb",
+        "R-dpug"
+      ],
+      "pick": [
+        "R-bwkb"
+      ],
+      "p": 0.5954041491633043
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dvv",
+      "true": [
+        "R-baik",
+        "R-cnmw"
+      ],
+      "pick": [
+        "R-cnmw"
+      ],
+      "p": 0.5981940718394152
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dwc",
+      "true": [
+        "R-bpsq"
+      ],
+      "pick": [
+        "R-bpsq"
+      ],
+      "p": 0.9751041005906195
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dwk",
+      "true": [
+        "R-bmaa"
+      ],
+      "pick": [
+        "R-bmaa"
+      ],
+      "p": 0.9048602753366298
+    },
+    {
+      "case": "deepmatcher-dirty-dblp-scholar",
+      "id": "L-dwm",
+      "true": [
+        "R-bdaj",
+        "R-bgpb",
+        "R-bvr",
+        "R-ggm"
+      ],
+      "pick": [
+        "R-bgpb"
+      ],
+      "p": 0.8981079081219803
+    }
+  ]
+}

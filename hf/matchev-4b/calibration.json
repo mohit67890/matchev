@@ -1,0 +1,8 @@
+{
+  "temperature": 1.3133,
+  "nll": 0.1715,
+  "nll_at_1": 0.1812,
+  "questions": 1000,
+  "fold": "calibration",
+  "rotations": 1
+}

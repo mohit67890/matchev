@@ -1,0 +1,93 @@
+{
+ "model": "matchev-latest",
+ "sets": {
+  "invoices": [
+   {
+    "id": "INV-101",
+    "customer": "Acme Pvt Ltd",
+    "date": "2026-10-02",
+    "currency": "INR",
+    "base": 100000,
+    "total": 118000
+   },
+   {
+    "id": "INV-102",
+    "customer": "Acme Pvt Ltd",
+    "date": "2026-10-09",
+    "currency": "INR",
+    "base": 50000,
+    "total": 59000
+   },
+   {
+    "id": "INV-103",
+    "customer": "Beta Traders",
+    "date": "2026-10-12",
+    "currency": "INR",
+    "base": 50000,
+    "total": 59000
+   }
+  ],
+  "payments": [
+   {
+    "id": "PAY-9",
+    "payer": "ACME HOLDINGS LTD",
+    "date": "2026-10-28",
+    "currency": "INR",
+    "amount": 161975,
+    "ref": "INV101/102"
+   },
+   {
+    "id": "PAY-14",
+    "payer": "BETA TRADERS",
+    "date": "2026-10-30",
+    "currency": "INR",
+    "amount": 50000,
+    "ref": "INV-103 part"
+   },
+   {
+    "id": "PAY-15",
+    "payer": "GAMMA LLP",
+    "date": "2026-10-31",
+    "currency": "INR",
+    "amount": 12000,
+    "ref": ""
+   }
+  ],
+  "customer_parents": [
+   {
+    "id": "CP-1",
+    "child": "Acme Pvt Ltd",
+    "parent": "Acme Holdings Ltd"
+   }
+  ]
+ },
+ "matches": {
+  "cash": {
+   "from": "payments",
+   "to": "invoices",
+   "cardinality": "N:M",
+   "instructions": "Match each bank payment to the invoices it settles. `customer_parents` lists known parent companies.",
+   "rules": [
+    "from.currency = to.currency"
+   ],
+   "balance": {
+    "from": "amount",
+    "to": "total"
+   },
+   "adjustments": {
+    "withholding_tax": {
+     "instructions": "Tax deducted at source on the invoice `base`.",
+     "per": "to",
+     "max_pct": 0.1,
+     "of": "base"
+    },
+    "bank_fee": {
+     "instructions": "Flat charge deducted by the bank.",
+     "max": 50
+    }
+   },
+   "allow_partial": true,
+   "tolerance": 1
+  }
+ }
+}

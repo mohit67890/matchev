@@ -1,0 +1,2983 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "wdc-computers",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "cda9dc1",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "mlx",
+    "adapter": "reports/fast/pod-4b-ft/out/train/best",
+    "temperature": 1.379,
+    "rotations": 1,
+    "tokens_per_question": 3342
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 201,
+    "shortlist_recall": 0.9851,
+    "accuracy": 0.4867,
+    "accuracy_with_match": 0.5025,
+    "accuracy_no_match": 0.4545,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.9526625500528293,
+      "share_of_matched_records": 0.005
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.005,
+        "precision": 1.0
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.0647,
+    "seconds_per_question": 2.061
+  },
+  "questions": [
+    {
+      "case": "wdc-computers",
+      "id": "L-a",
+      "true": [
+        "R-bfn"
+      ],
+      "pick": [
+        "R-wy"
+      ],
+      "p": 0.4451070237776535
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-b",
+      "true": [
+        "R-mb"
+      ],
+      "pick": [
+        "R-mb"
+      ],
+      "p": 0.3484966724552152
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-c",
+      "true": [
+        "R-rf"
+      ],
+      "pick": [],
+      "p": 0.31429153125694803
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-d",
+      "true": [
+        "R-iy"
+      ],
+      "pick": [
+        "R-iy"
+      ],
+      "p": 0.7028806109325915
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-e",
+      "true": [],
+      "pick": [
+        "R-bjm"
+      ],
+      "p": 0.6071789412284077
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-f",
+      "true": [
+        "R-bau",
+        "R-zu"
+      ],
+      "pick": [
+        "R-bau"
+      ],
+      "p": 0.5139310260741418
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-g",
+      "true": [
+        "R-qb"
+      ],
+      "pick": [
+        "R-qb"
+      ],
+      "p": 0.5037090100271002
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-i",
+      "true": [
+        "R-ig"
+      ],
+      "pick": [
+        "R-ig"
+      ],
+      "p": 0.501077554100975
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-j",
+      "true": [],
+      "pick": [],
+      "p": 0.3457929375932946
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-k",
+      "true": [
+        "R-bai",
+        "R-va"
+      ],
+      "pick": [
+        "R-va"
+      ],
+      "p": 0.5135078989186159
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-l",
+      "true": [
+        "R-bek",
+        "R-tx"
+      ],
+      "pick": [],
+      "p": 0.5106680600438324
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-m",
+      "true": [],
+      "pick": [
+        "R-ge"
+      ],
+      "p": 0.3290718923240033
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-o",
+      "true": [
+        "R-ui"
+      ],
+      "pick": [
+        "R-em"
+      ],
+      "p": 0.5434123335463604
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-p",
+      "true": [
+        "R-go",
+        "R-xy"
+      ],
+      "pick": [
+        "R-go"
+      ],
+      "p": 0.5131987752658347
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-r",
+      "true": [
+        "R-bkl",
+        "R-v"
+      ],
+      "pick": [
+        "R-ux"
+      ],
+      "p": 0.5340754693990832
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-s",
+      "true": [
+        "R-vw"
+      ],
+      "pick": [
+        "R-vw"
+      ],
+      "p": 0.6382290122406323
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-t",
+      "true": [
+        "R-yz"
+      ],
+      "pick": [
+        "R-yz"
+      ],
+      "p": 0.5044903391706044
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-u",
+      "true": [
+        "R-ur"
+      ],
+      "pick": [
+        "R-ur"
+      ],
+      "p": 0.8156285198032258
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-v",
+      "true": [],
+      "pick": [],
+      "p": 0.3797939221485537
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-w",
+      "true": [
+        "R-rj"
+      ],
+      "pick": [
+        "R-rj"
+      ],
+      "p": 0.7934739875092377
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-z",
+      "true": [
+        "R-s"
+      ],
+      "pick": [],
+      "p": 0.3601271244367523
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bb",
+      "true": [],
+      "pick": [],
+      "p": 0.4843280233830381
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bd",
+      "true": [
+        "R-bfe"
+      ],
+      "pick": [
+        "R-bfe"
+      ],
+      "p": 0.5697488093389466
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-be",
+      "true": [
+        "R-bgs"
+      ],
+      "pick": [
+        "R-bgs"
+      ],
+      "p": 0.505541157826441
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bi",
+      "true": [],
+      "pick": [],
+      "p": 0.6388199497755777
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bj",
+      "true": [
+        "R-eg",
+        "R-yb"
+      ],
+      "pick": [
+        "R-yb"
+      ],
+      "p": 0.6711031370576719
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bk",
+      "true": [
+        "R-mr"
+      ],
+      "pick": [
+        "R-mr"
+      ],
+      "p": 0.4267796422447588
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bl",
+      "true": [
+        "R-bb"
+      ],
+      "pick": [
+        "R-bb"
+      ],
+      "p": 0.39809056575899066
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bm",
+      "true": [
+        "R-biz"
+      ],
+      "pick": [
+        "R-biz"
+      ],
+      "p": 0.9526625500528293
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bn",
+      "true": [
+        "R-bjs"
+      ],
+      "pick": [
+        "R-bjs"
+      ],
+      "p": 0.41124292357803227
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bo",
+      "true": [],
+      "pick": [
+        "R-ym"
+      ],
+      "p": 0.6233671841459794
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bq",
+      "true": [],
+      "pick": [],
+      "p": 0.429974684478082
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bs",
+      "true": [],
+      "pick": [],
+      "p": 0.4428661341493703
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bt",
+      "true": [
+        "R-kx"
+      ],
+      "pick": [
+        "R-kx"
+      ],
+      "p": 0.527556676391315
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bu",
+      "true": [],
+      "pick": [
+        "R-bau"
+      ],
+      "p": 0.35367732942742147
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bv",
+      "true": [
+        "R-bcr"
+      ],
+      "pick": [
+        "R-bcr"
+      ],
+      "p": 0.5292722261426042
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-bx",
+      "true": [
+        "R-fm"
+      ],
+      "pick": [
+        "R-blt"
+      ],
+      "p": 0.47537617406061927
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-by",
+      "true": [],
+      "pick": [
+        "R-k"
+      ],
+      "p": 0.35847592995355393
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cd",
+      "true": [],
+      "pick": [
+        "R-bfx"
+      ],
+      "p": 0.47411641291304013
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cf",
+      "true": [],
+      "pick": [
+        "R-bao"
+      ],
+      "p": 0.33127211817456026
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cg",
+      "true": [
+        "R-bkf"
+      ],
+      "pick": [],
+      "p": 0.43994102169694654
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ch",
+      "true": [
+        "R-bcm"
+      ],
+      "pick": [
+        "R-bcm"
+      ],
+      "p": 0.3799078340699456
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ci",
+      "true": [
+        "R-bkk",
+        "R-ds"
+      ],
+      "pick": [
+        "R-bkk"
+      ],
+      "p": 0.32545314379332113
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cj",
+      "true": [],
+      "pick": [
+        "R-wc"
+      ],
+      "p": 0.3917605877390388
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ck",
+      "true": [
+        "R-bds",
+        "R-zc"
+      ],
+      "pick": [
+        "R-bds"
+      ],
+      "p": 0.3835853394163093
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cl",
+      "true": [],
+      "pick": [
+        "R-ox"
+      ],
+      "p": 0.3968811726300525
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cm",
+      "true": [
+        "R-uy"
+      ],
+      "pick": [],
+      "p": 0.5825488035749466
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cn",
+      "true": [],
+      "pick": [],
+      "p": 0.37564441998788095
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cp",
+      "true": [
+        "R-tg"
+      ],
+      "pick": [
+        "R-tg"
+      ],
+      "p": 0.48490326015935353
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cq",
+      "true": [
+        "R-xt"
+      ],
+      "pick": [],
+      "p": 0.43128913280561665
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cr",
+      "true": [],
+      "pick": [],
+      "p": 0.4934818772356186
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ct",
+      "true": [],
+      "pick": [
+        "R-bgi"
+      ],
+      "p": 0.6535431648441455
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cu",
+      "true": [
+        "R-bdy"
+      ],
+      "pick": [
+        "R-bdy"
+      ],
+      "p": 0.4782157214352408
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cv",
+      "true": [],
+      "pick": [
+        "R-en"
+      ],
+      "p": 0.4058855731640221
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cx",
+      "true": [],
+      "pick": [
+        "R-ic"
+      ],
+      "p": 0.36688396640922943
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cy",
+      "true": [
+        "R-bkn"
+      ],
+      "pick": [],
+      "p": 0.557129279066049
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-cz",
+      "true": [
+        "R-ga"
+      ],
+      "pick": [
+        "R-ga"
+      ],
+      "p": 0.380759058462339
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-da",
+      "true": [],
+      "pick": [
+        "R-bap"
+      ],
+      "p": 0.5340308944970639
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dd",
+      "true": [
+        "R-xj"
+      ],
+      "pick": [],
+      "p": 0.4028830088009963
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-de",
+      "true": [],
+      "pick": [
+        "R-xx"
+      ],
+      "p": 0.539075899417913
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-df",
+      "true": [
+        "R-qx"
+      ],
+      "pick": [],
+      "p": 0.42876427686963475
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dg",
+      "true": [
+        "R-le"
+      ],
+      "pick": [
+        "R-blq"
+      ],
+      "p": 0.5695973783446823
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dh",
+      "true": [
+        "R-of"
+      ],
+      "pick": [
+        "R-bli"
+      ],
+      "p": 0.5352585461367217
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-di",
+      "true": [],
+      "pick": [
+        "R-en"
+      ],
+      "p": 0.4407030797742356
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dj",
+      "true": [],
+      "pick": [
+        "R-bdo"
+      ],
+      "p": 0.44022669377533596
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dk",
+      "true": [
+        "R-pf"
+      ],
+      "pick": [
+        "R-pf"
+      ],
+      "p": 0.7378032799680354
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dl",
+      "true": [
+        "R-tg"
+      ],
+      "pick": [
+        "R-tg"
+      ],
+      "p": 0.5052650365341825
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dm",
+      "true": [
+        "R-yq"
+      ],
+      "pick": [
+        "R-yq"
+      ],
+      "p": 0.40398631187707695
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dn",
+      "true": [
+        "R-dp"
+      ],
+      "pick": [
+        "R-ra"
+      ],
+      "p": 0.3169183150723767
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-do",
+      "true": [
+        "R-bhu"
+      ],
+      "pick": [],
+      "p": 0.47941383054169384
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dp",
+      "true": [],
+      "pick": [],
+      "p": 0.7079224869321818
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dq",
+      "true": [
+        "R-nm"
+      ],
+      "pick": [
+        "R-nm"
+      ],
+      "p": 0.5177763060297776
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dr",
+      "true": [],
+      "pick": [],
+      "p": 0.5276707720800187
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ds",
+      "true": [
+        "R-bgm"
+      ],
+      "pick": [],
+      "p": 0.5791294016302487
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dv",
+      "true": [
+        "R-dr"
+      ],
+      "pick": [
+        "R-dr"
+      ],
+      "p": 0.5036147071018748
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dw",
+      "true": [],
+      "pick": [],
+      "p": 0.5653366670130425
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-dz",
+      "true": [],
+      "pick": [
+        "R-xj"
+      ],
+      "p": 0.4251956355385387
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-eb",
+      "true": [
+        "R-bjy"
+      ],
+      "pick": [
+        "R-bjy"
+      ],
+      "p": 0.4435460129678715
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ed",
+      "true": [],
+      "pick": [],
+      "p": 0.5158445790752055
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ee",
+      "true": [],
+      "pick": [
+        "R-ho"
+      ],
+      "p": 0.43602741804615774
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ef",
+      "true": [],
+      "pick": [],
+      "p": 0.6363960902656028
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-eg",
+      "true": [
+        "R-wy"
+      ],
+      "pick": [
+        "R-wy"
+      ],
+      "p": 0.4623268118504302
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ei",
+      "true": [
+        "R-bhm"
+      ],
+      "pick": [
+        "R-et"
+      ],
+      "p": 0.6873982970381438
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ej",
+      "true": [
+        "R-bej"
+      ],
+      "pick": [],
+      "p": 0.41160479436884617
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-el",
+      "true": [
+        "R-bgi"
+      ],
+      "pick": [
+        "R-bgi"
+      ],
+      "p": 0.7149451739586531
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-em",
+      "true": [
+        "R-gs"
+      ],
+      "pick": [],
+      "p": 0.5090001669087283
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-en",
+      "true": [
+        "R-cx"
+      ],
+      "pick": [
+        "R-bel"
+      ],
+      "p": 0.5526982993286033
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-eo",
+      "true": [
+        "R-tn"
+      ],
+      "pick": [],
+      "p": 0.511786285086175
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ep",
+      "true": [],
+      "pick": [],
+      "p": 0.5367770253409502
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-eq",
+      "true": [
+        "R-bbq"
+      ],
+      "pick": [
+        "R-bbq"
+      ],
+      "p": 0.5637317510168668
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-er",
+      "true": [
+        "R-eo"
+      ],
+      "pick": [],
+      "p": 0.4110093009597379
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-es",
+      "true": [
+        "R-ov"
+      ],
+      "pick": [
+        "R-ov"
+      ],
+      "p": 0.5755788643426597
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-et",
+      "true": [
+        "R-uu"
+      ],
+      "pick": [
+        "R-uu"
+      ],
+      "p": 0.5329291362373614
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ev",
+      "true": [],
+      "pick": [
+        "R-cc"
+      ],
+      "p": 0.5789514089461659
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ey",
+      "true": [
+        "R-bgd"
+      ],
+      "pick": [
+        "R-bgd"
+      ],
+      "p": 0.4502127595300617
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ez",
+      "true": [
+        "R-qu"
+      ],
+      "pick": [
+        "R-qu"
+      ],
+      "p": 0.3842079470827122
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fa",
+      "true": [
+        "R-lm"
+      ],
+      "pick": [],
+      "p": 0.5489806175728659
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fb",
+      "true": [],
+      "pick": [],
+      "p": 0.46591402679302296
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fc",
+      "true": [
+        "R-mb"
+      ],
+      "pick": [
+        "R-mb"
+      ],
+      "p": 0.48061607661295447
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fd",
+      "true": [
+        "R-baf"
+      ],
+      "pick": [
+        "R-baf"
+      ],
+      "p": 0.8542793804223165
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ff",
+      "true": [],
+      "pick": [],
+      "p": 0.5374841879330442
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fg",
+      "true": [
+        "R-bcx"
+      ],
+      "pick": [
+        "R-bcx"
+      ],
+      "p": 0.48815691459761074
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fi",
+      "true": [
+        "R-hi"
+      ],
+      "pick": [
+        "R-hi"
+      ],
+      "p": 0.4456258998527822
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fj",
+      "true": [
+        "R-ey"
+      ],
+      "pick": [
+        "R-mp"
+      ],
+      "p": 0.48351816973464856
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fk",
+      "true": [
+        "R-bfk"
+      ],
+      "pick": [
+        "R-bcd"
+      ],
+      "p": 0.48155508297807326
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fl",
+      "true": [
+        "R-pb"
+      ],
+      "pick": [],
+      "p": 0.7754598580103439
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fm",
+      "true": [
+        "R-ly"
+      ],
+      "pick": [
+        "R-bjv"
+      ],
+      "p": 0.3666403368615416
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fo",
+      "true": [],
+      "pick": [
+        "R-eb"
+      ],
+      "p": 0.5337738063487153
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fq",
+      "true": [],
+      "pick": [],
+      "p": 0.5039628401636927
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fr",
+      "true": [],
+      "pick": [
+        "R-bgt"
+      ],
+      "p": 0.513920644390576
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fs",
+      "true": [
+        "R-hq"
+      ],
+      "pick": [
+        "R-za"
+      ],
+      "p": 0.6201467219567182
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ft",
+      "true": [
+        "R-xc"
+      ],
+      "pick": [
+        "R-ov"
+      ],
+      "p": 0.6920900553098116
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fu",
+      "true": [],
+      "pick": [
+        "R-blt"
+      ],
+      "p": 0.40274211156769996
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fw",
+      "true": [
+        "R-b"
+      ],
+      "pick": [],
+      "p": 0.7229435423475518
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fx",
+      "true": [
+        "R-bgt"
+      ],
+      "pick": [
+        "R-bgt"
+      ],
+      "p": 0.6072904584744975
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fy",
+      "true": [
+        "R-ur"
+      ],
+      "pick": [
+        "R-ur"
+      ],
+      "p": 0.6191232683094086
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-fz",
+      "true": [
+        "R-bck"
+      ],
+      "pick": [
+        "R-bfr"
+      ],
+      "p": 0.40782131589761456
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ga",
+      "true": [
+        "R-beb"
+      ],
+      "pick": [
+        "R-baf"
+      ],
+      "p": 0.796042863105135
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gd",
+      "true": [
+        "R-qc"
+      ],
+      "pick": [],
+      "p": 0.34539273381337815
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ge",
+      "true": [],
+      "pick": [
+        "R-ft"
+      ],
+      "p": 0.45257699048050476
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gf",
+      "true": [],
+      "pick": [],
+      "p": 0.5285941378736025
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gg",
+      "true": [],
+      "pick": [
+        "R-vl"
+      ],
+      "p": 0.3986193669588774
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gh",
+      "true": [
+        "R-bmo",
+        "R-wp"
+      ],
+      "pick": [
+        "R-wp"
+      ],
+      "p": 0.394114375421594
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gi",
+      "true": [],
+      "pick": [],
+      "p": 0.440317915484871
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gj",
+      "true": [],
+      "pick": [],
+      "p": 0.5109966547102575
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gk",
+      "true": [],
+      "pick": [
+        "R-zs"
+      ],
+      "p": 0.6565009938926947
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gm",
+      "true": [
+        "R-bil",
+        "R-t"
+      ],
+      "pick": [
+        "R-t"
+      ],
+      "p": 0.33081953951611875
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-go",
+      "true": [
+        "R-so",
+        "R-ty"
+      ],
+      "pick": [
+        "R-ty"
+      ],
+      "p": 0.29528272357590035
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gp",
+      "true": [
+        "R-dv"
+      ],
+      "pick": [],
+      "p": 0.5340925918592032
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gq",
+      "true": [
+        "R-baq"
+      ],
+      "pick": [
+        "R-la"
+      ],
+      "p": 0.5611593540215154
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gs",
+      "true": [
+        "R-ms"
+      ],
+      "pick": [
+        "R-ms"
+      ],
+      "p": 0.6546587891433623
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gt",
+      "true": [],
+      "pick": [
+        "R-bjm"
+      ],
+      "p": 0.6090509526060011
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gu",
+      "true": [
+        "R-rf"
+      ],
+      "pick": [
+        "R-rf"
+      ],
+      "p": 0.40744664796048463
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gv",
+      "true": [
+        "R-bag"
+      ],
+      "pick": [],
+      "p": 0.34336718173252573
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gw",
+      "true": [
+        "R-bca"
+      ],
+      "pick": [
+        "R-bca"
+      ],
+      "p": 0.38955233196111116
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gx",
+      "true": [],
+      "pick": [],
+      "p": 0.5824076777581689
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gy",
+      "true": [
+        "R-ws"
+      ],
+      "pick": [
+        "R-beu"
+      ],
+      "p": 0.6422324202061067
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-gz",
+      "true": [
+        "R-xq"
+      ],
+      "pick": [
+        "R-qb"
+      ],
+      "p": 0.4079344171219106
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hb",
+      "true": [
+        "R-bio",
+        "R-pi"
+      ],
+      "pick": [
+        "R-bio"
+      ],
+      "p": 0.6701170968905842
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hc",
+      "true": [
+        "R-ee"
+      ],
+      "pick": [
+        "R-bac"
+      ],
+      "p": 0.6819562849359088
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-he",
+      "true": [],
+      "pick": [
+        "R-dy"
+      ],
+      "p": 0.9461443003838809
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hf",
+      "true": [
+        "R-ik"
+      ],
+      "pick": [
+        "R-ik"
+      ],
+      "p": 0.4379000759486565
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hg",
+      "true": [],
+      "pick": [
+        "R-bmp"
+      ],
+      "p": 0.4292394801963861
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hi",
+      "true": [
+        "R-jh"
+      ],
+      "pick": [],
+      "p": 0.5297952393857706
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hk",
+      "true": [],
+      "pick": [
+        "R-ox"
+      ],
+      "p": 0.4498066877327268
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hl",
+      "true": [
+        "R-mz",
+        "R-qi"
+      ],
+      "pick": [
+        "R-mz"
+      ],
+      "p": 0.38530165534176025
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hm",
+      "true": [
+        "R-ij",
+        "R-ls"
+      ],
+      "pick": [
+        "R-ij"
+      ],
+      "p": 0.49760276442520157
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hn",
+      "true": [
+        "R-ho"
+      ],
+      "pick": [
+        "R-ho"
+      ],
+      "p": 0.49042035932904554
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ho",
+      "true": [
+        "R-bdo"
+      ],
+      "pick": [],
+      "p": 0.4572175333900535
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hp",
+      "true": [],
+      "pick": [
+        "R-qx"
+      ],
+      "p": 0.40555481322290043
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hq",
+      "true": [
+        "R-zm"
+      ],
+      "pick": [
+        "R-us"
+      ],
+      "p": 0.4547097667749134
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hr",
+      "true": [
+        "R-bcs"
+      ],
+      "pick": [],
+      "p": 0.47682071764416867
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hs",
+      "true": [
+        "R-bdi"
+      ],
+      "pick": [
+        "R-hi"
+      ],
+      "p": 0.44713585342350354
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ht",
+      "true": [],
+      "pick": [
+        "R-z"
+      ],
+      "p": 0.9349279457357884
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hw",
+      "true": [
+        "R-nd"
+      ],
+      "pick": [],
+      "p": 0.586512596664678
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hx",
+      "true": [],
+      "pick": [
+        "R-qv"
+      ],
+      "p": 0.5763499519706055
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-hz",
+      "true": [
+        "R-qe"
+      ],
+      "pick": [],
+      "p": 0.6013195230522148
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ia",
+      "true": [
+        "R-ws"
+      ],
+      "pick": [
+        "R-ws"
+      ],
+      "p": 0.501189959696226
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ib",
+      "true": [
+        "R-bay"
+      ],
+      "pick": [
+        "R-bay"
+      ],
+      "p": 0.5567517479794818
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ic",
+      "true": [
+        "R-bkn"
+      ],
+      "pick": [],
+      "p": 0.584578063347354
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-id",
+      "true": [
+        "R-op"
+      ],
+      "pick": [
+        "R-op"
+      ],
+      "p": 0.6142437544691823
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ie",
+      "true": [
+        "R-gm"
+      ],
+      "pick": [
+        "R-om"
+      ],
+      "p": 0.7184113210055338
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-if",
+      "true": [],
+      "pick": [],
+      "p": 0.530005845965606
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ig",
+      "true": [
+        "R-bis"
+      ],
+      "pick": [
+        "R-cu"
+      ],
+      "p": 0.44342899613205444
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ih",
+      "true": [
+        "R-pf"
+      ],
+      "pick": [
+        "R-pf"
+      ],
+      "p": 0.5571568503997587
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ij",
+      "true": [],
+      "pick": [
+        "R-bmq"
+      ],
+      "p": 0.36762244596340876
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ik",
+      "true": [
+        "R-kv"
+      ],
+      "pick": [
+        "R-baj"
+      ],
+      "p": 0.4723832962090685
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-il",
+      "true": [
+        "R-xv"
+      ],
+      "pick": [],
+      "p": 0.556866322047703
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-in",
+      "true": [],
+      "pick": [],
+      "p": 0.502004736463713
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-io",
+      "true": [
+        "R-bgq"
+      ],
+      "pick": [
+        "R-r"
+      ],
+      "p": 0.4223403234573577
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iq",
+      "true": [],
+      "pick": [],
+      "p": 0.4018868834347657
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ir",
+      "true": [
+        "R-nb",
+        "R-zk"
+      ],
+      "pick": [
+        "R-nb"
+      ],
+      "p": 0.6539881963982839
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-is",
+      "true": [],
+      "pick": [
+        "R-vp"
+      ],
+      "p": 0.8160694258889778
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-it",
+      "true": [
+        "R-bgu"
+      ],
+      "pick": [
+        "R-bgu"
+      ],
+      "p": 0.49979165024514105
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iv",
+      "true": [
+        "R-zg"
+      ],
+      "pick": [
+        "R-ox"
+      ],
+      "p": 0.39931798845370464
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iw",
+      "true": [
+        "R-bfq"
+      ],
+      "pick": [
+        "R-ty"
+      ],
+      "p": 0.25158661165470647
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ix",
+      "true": [
+        "R-bls"
+      ],
+      "pick": [],
+      "p": 0.6296814549981234
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iy",
+      "true": [
+        "R-bim"
+      ],
+      "pick": [
+        "R-rj"
+      ],
+      "p": 0.801735168107421
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-iz",
+      "true": [
+        "R-nd"
+      ],
+      "pick": [
+        "R-nd"
+      ],
+      "p": 0.5522183772839192
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ja",
+      "true": [
+        "R-bab",
+        "R-uo"
+      ],
+      "pick": [],
+      "p": 0.4630821203551567
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jb",
+      "true": [
+        "R-br"
+      ],
+      "pick": [],
+      "p": 0.582522256316819
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jc",
+      "true": [
+        "R-oa"
+      ],
+      "pick": [],
+      "p": 0.5137477762621048
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jd",
+      "true": [
+        "R-yv"
+      ],
+      "pick": [
+        "R-yv"
+      ],
+      "p": 0.42246521864002057
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jf",
+      "true": [],
+      "pick": [
+        "R-jy"
+      ],
+      "p": 0.5626168351861056
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jg",
+      "true": [],
+      "pick": [
+        "R-bw"
+      ],
+      "p": 0.4054242924773325
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jh",
+      "true": [],
+      "pick": [
+        "R-tc"
+      ],
+      "p": 0.4429391170773441
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ji",
+      "true": [
+        "R-lm"
+      ],
+      "pick": [],
+      "p": 0.71051663259884
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jj",
+      "true": [
+        "R-bbu"
+      ],
+      "pick": [],
+      "p": 0.3842526292806873
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jk",
+      "true": [],
+      "pick": [],
+      "p": 0.4443785296355216
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jm",
+      "true": [
+        "R-fm"
+      ],
+      "pick": [
+        "R-blt"
+      ],
+      "p": 0.3393183678635849
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jn",
+      "true": [
+        "R-bbf"
+      ],
+      "pick": [
+        "R-bfy"
+      ],
+      "p": 0.44220652138272626
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jp",
+      "true": [
+        "R-bac"
+      ],
+      "pick": [
+        "R-bac"
+      ],
+      "p": 0.9423989885822887
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jq",
+      "true": [
+        "R-vx"
+      ],
+      "pick": [
+        "R-dv"
+      ],
+      "p": 0.45371536296426085
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jr",
+      "true": [
+        "R-ka"
+      ],
+      "pick": [
+        "R-up"
+      ],
+      "p": 0.42602860770445017
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-js",
+      "true": [
+        "R-fl",
+        "R-mx"
+      ],
+      "pick": [
+        "R-fl"
+      ],
+      "p": 0.5864885216357163
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jt",
+      "true": [
+        "R-mk",
+        "R-uj"
+      ],
+      "pick": [
+        "R-mk"
+      ],
+      "p": 0.393313766976995
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ju",
+      "true": [
+        "R-bja"
+      ],
+      "pick": [
+        "R-bja"
+      ],
+      "p": 0.5611509577713819
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jw",
+      "true": [
+        "R-bbi"
+      ],
+      "pick": [
+        "R-b"
+      ],
+      "p": 0.4119675007717737
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jx",
+      "true": [],
+      "pick": [],
+      "p": 0.5105253152350899
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-jy",
+      "true": [],
+      "pick": [
+        "R-sk"
+      ],
+      "p": 0.32848006791889006
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kb",
+      "true": [],
+      "pick": [],
+      "p": 0.5079792149104323
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kc",
+      "true": [],
+      "pick": [
+        "R-xy"
+      ],
+      "p": 0.4489663015814503
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ke",
+      "true": [
+        "R-fw"
+      ],
+      "pick": [
+        "R-fw"
+      ],
+      "p": 0.5765172673180122
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kf",
+      "true": [
+        "R-bgr"
+      ],
+      "pick": [
+        "R-bgr"
+      ],
+      "p": 0.5878839441263267
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kg",
+      "true": [],
+      "pick": [
+        "R-jy"
+      ],
+      "p": 0.4697078629169791
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kh",
+      "true": [],
+      "pick": [],
+      "p": 0.4871257286692512
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kk",
+      "true": [
+        "R-vp"
+      ],
+      "pick": [
+        "R-vp"
+      ],
+      "p": 0.7556452892727862
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-km",
+      "true": [],
+      "pick": [
+        "R-vx"
+      ],
+      "p": 0.4704090688047311
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ko",
+      "true": [
+        "R-sp"
+      ],
+      "pick": [],
+      "p": 0.5930237975074549
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kp",
+      "true": [
+        "R-dy"
+      ],
+      "pick": [
+        "R-dy"
+      ],
+      "p": 0.930977796496594
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kq",
+      "true": [
+        "R-op"
+      ],
+      "pick": [],
+      "p": 0.4764607714094792
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kt",
+      "true": [
+        "R-bgq"
+      ],
+      "pick": [
+        "R-bgq"
+      ],
+      "p": 0.4528925880868736
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ku",
+      "true": [],
+      "pick": [
+        "R-cu"
+      ],
+      "p": 0.5499864462252985
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kv",
+      "true": [],
+      "pick": [
+        "R-ig"
+      ],
+      "p": 0.4962075785315734
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kw",
+      "true": [
+        "R-bao"
+      ],
+      "pick": [
+        "R-bao"
+      ],
+      "p": 0.553048588703167
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kx",
+      "true": [],
+      "pick": [],
+      "p": 0.618685908037303
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ky",
+      "true": [
+        "R-du"
+      ],
+      "pick": [],
+      "p": 0.36802789003709446
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-kz",
+      "true": [
+        "R-bih"
+      ],
+      "pick": [],
+      "p": 0.4867910374825818
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-la",
+      "true": [
+        "R-bbu"
+      ],
+      "pick": [],
+      "p": 0.4960371453991092
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lc",
+      "true": [
+        "R-bx",
+        "R-cb"
+      ],
+      "pick": [
+        "R-bx"
+      ],
+      "p": 0.3932330787118482
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ld",
+      "true": [
+        "R-br"
+      ],
+      "pick": [
+        "R-br"
+      ],
+      "p": 0.7057024313350194
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lf",
+      "true": [
+        "R-bcb"
+      ],
+      "pick": [],
+      "p": 0.37351657880825134
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lg",
+      "true": [
+        "R-h"
+      ],
+      "pick": [
+        "R-h"
+      ],
+      "p": 0.6681718454015927
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lh",
+      "true": [
+        "R-jh"
+      ],
+      "pick": [],
+      "p": 0.5460304355810153
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-li",
+      "true": [
+        "R-cd"
+      ],
+      "pick": [],
+      "p": 0.40550330021940434
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lj",
+      "true": [
+        "R-blx"
+      ],
+      "pick": [
+        "R-blx"
+      ],
+      "p": 0.869753728352278
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lk",
+      "true": [
+        "R-jp"
+      ],
+      "pick": [],
+      "p": 0.4879193316689215
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lm",
+      "true": [
+        "R-rk"
+      ],
+      "pick": [
+        "R-iu"
+      ],
+      "p": 0.5092956598715669
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ln",
+      "true": [
+        "R-c"
+      ],
+      "pick": [],
+      "p": 0.48217231420614853
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lo",
+      "true": [
+        "R-bay"
+      ],
+      "pick": [],
+      "p": 0.5144942647388118
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lq",
+      "true": [
+        "R-hz"
+      ],
+      "pick": [],
+      "p": 0.5783406757746942
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ls",
+      "true": [],
+      "pick": [
+        "R-ge"
+      ],
+      "p": 0.46179616169746096
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lt",
+      "true": [
+        "R-wg"
+      ],
+      "pick": [
+        "R-bbj"
+      ],
+      "p": 0.38385626251283433
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lu",
+      "true": [
+        "R-blc"
+      ],
+      "pick": [],
+      "p": 0.812372352545794
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lv",
+      "true": [],
+      "pick": [],
+      "p": 0.6206101713323323
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-lx",
+      "true": [
+        "R-bfy"
+      ],
+      "pick": [
+        "R-bfy"
+      ],
+      "p": 0.44186678388831435
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ly",
+      "true": [],
+      "pick": [
+        "R-xd"
+      ],
+      "p": 0.47965146009005427
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ma",
+      "true": [
+        "R-blm"
+      ],
+      "pick": [],
+      "p": 0.5355102031422669
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mc",
+      "true": [],
+      "pick": [
+        "R-rk"
+      ],
+      "p": 0.5051223580963158
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-md",
+      "true": [
+        "R-xd"
+      ],
+      "pick": [
+        "R-xd"
+      ],
+      "p": 0.547427715176555
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-me",
+      "true": [],
+      "pick": [
+        "R-hx"
+      ],
+      "p": 0.4064530133254905
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mf",
+      "true": [],
+      "pick": [],
+      "p": 0.5294791047652434
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mh",
+      "true": [],
+      "pick": [],
+      "p": 0.5364819931255537
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mj",
+      "true": [
+        "R-fx",
+        "R-iz"
+      ],
+      "pick": [
+        "R-iz"
+      ],
+      "p": 0.5068651808571384
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mk",
+      "true": [
+        "R-jq"
+      ],
+      "pick": [],
+      "p": 0.38403862508639763
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ml",
+      "true": [
+        "R-sx"
+      ],
+      "pick": [],
+      "p": 0.31766625574246754
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mm",
+      "true": [
+        "R-mp"
+      ],
+      "pick": [
+        "R-mp"
+      ],
+      "p": 0.48289124090938984
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mn",
+      "true": [
+        "R-bdz"
+      ],
+      "pick": [
+        "R-bdz"
+      ],
+      "p": 0.4052912229612608
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mo",
+      "true": [
+        "R-bis"
+      ],
+      "pick": [
+        "R-bis"
+      ],
+      "p": 0.4304446524207444
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mq",
+      "true": [],
+      "pick": [],
+      "p": 0.47020716899094617
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mr",
+      "true": [
+        "R-bhp"
+      ],
+      "pick": [
+        "R-bhp"
+      ],
+      "p": 0.5717369541898301
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ms",
+      "true": [
+        "R-yn"
+      ],
+      "pick": [
+        "R-yn"
+      ],
+      "p": 0.449870109819413
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mt",
+      "true": [
+        "R-bel"
+      ],
+      "pick": [
+        "R-bel"
+      ],
+      "p": 0.7019917111765293
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mu",
+      "true": [
+        "R-om"
+      ],
+      "pick": [
+        "R-om"
+      ],
+      "p": 0.9352943825171047
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mv",
+      "true": [],
+      "pick": [
+        "R-ms"
+      ],
+      "p": 0.5133042534913334
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-mx",
+      "true": [],
+      "pick": [
+        "R-bgu"
+      ],
+      "p": 0.49627235886349486
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-my",
+      "true": [
+        "R-ms"
+      ],
+      "pick": [
+        "R-ms"
+      ],
+      "p": 0.5120931896154468
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nc",
+      "true": [
+        "R-bdd"
+      ],
+      "pick": [
+        "R-bdd"
+      ],
+      "p": 0.35438494405147697
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nd",
+      "true": [
+        "R-bef"
+      ],
+      "pick": [
+        "R-bef"
+      ],
+      "p": 0.39918735032637154
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ne",
+      "true": [
+        "R-kl"
+      ],
+      "pick": [
+        "R-hx"
+      ],
+      "p": 0.36248296643864436
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nf",
+      "true": [],
+      "pick": [
+        "R-beu"
+      ],
+      "p": 0.6395258348937704
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ng",
+      "true": [
+        "R-wn"
+      ],
+      "pick": [
+        "R-wo"
+      ],
+      "p": 0.5334522386433215
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nh",
+      "true": [
+        "R-rv"
+      ],
+      "pick": [
+        "R-rv"
+      ],
+      "p": 0.5346065003223789
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ni",
+      "true": [],
+      "pick": [],
+      "p": 0.4928434696470277
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nj",
+      "true": [
+        "R-um"
+      ],
+      "pick": [
+        "R-um"
+      ],
+      "p": 0.5477147557960054
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nk",
+      "true": [],
+      "pick": [],
+      "p": 0.38828826692261253
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nn",
+      "true": [],
+      "pick": [],
+      "p": 0.5332031901985215
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-no",
+      "true": [
+        "R-bjr"
+      ],
+      "pick": [
+        "R-bjr"
+      ],
+      "p": 0.5433894878060419
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-np",
+      "true": [],
+      "pick": [],
+      "p": 0.5437109845068647
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nq",
+      "true": [
+        "R-bad"
+      ],
+      "pick": [
+        "R-fp"
+      ],
+      "p": 0.4471725032585834
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nr",
+      "true": [
+        "R-gs"
+      ],
+      "pick": [
+        "R-qq"
+      ],
+      "p": 0.4904545409263748
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ns",
+      "true": [],
+      "pick": [],
+      "p": 0.5386785456837697
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nt",
+      "true": [
+        "R-zd"
+      ],
+      "pick": [
+        "R-blk"
+      ],
+      "p": 0.34657905827775193
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nu",
+      "true": [],
+      "pick": [
+        "R-zo"
+      ],
+      "p": 0.6409216078499608
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nv",
+      "true": [
+        "R-blf"
+      ],
+      "pick": [
+        "R-z"
+      ],
+      "p": 0.6259362394400252
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nx",
+      "true": [
+        "R-bgi"
+      ],
+      "pick": [
+        "R-bgi"
+      ],
+      "p": 0.699700334795429
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ny",
+      "true": [
+        "R-sb"
+      ],
+      "pick": [
+        "R-sb"
+      ],
+      "p": 0.6016628370807827
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-nz",
+      "true": [],
+      "pick": [],
+      "p": 0.5115407687101114
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ob",
+      "true": [],
+      "pick": [],
+      "p": 0.580830041275419
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oc",
+      "true": [
+        "R-bfj"
+      ],
+      "pick": [],
+      "p": 0.4049751498728685
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oe",
+      "true": [
+        "R-in",
+        "R-ss"
+      ],
+      "pick": [],
+      "p": 0.5550982605217719
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-og",
+      "true": [
+        "R-bm"
+      ],
+      "pick": [
+        "R-bm"
+      ],
+      "p": 0.395348448988988
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oh",
+      "true": [],
+      "pick": [],
+      "p": 0.8209436365352942
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oi",
+      "true": [],
+      "pick": [],
+      "p": 0.3682925226845597
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ok",
+      "true": [],
+      "pick": [
+        "R-r"
+      ],
+      "p": 0.5170446675875083
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-om",
+      "true": [
+        "R-nv"
+      ],
+      "pick": [
+        "R-nv"
+      ],
+      "p": 0.37867521277121613
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-on",
+      "true": [],
+      "pick": [
+        "R-kp"
+      ],
+      "p": 0.3959807699363036
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-op",
+      "true": [],
+      "pick": [],
+      "p": 0.5954263681254726
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oq",
+      "true": [
+        "R-biw",
+        "R-oq"
+      ],
+      "pick": [],
+      "p": 0.4911592457111888
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-or",
+      "true": [
+        "R-bhw"
+      ],
+      "pick": [],
+      "p": 0.34644201771369454
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ot",
+      "true": [
+        "R-bfj"
+      ],
+      "pick": [
+        "R-dj"
+      ],
+      "p": 0.3973822117662078
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ou",
+      "true": [
+        "R-ck"
+      ],
+      "pick": [],
+      "p": 0.39289539736600615
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ov",
+      "true": [
+        "R-nr"
+      ],
+      "pick": [
+        "R-zo"
+      ],
+      "p": 0.5118691863350027
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-ow",
+      "true": [
+        "R-hz"
+      ],
+      "pick": [
+        "R-hz"
+      ],
+      "p": 0.6310725202778507
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oy",
+      "true": [
+        "R-jw",
+        "R-nn"
+      ],
+      "pick": [
+        "R-bdt"
+      ],
+      "p": 0.43695610661709505
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-oz",
+      "true": [],
+      "pick": [
+        "R-qv"
+      ],
+      "p": 0.5614813729611056
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-pa",
+      "true": [],
+      "pick": [],
+      "p": 0.6882661453373412
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-pb",
+      "true": [],
+      "pick": [],
+      "p": 0.4483056156895011
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-pc",
+      "true": [
+        "R-zx"
+      ],
+      "pick": [
+        "R-zx"
+      ],
+      "p": 0.4565615905430006
+    },
+    {
+      "case": "wdc-computers",
+      "id": "L-pe",
+      "true": [
+        "R-bib"
+      ],
+      "pick": [
+        "R-bib"
+      ],
+      "p": 0.4466428333680127
+    }
+  ]
+}

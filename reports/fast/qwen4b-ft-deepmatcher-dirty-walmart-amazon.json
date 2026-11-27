@@ -1,0 +1,43 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "deepmatcher-dirty-walmart-amazon",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "b7850c0",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "torch",
+    "adapter": "/workspace/out/train/best",
+    "temperature": 1.379,
+    "rotations": 4,
+    "tokens_per_question": 6384
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 105,
+    "shortlist_recall": 1.0,
+    "accuracy": 0.8533,
+    "accuracy_with_match": 0.781,
+    "accuracy_no_match": 0.8923,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.9535158399455592,
+      "share_of_matched_records": 0.0286
+    },
+    "ece": 0.0589,
+    "seconds_per_question": 0.521
+  }
+}

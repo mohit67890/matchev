@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Matchev README visuals</title>
+<style>
+  @font-face { font-family: "Plex Sans"; src: url(fonts/PlexSans-Regular.ttf); font-weight: 400; }
+  @font-face { font-family: "Plex Sans"; src: url(fonts/PlexSans-Medium.ttf); font-weight: 500; }
+  @font-face { font-family: "Plex Sans"; src: url(fonts/PlexSans-SemiBold.ttf); font-weight: 600; }
+  @font-face { font-family: "Plex Mono"; src: url(fonts/IBMPlexMono-Regular.ttf); font-weight: 400; }
+  @font-face { font-family: "Plex Mono"; src: url(fonts/IBMPlexMono-Medium.ttf); font-weight: 500; }
+  @font-face { font-family: "Serif Display"; src: url(fonts/SourceSerifDisplay-SemiBold.ttf); font-weight: 600; }
+  :root { --paper:#FFFFFF; --wash:#F5F5F2; --ink:#111111; --ink2:#3B3B39; --muted:#6B6B67; --rule:#E2E2DD; --track:#ECECE8; --other:#8F8F8A; }
+  :root[data-theme="dark"] { --paper:#111213; --wash:#18191A; --ink:#EDEDEA; --ink2:#C4C4BF; --muted:#8E8E89; --rule:#2A2A28; --track:#222321; --other:#6A6A66; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 "Plex Sans", system-ui, sans-serif; }
+  .panel { width: 1120px; padding: 28px 32px; background: var(--paper); }
+  .kicker { font: 500 11.5px "Plex Mono", monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  h2 { font: 600 26px/1.2 "Serif Display", Georgia, serif; margin: 0 0 18px; letter-spacing: -.01em; }
+  .muted { color: var(--muted); }
+  /* request */
+  .req { display: grid; grid-template-columns: 300px 1fr 300px; gap: 18px; align-items: start; }
+  .set { background: var(--wash); border-radius: 10px; padding: 12px 14px; }
+  .set h3 { margin: 0 0 8px; font: 500 12px "Plex Mono", monospace; color: var(--muted); }
+  .rec { padding: 7px 0; border-top: 1px solid var(--rule); font-size: 13.5px; }
+  .rec:first-of-type { border-top: 0; }
+  .rec .id { font: 500 13px "Plex Mono", monospace; }
+  .rec .amt { float: right; font-family: "Plex Mono", monospace; }
+  .rec .sub { color: var(--muted); font-size: 12.5px; }
+  .groups { display: flex; flex-direction: column; gap: 12px; }
+  .g { border: 1.5px solid var(--ink); border-radius: 10px; padding: 12px 14px; }
+  .g.un { border: 1.5px dashed var(--other); }
+  .g .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .g .ids { font: 500 14.5px "Plex Mono", monospace; }
+  .g .p { font: 500 13px "Plex Mono", monospace; background: var(--ink); color: var(--paper); border-radius: 6px; padding: 2px 8px; white-space: nowrap; }
+  .g.un .p { background: transparent; color: var(--muted); border: 1px solid var(--other); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+  .chip { font-size: 12.5px; background: var(--track); border-radius: 6px; padding: 3px 8px; }
+  .foot { margin-top: 16px; font-size: 13px; color: var(--muted); display: grid; gap: 3px; }
+  .foot b { color: var(--ink); font-weight: 500; }
+  /* layers */
+  .layers { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .layer { border: 1.5px solid var(--ink); border-radius: 10px; padding: 14px; min-height: 168px; position: relative; }
+  .layer.learned { background: var(--ink); color: var(--paper); }
+  .layer .n { font: 500 12px "Plex Mono", monospace; opacity: .7; }
+  .layer h4 { margin: 4px 0 2px; font-size: 16.5px; font-weight: 600; }
+  .layer .kind { font: 500 11px "Plex Mono", monospace; text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin-bottom: 8px; }
+  .layer p { margin: 0; font-size: 13px; }
+  .layer:not(:last-child)::after { content: "→"; position: absolute; right: -7px; top: 50%; transform: translate(50%, -50%); color: var(--muted); font-size: 15px; }
+  .bulk { margin-top: 16px; display: flex; gap: 10px; align-items: center; font-size: 14px; }
+  .bulk .tag { font: 500 12px "Plex Mono", monospace; border: 1px solid var(--other); border-radius: 6px; padding: 2px 8px; color: var(--muted); }
+  /* judges */
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .tile { background: var(--wash); border-radius: 10px; padding: 16px 18px; }
+  .tile.us { background: var(--ink); color: var(--paper); }
+  .tile .name { font-weight: 600; font-size: 16px; }
+  .tile .note { font-size: 12px; opacity: .7; }
+  .tile .big { font: 500 36px/1.1 "Plex Mono", monospace; margin: 14px 0 2px; letter-spacing: -.02em; }
+  .tile .unit { font-size: 12.5px; opacity: .75; }
+  .tile .row { display: flex; justify-content: space-between; font-size: 13.5px; padding-top: 8px; margin-top: 8px; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+  .tile .row span:last-child { font-family: "Plex Mono", monospace; }
+  /* automation */
+  .bars { display: flex; flex-direction: column; gap: 22px; }
+  .bar-label { display: flex; justify-content: space-between; font-size: 14.5px; margin-bottom: 7px; }
+  .bar-label b { font-weight: 600; }
+  .bar { display: flex; gap: 2px; height: 34px; }
+  .seg { border-radius: 4px; display: flex; align-items: center; padding: 0 10px; font: 500 13px "Plex Mono", monospace; white-space: nowrap; min-width: 6px; }
+  .seg.right { background: var(--ink); color: var(--paper); }
+  .seg.wrong { background: repeating-linear-gradient(45deg, var(--other) 0 2px, transparent 2px 5px); outline: 1.2px solid var(--other); outline-offset: -1.2px; padding: 0; }
+  .seg.person { background: var(--track); color: var(--ink2); justify-content: flex-end; }
+  .legend { display: flex; gap: 20px; margin-top: 18px; font-size: 13px; color: var(--ink2); }
+  .legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .legend .l-right::before { background: var(--ink); }
+  .legend .l-wrong::before { background: repeating-linear-gradient(45deg, var(--other) 0 2px, transparent 2px 5px); outline: 1.2px solid var(--other); outline-offset: -1.2px; }
+  .legend .l-person::before { background: var(--track); }
+  .src { margin-top: 14px; font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+<section class="panel" id="request"></section>
+<section class="panel" id="layers"></section>
+<section class="panel" id="judges"></section>
+<section class="panel" id="automation"></section>
+<script>
+const DATA = /*DATA*/null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const inr = x => '₹' + Number(x).toLocaleString('en-IN', {maximumFractionDigits: 2});
+const pct = (x, d = 0) => (100 * x).toFixed(d) + '%';
+const words = t => t.replace(/_/g, ' ');
+
+// 1. One request: the records on each side, the groups between them, every difference explained
+(() => {
+  const sets = DATA.request.sets, ans = DATA.response.answers.cash, code = DATA.code.answers.cash;
+  const rec = (r, amt, sub) => `<div class="rec"><span class="id">${esc(r.id)}</span><span class="amt">${inr(amt)}</span><div class="sub">${esc(sub)}</div></div>`;
+  const pays = sets.payments.map(r => rec(r, r.amount, `${r.payer}${r.ref ? ' · ref “' + r.ref + '”' : ''}`)).join('');
+  const invs = sets.invoices.map(r => rec(r, r.total, `${r.customer} · base ${inr(r.base)}`)).join('');
+  const groups = ans.groups.map(g => {
+    const chips = g.adjustments.map(a => `<span class="chip">${esc(words(a.type))} ${inr(a.amount)}${a.on ? ' on ' + esc(a.on) : ''}</span>`)
+      .concat(Object.entries(g.open || {}).map(([id, x]) => `<span class="chip">${inr(x)} left open on ${esc(id)}</span>`))
+      .concat([`<span class="chip">residual ${inr(g.residual)}</span>`]);
+    return `<div class="g"><div class="head"><span class="ids">${g.from.join(' + ')} → ${g.to.join(' + ')}</span><span class="p">p ${g.p.toFixed(4)}</span></div><div class="chips">${chips.join('')}</div></div>`;
+  }).concat(ans.unmatched.from.map(u => `<div class="g un"><div class="head"><span class="ids">${esc(u.id)}</span><span class="p">unmatched · ${esc(words(u.reason))}</span></div><div class="chips"><span class="chip">goes to a person</span></div></div>`));
+  const cp = code.groups.map(g => g.p.toFixed(2)).join(' and ');
+  $('#request').innerHTML = `<div class="kicker">One request · cash application</div><h2>Groups, and the reason for every difference</h2>
+    <div class="req"><div class="set"><h3>payments</h3>${pays}</div><div class="groups">${groups.join('')}</div><div class="set"><h3>invoices</h3>${invs}</div></div>
+    <div class="foot"><span><b>matchev-0.1</b> · ${DATA.response.usage.group_questions} model questions · ${DATA.response.usage.seconds.toFixed(2)} s on a Mac</span>
+    <span><b>code alone</b> · the same groups at p ${cp}: right, but too unsure to post</span><span>totals balance exactly, checked before the response leaves</span></div>`;
+})();
+
+// 2. One model, five layers
+$('#layers').innerHTML = `<div class="kicker">How it works</div><h2>One model, five layers</h2><div class="layers">${[
+  ['1', 'Candidates', 'exact', 'Finds the few records worth comparing, so nothing compares every record with every other.'],
+  ['2', 'Proposals', 'exact', 'Lists every group that balances under the adjustments you allowed, each with its explanation.'],
+  ['3', 'Judgment', 'learned', 'One forward pass per record reads names, parents, references and notes, and picks an option or “none”.'],
+  ['4', 'Assignment', 'exact', 'An integer program picks one consistent set of groups: no record is used twice.'],
+  ['5', 'Verification', 'exact', 'Checks every rule, limit and sum on the whole response, then calibrates p.'],
+].map(([n, h, k, p]) => `<div class="layer ${k}"><div class="n">${n}</div><h4>${h}</h4><div class="kind">${k}</div><p>${p}</p></div>`).join('')}</div>
+<div class="bulk"><span class="tag">the easy bulk</span><span>When exactly one group balances exactly, code settles it with no model call: 26% of 10,000 generated payments.</span></div>`;
+
+// 3. Cost per 1,000 questions, next to what each judge gets right on the payment-group questions
+$('#judges').innerHTML = `<div class="kicker">Cost and quality · the same ${DATA.counts.groups} payment-group questions</div><h2>Cheaper per question, and sure more often</h2><div class="tiles">${
+  DATA.judges.map((j, i) => `<div class="tile ${i === 0 ? 'us' : ''}"><div class="name">${esc(j.name)}</div><div class="note">${esc(j.note)}</div>
+    <div class="big">$${j.cost.toFixed(2)}</div><div class="unit">per 1,000 questions</div>
+    <div class="row"><span>accuracy</span><span>${j.groups.accuracy.toFixed(3)}</span></div>
+    <div class="row"><span>answered at p ≥ 0.95</span><span>${pct(j.groups.auto_share)}</span></div>
+    <div class="row"><span>of those, right</span><span>${pct(j.groups.auto_right, 1)}</span></div></div>`).join('')}</div>
+  <div class="src">Cost per question: Matchev at $8.78 an hour for two H100s, one question per forward pass; Jev and Haiku averaged over all 7,200 test questions, Sonnet over these 600, measured 26–27 Nov 2026. On record matching Jev is ahead (0.786 against 0.682).</div>`;
+
+// 4. What an app automates at p >= 0.95, and what it sends to a person
+$('#automation').innerHTML = `<div class="kicker">Automate what is clear · act when p ≥ 0.95</div><h2>Post what is sure, send the rest to a person</h2><div class="bars">${
+  Object.entries(DATA.automation).map(([name, s]) => {
+    const n = name === 'Payment groups' ? DATA.counts.groups : DATA.counts.records, sp = s.split;
+    const seg = (cls, x, label) => `<div class="seg ${cls}" style="flex:${x}">${x >= 0.08 ? label : ''}</div>`;
+    return `<div><div class="bar-label"><b>${name}</b><span class="muted">${n.toLocaleString('en')} test questions · posted wrongly ${pct(sp.wrong, 1)}</span></div>
+      <div class="bar">${seg('right', sp.right, pct(sp.right) + ' posted, right')}${seg('wrong', sp.wrong, '')}${seg('person', sp.person, pct(sp.person) + ' to a person')}</div></div>`;
+  }).join('')}</div>
+  <div class="legend"><span class="l-right">posted automatically, right</span><span class="l-wrong">posted automatically, wrong</span><span class="l-person">sent to a person (below the bar, or no match)</span></div>
+  <div class="src">matchev-0.1, one forward pass, calibrated p. Record matching is weakest on product catalogues it never saw, where it answers “none”, so more goes to a person.</div>`;
+</script>
+</body>
+</html>

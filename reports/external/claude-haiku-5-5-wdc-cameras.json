@@ -1,0 +1,3159 @@
+{
+ "config": {
+  "chooser": "claude-haiku-5-5",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "eval_set": "wdc-cameras",
+  "file": "data/fast/eval.jsonl.gz",
+  "questions": 300,
+  "usd_so_far": 2.3863
+ },
+ "metrics": {
+  "questions": 300,
+  "with_match": 194,
+  "shortlist_recall": 0.933,
+  "accuracy": 0.34,
+  "accuracy_with_match": 0.5155,
+  "accuracy_no_match": 0.0189,
+  "auto_accept_at_99_precision": {
+   "threshold": null,
+   "share_of_matched_records": 0.0
+  },
+  "at_fixed_p": {
+   "0.95": {
+    "coverage": 0.5876,
+    "precision": 0.2281
+   },
+   "0.99": {
+    "coverage": 0.0103,
+    "precision": 0.0
+   }
+  },
+  "ece": 0.463,
+  "unreadable_or_failed": 0
+ },
+ "questions": [
+  {
+   "id": "L-a",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bjg"
+   ],
+   "pick": [
+    "R-bhy"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-b",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ms"
+   ],
+   "pick": [
+    "R-ms"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-c",
+   "case": "wdc-cameras",
+   "true": [
+    "R-lk"
+   ],
+   "pick": [
+    "R-tn"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-e",
+   "case": "wdc-cameras",
+   "true": [
+    "R-yd"
+   ],
+   "pick": [
+    "R-bb"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-f",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bhp"
+   ],
+   "pick": [
+    "R-bhp"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-g",
+   "case": "wdc-cameras",
+   "true": [
+    "R-hk"
+   ],
+   "pick": [
+    "R-rp"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-h",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-pj"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-i",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bgi"
+   ],
+   "pick": [
+    "R-vi"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-j",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-wm"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-k",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bgv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-l",
+   "case": "wdc-cameras",
+   "true": [
+    "R-rd"
+   ],
+   "pick": [
+    "R-bfs"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-m",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bcw"
+   ],
+   "pick": [
+    "R-bha"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-o",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-mg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-p",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-r",
+   "case": "wdc-cameras",
+   "true": [
+    "R-a",
+    "R-lr"
+   ],
+   "pick": [
+    "R-lr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-s",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bjv"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-t",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-yh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-u",
+   "case": "wdc-cameras",
+   "true": [
+    "R-do",
+    "R-ei"
+   ],
+   "pick": [
+    "R-jc"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-v",
+   "case": "wdc-cameras",
+   "true": [
+    "R-nb",
+    "R-qq"
+   ],
+   "pick": [
+    "R-nb"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-w",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bdx"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-z",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bbc",
+    "R-zf"
+   ],
+   "pick": [
+    "R-zf"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-bb",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bf"
+   ],
+   "pick": [
+    "R-bf"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-bd",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bfp"
+   ],
+   "pick": [
+    "R-bfp"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-be",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bch"
+   ],
+   "pick": [
+    "R-bfm"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-bj",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bfm"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-bk",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-baf"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-bl",
+   "case": "wdc-cameras",
+   "true": [
+    "R-pl"
+   ],
+   "pick": [
+    "R-ic"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-bm",
+   "case": "wdc-cameras",
+   "true": [
+    "R-mb"
+   ],
+   "pick": [
+    "R-bic"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-bn",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bak"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-bo",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bbv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bq",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bjs"
+   ],
+   "pick": [
+    "R-bhc"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-br",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-pe"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bs",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bjl"
+   ],
+   "pick": [
+    "R-mi"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-bt",
+   "case": "wdc-cameras",
+   "true": [
+    "R-yj"
+   ],
+   "pick": [
+    "R-qo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bu",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-pr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-bv",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-rg"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-bw",
+   "case": "wdc-cameras",
+   "true": [
+    "R-biu"
+   ],
+   "pick": [
+    "R-biu"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-bx",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bgg"
+   ],
+   "pick": [
+    "R-bjg"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-by",
+   "case": "wdc-cameras",
+   "true": [
+    "R-rx",
+    "R-xc"
+   ],
+   "pick": [
+    "R-xc"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-cd",
+   "case": "wdc-cameras",
+   "true": [
+    "R-by"
+   ],
+   "pick": [
+    "R-by"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cf",
+   "case": "wdc-cameras",
+   "true": [
+    "R-vj"
+   ],
+   "pick": [
+    "R-vj"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-cg",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-tj"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-ch",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-im"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ci",
+   "case": "wdc-cameras",
+   "true": [
+    "R-rg"
+   ],
+   "pick": [
+    "R-pc"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-cj",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bjp",
+    "R-ea"
+   ],
+   "pick": [
+    "R-bjp"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ck",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-px"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-cl",
+   "case": "wdc-cameras",
+   "true": [
+    "R-md"
+   ],
+   "pick": [
+    "R-bhc"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-cm",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-kl"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-cn",
+   "case": "wdc-cameras",
+   "true": [
+    "R-qo"
+   ],
+   "pick": [
+    "R-v"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-cp",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ca",
+    "R-pk"
+   ],
+   "pick": [
+    "R-bew"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cq",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bcm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cr",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-vs"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ct",
+   "case": "wdc-cameras",
+   "true": [
+    "R-gb"
+   ],
+   "pick": [
+    "R-gb"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-cu",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-hw"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-cv",
+   "case": "wdc-cameras",
+   "true": [
+    "R-vz"
+   ],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "L-cx",
+   "case": "wdc-cameras",
+   "true": [
+    "R-gy",
+    "R-kk"
+   ],
+   "pick": [
+    "R-bbs"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-cy",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ks"
+   ],
+   "pick": [
+    "R-zu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-cz",
+   "case": "wdc-cameras",
+   "true": [
+    "R-il"
+   ],
+   "pick": [
+    "R-il"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-da",
+   "case": "wdc-cameras",
+   "true": [
+    "R-biu"
+   ],
+   "pick": [
+    "R-biu"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-dc",
+   "case": "wdc-cameras",
+   "true": [
+    "R-se",
+    "R-t"
+   ],
+   "pick": [
+    "R-t"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-dd",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bgo"
+   ],
+   "pick": [
+    "R-bgo"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-de",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bhz"
+   ],
+   "pick": [
+    "R-bhz"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-df",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bgr"
+   ],
+   "pick": [
+    "R-bgr"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-dg",
+   "case": "wdc-cameras",
+   "true": [
+    "R-lu"
+   ],
+   "pick": [
+    "R-bhv"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-dh",
+   "case": "wdc-cameras",
+   "true": [
+    "R-sl",
+    "R-vl"
+   ],
+   "pick": [
+    "R-vl"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-di",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bay"
+   ],
+   "pick": [
+    "R-bay"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dj",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-rn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dk",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bgo"
+   ],
+   "pick": [
+    "R-bgo"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-dl",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-beu"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-dm",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bjy"
+   ],
+   "pick": [
+    "R-bjy"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-dn",
+   "case": "wdc-cameras",
+   "true": [
+    "R-vs"
+   ],
+   "pick": [
+    "R-vs"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-do",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bv"
+   ],
+   "pick": [
+    "R-un"
+   ],
+   "p": 1.0
+  },
+  {
+   "id": "L-dp",
+   "case": "wdc-cameras",
+   "true": [
+    "R-dy",
+    "R-yr"
+   ],
+   "pick": [
+    "R-dy"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-dq",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bjg"
+   ],
+   "pick": [
+    "R-bdw"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-dr",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-ds",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-pl"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-dv",
+   "case": "wdc-cameras",
+   "true": [
+    "R-xf"
+   ],
+   "pick": [
+    "R-ch"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-dw",
+   "case": "wdc-cameras",
+   "true": [
+    "R-fj"
+   ],
+   "pick": [
+    "R-vu"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-dz",
+   "case": "wdc-cameras",
+   "true": [
+    "R-rb"
+   ],
+   "pick": [
+    "R-baf"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-eb",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ch"
+   ],
+   "pick": [
+    "R-sn"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ed",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bcp"
+   ],
+   "pick": [
+    "R-bhz"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ee",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-zs"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-ef",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-md"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-eg",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bhs"
+   ],
+   "pick": [
+    "R-hy"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-eh",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bbj"
+   ],
+   "pick": [
+    "R-kq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ei",
+   "case": "wdc-cameras",
+   "true": [
+    "R-qb"
+   ],
+   "pick": [
+    "R-pm"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ej",
+   "case": "wdc-cameras",
+   "true": [
+    "R-oi"
+   ],
+   "pick": [
+    "R-zt"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ek",
+   "case": "wdc-cameras",
+   "true": [
+    "R-yl"
+   ],
+   "pick": [
+    "R-yl"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-el",
+   "case": "wdc-cameras",
+   "true": [
+    "R-sw"
+   ],
+   "pick": [
+    "R-bed"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-em",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-f"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-en",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-mk"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-eo",
+   "case": "wdc-cameras",
+   "true": [
+    "R-yh"
+   ],
+   "pick": [
+    "R-bdl"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ep",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bau",
+    "R-ov"
+   ],
+   "pick": [
+    "R-ov"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-eq",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bhg"
+   ],
+   "pick": [
+    "R-bhg"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-er",
+   "case": "wdc-cameras",
+   "true": [
+    "R-eq"
+   ],
+   "pick": [
+    "R-eq"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-es",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bdz"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-et",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-si"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-eu",
+   "case": "wdc-cameras",
+   "true": [
+    "R-beh",
+    "R-bhh"
+   ],
+   "pick": [
+    "R-iu"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ev",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bjc"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ex",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-beu"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ey",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-baj"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-ez",
+   "case": "wdc-cameras",
+   "true": [
+    "R-hi"
+   ],
+   "pick": [
+    "R-lu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fa",
+   "case": "wdc-cameras",
+   "true": [
+    "R-xy"
+   ],
+   "pick": [
+    "R-tc"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-fb",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bjf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fd",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bff"
+   ],
+   "pick": [
+    "R-bff"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-ff",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bb"
+   ],
+   "pick": [
+    "R-bb"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-fh",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-fi"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fi",
+   "case": "wdc-cameras",
+   "true": [
+    "R-dm"
+   ],
+   "pick": [
+    "R-bv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fj",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bjq"
+   ],
+   "pick": [
+    "R-bjq"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-fk",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bbf",
+    "R-biw"
+   ],
+   "pick": [
+    "R-biw"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-fl",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bha"
+   ],
+   "pick": [
+    "R-qm"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-fm",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-ct"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fo",
+   "case": "wdc-cameras",
+   "true": [
+    "R-fi"
+   ],
+   "pick": [
+    "R-wu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fp",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-or"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-fq",
+   "case": "wdc-cameras",
+   "true": [
+    "R-up"
+   ],
+   "pick": [
+    "R-kq"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-fr",
+   "case": "wdc-cameras",
+   "true": [
+    "R-rp"
+   ],
+   "pick": [
+    "R-rp"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-fs",
+   "case": "wdc-cameras",
+   "true": [
+    "R-baf"
+   ],
+   "pick": [
+    "R-rb"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ft",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bcr"
+   ],
+   "pick": [
+    "R-bcr"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-fu",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ob",
+    "R-zg"
+   ],
+   "pick": [
+    "R-zg"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-fw",
+   "case": "wdc-cameras",
+   "true": [
+    "R-je",
+    "R-xk"
+   ],
+   "pick": [
+    "R-xk"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-fx",
+   "case": "wdc-cameras",
+   "true": [
+    "R-nu"
+   ],
+   "pick": [
+    "R-r"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-fy",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-fs"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-fz",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bch"
+   ],
+   "pick": [
+    "R-bfm"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-ga",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bff"
+   ],
+   "pick": [
+    "R-bff"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-gb",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-tj"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-gc",
+   "case": "wdc-cameras",
+   "true": [
+    "R-zr"
+   ],
+   "pick": [
+    "R-zr"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-gd",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-u"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-ge",
+   "case": "wdc-cameras",
+   "true": [
+    "R-us"
+   ],
+   "pick": [
+    "R-is"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-gf",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ts",
+    "R-wm"
+   ],
+   "pick": [
+    "R-ts"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-gg",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bgi"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-gh",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bhi"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-gi",
+   "case": "wdc-cameras",
+   "true": [
+    "R-fh"
+   ],
+   "pick": [
+    "R-bcs"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-gj",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-yj"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-gm",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bay"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-go",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ly",
+    "R-wa"
+   ],
+   "pick": [
+    "R-wa"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-gp",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-lz"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-gq",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-d"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-gs",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bdu"
+   ],
+   "pick": [
+    "R-iy"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-gt",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-hw"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-gu",
+   "case": "wdc-cameras",
+   "true": [
+    "R-fk",
+    "R-zy"
+   ],
+   "pick": [
+    "R-zy"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-gv",
+   "case": "wdc-cameras",
+   "true": [
+    "R-vq"
+   ],
+   "pick": [
+    "R-vq"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-gx",
+   "case": "wdc-cameras",
+   "true": [
+    "R-sa"
+   ],
+   "pick": [
+    "R-hz"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-gy",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bda"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-gz",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bfs"
+   ],
+   "pick": [
+    "R-bfs"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-hb",
+   "case": "wdc-cameras",
+   "true": [
+    "R-jy"
+   ],
+   "pick": [
+    "R-hx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-hc",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-fh"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-he",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bcn",
+    "R-bcv",
+    "R-bit"
+   ],
+   "pick": [
+    "R-bcn"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-hf",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bis"
+   ],
+   "pick": [
+    "R-so"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-hg",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-gn"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-hh",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-baa"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-hk",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bjy"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-hl",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bfv"
+   ],
+   "pick": [
+    "R-bfv"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-hm",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ct",
+    "R-ns"
+   ],
+   "pick": [
+    "R-lp"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-ho",
+   "case": "wdc-cameras",
+   "true": [
+    "R-gn"
+   ],
+   "pick": [
+    "R-gn"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-hp",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-ca"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-hq",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-ob"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-hr",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-rn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-hs",
+   "case": "wdc-cameras",
+   "true": [
+    "R-baj"
+   ],
+   "pick": [
+    "R-gj"
+   ],
+   "p": 0.35
+  },
+  {
+   "id": "L-ht",
+   "case": "wdc-cameras",
+   "true": [
+    "R-hn"
+   ],
+   "pick": [
+    "R-fs"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-hu",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-mj"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-hv",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bcf"
+   ],
+   "pick": [
+    "R-bcf"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-hw",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bic"
+   ],
+   "pick": [
+    "R-bic"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-hx",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ve"
+   ],
+   "pick": [
+    "R-ve"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-hz",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bgl"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ia",
+   "case": "wdc-cameras",
+   "true": [
+    "R-biz",
+    "R-dq"
+   ],
+   "pick": [
+    "R-dq"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-ic",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bjq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ie",
+   "case": "wdc-cameras",
+   "true": [
+    "R-is"
+   ],
+   "pick": [
+    "R-is"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-if",
+   "case": "wdc-cameras",
+   "true": [
+    "R-fh"
+   ],
+   "pick": [
+    "R-og"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ig",
+   "case": "wdc-cameras",
+   "true": [
+    "R-zt"
+   ],
+   "pick": [
+    "R-zt"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-ih",
+   "case": "wdc-cameras",
+   "true": [
+    "R-rg"
+   ],
+   "pick": [
+    "R-pc"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ii",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bbg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-il",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-qi"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-im",
+   "case": "wdc-cameras",
+   "true": [
+    "R-jo"
+   ],
+   "pick": [
+    "R-ij"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-in",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bf"
+   ],
+   "pick": [
+    "R-bf"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-io",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bbt"
+   ],
+   "pick": [
+    "R-mt"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-iq",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bgu",
+    "R-er"
+   ],
+   "pick": [
+    "R-er"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ir",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-s"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-it",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bcr"
+   ],
+   "pick": [
+    "R-bcr"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-iv",
+   "case": "wdc-cameras",
+   "true": [
+    "R-k"
+   ],
+   "pick": [
+    "R-lo"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-ix",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-hw"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-iy",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bke",
+    "R-dn"
+   ],
+   "pick": [
+    "R-bke"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-iz",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-hr"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-ja",
+   "case": "wdc-cameras",
+   "true": [
+    "R-sp"
+   ],
+   "pick": [
+    "R-no"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-jb",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bbh",
+    "R-tj"
+   ],
+   "pick": [
+    "R-oz"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-jc",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bdj",
+    "R-bfn"
+   ],
+   "pick": [
+    "R-bdj"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-jd",
+   "case": "wdc-cameras",
+   "true": [
+    "R-gn"
+   ],
+   "pick": [
+    "R-gn"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-jf",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-ey"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-jg",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-pj"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-jh",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "L-ji",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bhg"
+   ],
+   "pick": [
+    "R-bhg"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-jk",
+   "case": "wdc-cameras",
+   "true": [
+    "R-lw"
+   ],
+   "pick": [
+    "R-lw"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-jm",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-jw"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-jn",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-jo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-jo",
+   "case": "wdc-cameras",
+   "true": [
+    "R-lz"
+   ],
+   "pick": [
+    "R-lz"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-jp",
+   "case": "wdc-cameras",
+   "true": [
+    "R-vx"
+   ],
+   "pick": [
+    "R-vx"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-jr",
+   "case": "wdc-cameras",
+   "true": [
+    "R-pj"
+   ],
+   "pick": [
+    "R-pj"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-js",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-ob"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-jt",
+   "case": "wdc-cameras",
+   "true": [
+    "R-cw"
+   ],
+   "pick": [
+    "R-jy"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-jv",
+   "case": "wdc-cameras",
+   "true": [
+    "R-vw"
+   ],
+   "pick": [
+    "R-vw"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-jx",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bbg"
+   ],
+   "pick": [
+    "R-ha"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-jy",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bdf",
+    "R-tw"
+   ],
+   "pick": [
+    "R-tw"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-ka",
+   "case": "wdc-cameras",
+   "true": [
+    "R-hs"
+   ],
+   "pick": [
+    "R-hs"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-kb",
+   "case": "wdc-cameras",
+   "true": [
+    "R-mi"
+   ],
+   "pick": [
+    "R-mi"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-kc",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-rw"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-kg",
+   "case": "wdc-cameras",
+   "true": [
+    "R-iz"
+   ],
+   "pick": [
+    "R-vj"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-kh",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bef"
+   ],
+   "pick": [
+    "R-ni"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "L-kj",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bam"
+   ],
+   "pick": [
+    "R-bhp"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-kk",
+   "case": "wdc-cameras",
+   "true": [
+    "R-dh",
+    "R-sz"
+   ],
+   "pick": [
+    "R-kw"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-kl",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bcb"
+   ],
+   "pick": [
+    "R-n"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-km",
+   "case": "wdc-cameras",
+   "true": [
+    "R-pj"
+   ],
+   "pick": [
+    "R-ys"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-kn",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-qx"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ko",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bbg"
+   ],
+   "pick": [
+    "R-ld"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-kp",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-fa"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-kq",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bkd",
+    "R-no"
+   ],
+   "pick": [
+    "R-kc"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-kr",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bfq"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ks",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-vq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-kt",
+   "case": "wdc-cameras",
+   "true": [
+    "R-gb"
+   ],
+   "pick": [
+    "R-gb"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ku",
+   "case": "wdc-cameras",
+   "true": [
+    "R-vu"
+   ],
+   "pick": [
+    "R-vu"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-kv",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bfu"
+   ],
+   "pick": [
+    "R-beo"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-kx",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bfb",
+    "R-bh"
+   ],
+   "pick": [
+    "R-bh"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-ky",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bcr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-kz",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bm"
+   ],
+   "pick": [
+    "R-bm"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-la",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bjv",
+    "R-vo"
+   ],
+   "pick": [
+    "R-bjv"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "L-lb",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-il"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-lc",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bgv"
+   ],
+   "pick": [
+    "R-dl"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ld",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-eg"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-le",
+   "case": "wdc-cameras",
+   "true": [
+    "R-of",
+    "R-yz"
+   ],
+   "pick": [
+    "R-of"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-lf",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bed"
+   ],
+   "pick": [
+    "R-iy"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-lh",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-gb"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-li",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bhf"
+   ],
+   "pick": [
+    "R-eg"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-lj",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-biu"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-lk",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-cv"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ll",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bcz"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-lm",
+   "case": "wdc-cameras",
+   "true": [
+    "R-go"
+   ],
+   "pick": [
+    "R-iq"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-lo",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bgm"
+   ],
+   "pick": [
+    "R-g"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-ls",
+   "case": "wdc-cameras",
+   "true": [
+    "R-g"
+   ],
+   "pick": [
+    "R-g"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-lt",
+   "case": "wdc-cameras",
+   "true": [
+    "R-vw"
+   ],
+   "pick": [
+    "R-vw"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-lv",
+   "case": "wdc-cameras",
+   "true": [
+    "R-co",
+    "R-pv"
+   ],
+   "pick": [
+    "R-kd"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-lw",
+   "case": "wdc-cameras",
+   "true": [
+    "R-qb"
+   ],
+   "pick": [
+    "R-pm"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-lx",
+   "case": "wdc-cameras",
+   "true": [
+    "R-beo"
+   ],
+   "pick": [
+    "R-beo"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-lz",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bjg"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ma",
+   "case": "wdc-cameras",
+   "true": [
+    "R-lo"
+   ],
+   "pick": [
+    "R-k"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-mb",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bez",
+    "R-zn"
+   ],
+   "pick": [
+    "R-zn"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-mc",
+   "case": "wdc-cameras",
+   "true": [
+    "R-hz"
+   ],
+   "pick": [
+    "R-sa"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-md",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ug",
+    "R-z"
+   ],
+   "pick": [
+    "R-ug"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-me",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bl"
+   ],
+   "pick": [
+    "R-bl"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-mf",
+   "case": "wdc-cameras",
+   "true": [
+    "R-xm"
+   ],
+   "pick": [
+    "R-xm"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-mg",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-kp"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-mh",
+   "case": "wdc-cameras",
+   "true": [
+    "R-vs"
+   ],
+   "pick": [
+    "R-vs"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-mi",
+   "case": "wdc-cameras",
+   "true": [
+    "R-px"
+   ],
+   "pick": [
+    "R-px"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-mk",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bcz"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ml",
+   "case": "wdc-cameras",
+   "true": [
+    "R-yb"
+   ],
+   "pick": [
+    "R-lk"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-mm",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-wg"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-mn",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bgv"
+   ],
+   "pick": [
+    "R-dl"
+   ],
+   "p": 0.45
+  },
+  {
+   "id": "L-mo",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bjq"
+   ],
+   "pick": [
+    "R-bjq"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "L-mp",
+   "case": "wdc-cameras",
+   "true": [
+    "R-db"
+   ],
+   "pick": [
+    "R-bbt"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-mr",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bfl"
+   ],
+   "pick": [
+    "R-bfl"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-ms",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-pa"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-mu",
+   "case": "wdc-cameras",
+   "true": [
+    "R-zu"
+   ],
+   "pick": [
+    "R-zu"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-mv",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ds"
+   ],
+   "pick": [
+    "R-ds"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-mw",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bat"
+   ],
+   "pick": [
+    "R-bat"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-mx",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bcn",
+    "R-bcv",
+    "R-bit"
+   ],
+   "pick": [
+    "R-bcv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-my",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-oh"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-mz",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bn"
+   ],
+   "pick": [
+    "R-xr"
+   ],
+   "p": 0.92
+  },
+  {
+   "id": "L-na",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bjz"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-nb",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bay"
+   ],
+   "pick": [
+    "R-bay"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-nc",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-wk"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "L-nd",
+   "case": "wdc-cameras",
+   "true": [
+    "R-pl"
+   ],
+   "pick": [
+    "R-ic"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ne",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bft"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-nf",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bdr"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ni",
+   "case": "wdc-cameras",
+   "true": [
+    "R-lv",
+    "R-rl"
+   ],
+   "pick": [
+    "R-lv"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-nj",
+   "case": "wdc-cameras",
+   "true": [
+    "R-mk"
+   ],
+   "pick": [
+    "R-mk"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "L-nk",
+   "case": "wdc-cameras",
+   "true": [
+    "R-beg"
+   ],
+   "pick": [
+    "R-beg"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-nm",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bhu"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-nn",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bfh"
+   ],
+   "pick": [
+    "R-xs"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-nq",
+   "case": "wdc-cameras",
+   "true": [
+    "R-jo"
+   ],
+   "pick": [
+    "R-beq"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-nr",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bat"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ns",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ben"
+   ],
+   "pick": [
+    "R-bcf"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "L-nt",
+   "case": "wdc-cameras",
+   "true": [
+    "R-jn",
+    "R-jw"
+   ],
+   "pick": [
+    "R-jn"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-nu",
+   "case": "wdc-cameras",
+   "true": [
+    "R-zc"
+   ],
+   "pick": [
+    "R-c"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-nx",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bhu"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ny",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-dt"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-nz",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-wt"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ob",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bhx"
+   ],
+   "pick": [
+    "R-bdy"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-od",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ge",
+    "R-sq"
+   ],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "L-oe",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bce",
+    "R-jf"
+   ],
+   "pick": [
+    "R-bce"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-of",
+   "case": "wdc-cameras",
+   "true": [
+    "R-tc"
+   ],
+   "pick": [
+    "R-tc"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-oh",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-xs"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-oi",
+   "case": "wdc-cameras",
+   "true": [
+    "R-bfh"
+   ],
+   "pick": [
+    "R-bfh"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-oj",
+   "case": "wdc-cameras",
+   "true": [
+    "R-wu"
+   ],
+   "pick": [
+    "R-wu"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "L-ok",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-by"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-ol",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bfx"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-om",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ka"
+   ],
+   "pick": [
+    "R-ka"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "L-on",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-nu"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "L-op",
+   "case": "wdc-cameras",
+   "true": [
+    "R-nu"
+   ],
+   "pick": [
+    "R-nu"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "L-oq",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-yq"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "L-or",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-bf"
+   ],
+   "p": 0.97
+  },
+  {
+   "id": "L-os",
+   "case": "wdc-cameras",
+   "true": [
+    "R-ep"
+   ],
+   "pick": [
+    "R-xm"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ou",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-hg"
+   ],
+   "p": 0.5
+  },
+  {
+   "id": "L-ov",
+   "case": "wdc-cameras",
+   "true": [],
+   "pick": [
+    "R-beh"
+   ],
+   "p": 0.97
+  }
+ ]
+}

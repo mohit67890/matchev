@@ -1,0 +1,3132 @@
+{
+  "config": {
+    "chooser": "rules",
+    "dataset": "leipzig-dblp-acm",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": null,
+    "commit": "0d82f3e-dirty"
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 255,
+    "shortlist_recall": 1.0,
+    "accuracy": 0.9167,
+    "accuracy_with_match": 0.9137,
+    "accuracy_no_match": 0.9333,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_matched_records": 0.0
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.0,
+        "precision": null
+      },
+      "0.99": {
+        "coverage": 0.0,
+        "precision": null
+      }
+    },
+    "ece": 0.0831,
+    "seconds_per_question": 0.008
+  },
+  "questions": [
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-c",
+      "true": [
+        "R-lo"
+      ],
+      "pick": [
+        "R-lo"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-f",
+      "true": [
+        "R-nt"
+      ],
+      "pick": [
+        "R-nt"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-i",
+      "true": [
+        "R-cib"
+      ],
+      "pick": [
+        "R-cib"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-j",
+      "true": [
+        "R-bvn"
+      ],
+      "pick": [
+        "R-bvn"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-z",
+      "true": [
+        "R-vt"
+      ],
+      "pick": [
+        "R-vt"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bf",
+      "true": [
+        "R-wl"
+      ],
+      "pick": [
+        "R-wl"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bi",
+      "true": [],
+      "pick": [
+        "R-h"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bj",
+      "true": [
+        "R-czp"
+      ],
+      "pick": [
+        "R-czp"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bk",
+      "true": [
+        "R-bjq"
+      ],
+      "pick": [
+        "R-bjq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cp",
+      "true": [
+        "R-uj"
+      ],
+      "pick": [
+        "R-uj"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cx",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-de",
+      "true": [
+        "R-cxl"
+      ],
+      "pick": [
+        "R-cxl"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dp",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ds",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-du",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dy",
+      "true": [
+        "R-x"
+      ],
+      "pick": [
+        "R-x"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ep",
+      "true": [
+        "R-cab"
+      ],
+      "pick": [
+        "R-cab"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ez",
+      "true": [
+        "R-cys"
+      ],
+      "pick": [
+        "R-cys"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-fj",
+      "true": [
+        "R-dbw"
+      ],
+      "pick": [
+        "R-dbw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-fv",
+      "true": [
+        "R-cvz"
+      ],
+      "pick": [
+        "R-cvz"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-fz",
+      "true": [
+        "R-bqk"
+      ],
+      "pick": [
+        "R-bqk"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-go",
+      "true": [],
+      "pick": [
+        "R-dgq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-gs",
+      "true": [
+        "R-dcq"
+      ],
+      "pick": [
+        "R-dcq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-hb",
+      "true": [
+        "R-ll"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-hv",
+      "true": [
+        "R-bhd"
+      ],
+      "pick": [
+        "R-bhd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-iy",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-jd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-jh",
+      "true": [
+        "R-bvs"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-jk",
+      "true": [
+        "R-cby"
+      ],
+      "pick": [
+        "R-cby"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-js",
+      "true": [
+        "R-dfe"
+      ],
+      "pick": [
+        "R-dfe"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-kv",
+      "true": [
+        "R-bgc"
+      ],
+      "pick": [
+        "R-bgc"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-kz",
+      "true": [
+        "R-ddl"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-lo",
+      "true": [
+        "R-cgc"
+      ],
+      "pick": [
+        "R-cgc"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-lv",
+      "true": [
+        "R-csp"
+      ],
+      "pick": [
+        "R-csp"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ma",
+      "true": [
+        "R-bxc"
+      ],
+      "pick": [
+        "R-bxc"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-mp",
+      "true": [
+        "R-dhy"
+      ],
+      "pick": [
+        "R-dhy"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-mz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-nd",
+      "true": [
+        "R-ef"
+      ],
+      "pick": [
+        "R-ef"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ne",
+      "true": [
+        "R-cfp"
+      ],
+      "pick": [
+        "R-cfp"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-nr",
+      "true": [
+        "R-cgu"
+      ],
+      "pick": [
+        "R-cgu"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-nt",
+      "true": [
+        "R-mo"
+      ],
+      "pick": [
+        "R-mo"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-nw",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-od",
+      "true": [
+        "R-bif"
+      ],
+      "pick": [
+        "R-bif"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ok",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-oo",
+      "true": [
+        "R-xo"
+      ],
+      "pick": [
+        "R-xo"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-pg",
+      "true": [
+        "R-cdd"
+      ],
+      "pick": [
+        "R-cdd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-pr",
+      "true": [
+        "R-du"
+      ],
+      "pick": [
+        "R-du"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-pw",
+      "true": [
+        "R-bqi"
+      ],
+      "pick": [
+        "R-bqi"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-qx",
+      "true": [
+        "R-bzn"
+      ],
+      "pick": [
+        "R-bzn"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-qz",
+      "true": [
+        "R-qo"
+      ],
+      "pick": [
+        "R-qo"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-rc",
+      "true": [
+        "R-bu"
+      ],
+      "pick": [
+        "R-bu"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-rd",
+      "true": [
+        "R-ccr"
+      ],
+      "pick": [
+        "R-ccr"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ro",
+      "true": [
+        "R-fd"
+      ],
+      "pick": [
+        "R-fd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-sb",
+      "true": [
+        "R-brp"
+      ],
+      "pick": [
+        "R-brp"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-se",
+      "true": [
+        "R-brg"
+      ],
+      "pick": [
+        "R-brg"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-si",
+      "true": [
+        "R-ccd"
+      ],
+      "pick": [
+        "R-ccd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-sk",
+      "true": [
+        "R-dey"
+      ],
+      "pick": [
+        "R-dey"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-sm",
+      "true": [
+        "R-cft"
+      ],
+      "pick": [
+        "R-cft"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-sr",
+      "true": [
+        "R-ja"
+      ],
+      "pick": [
+        "R-ja"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-sv",
+      "true": [
+        "R-bbk"
+      ],
+      "pick": [
+        "R-bbk"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-tg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-tm",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-tw",
+      "true": [
+        "R-wg"
+      ],
+      "pick": [
+        "R-wg"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-uv",
+      "true": [
+        "R-dcx"
+      ],
+      "pick": [
+        "R-dcx"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-va",
+      "true": [
+        "R-cau"
+      ],
+      "pick": [
+        "R-cau"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-vb",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-vf",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-vg",
+      "true": [
+        "R-coa"
+      ],
+      "pick": [
+        "R-coa"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-vi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-vv",
+      "true": [
+        "R-bvj"
+      ],
+      "pick": [
+        "R-bvj"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-wp",
+      "true": [
+        "R-ut"
+      ],
+      "pick": [
+        "R-ut"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-wv",
+      "true": [
+        "R-o"
+      ],
+      "pick": [
+        "R-o"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-xk",
+      "true": [
+        "R-cnl"
+      ],
+      "pick": [
+        "R-cnl"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-xm",
+      "true": [
+        "R-ne"
+      ],
+      "pick": [
+        "R-ne"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-xp",
+      "true": [
+        "R-bol"
+      ],
+      "pick": [
+        "R-bol"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-xx",
+      "true": [
+        "R-ia"
+      ],
+      "pick": [
+        "R-ia"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-xy",
+      "true": [
+        "R-bdo"
+      ],
+      "pick": [
+        "R-bdo"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-yl",
+      "true": [
+        "R-cek"
+      ],
+      "pick": [
+        "R-cek"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-yx",
+      "true": [
+        "R-csv"
+      ],
+      "pick": [
+        "R-csv"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ze",
+      "true": [
+        "R-did"
+      ],
+      "pick": [
+        "R-did"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-zw",
+      "true": [
+        "R-djr"
+      ],
+      "pick": [
+        "R-djr"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bak",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bbx",
+      "true": [
+        "R-bdl"
+      ],
+      "pick": [
+        "R-bdl"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bch",
+      "true": [
+        "R-lv"
+      ],
+      "pick": [
+        "R-lv"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bct",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bcz",
+      "true": [
+        "R-bzv"
+      ],
+      "pick": [
+        "R-bzv"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bdk",
+      "true": [],
+      "pick": [
+        "R-fu"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bdo",
+      "true": [
+        "R-chv"
+      ],
+      "pick": [
+        "R-chv"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bfi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bfj",
+      "true": [
+        "R-bld"
+      ],
+      "pick": [
+        "R-bld"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bgl",
+      "true": [
+        "R-dct"
+      ],
+      "pick": [
+        "R-dct"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bha",
+      "true": [
+        "R-cbe"
+      ],
+      "pick": [
+        "R-cbe"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bhi",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bht",
+      "true": [
+        "R-jz"
+      ],
+      "pick": [
+        "R-jz"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bjq",
+      "true": [
+        "R-jf"
+      ],
+      "pick": [
+        "R-jf"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bjs",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bjv",
+      "true": [
+        "R-bgd"
+      ],
+      "pick": [
+        "R-bgd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bjw",
+      "true": [
+        "R-bpv"
+      ],
+      "pick": [
+        "R-bpv"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bjx",
+      "true": [
+        "R-ciy"
+      ],
+      "pick": [
+        "R-ciy"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bkh",
+      "true": [
+        "R-dap"
+      ],
+      "pick": [
+        "R-dap"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bkm",
+      "true": [
+        "R-cht"
+      ],
+      "pick": [
+        "R-cht"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bkn",
+      "true": [
+        "R-bej"
+      ],
+      "pick": [
+        "R-bej"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-blf",
+      "true": [
+        "R-cdr"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-blg",
+      "true": [
+        "R-uu"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bli",
+      "true": [
+        "R-qr"
+      ],
+      "pick": [
+        "R-qr"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bls",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bly",
+      "true": [
+        "R-bpg"
+      ],
+      "pick": [
+        "R-bpg"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-blz",
+      "true": [
+        "R-dbt"
+      ],
+      "pick": [
+        "R-dbt"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bmd",
+      "true": [
+        "R-nn"
+      ],
+      "pick": [
+        "R-nn"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bmt",
+      "true": [
+        "R-blz"
+      ],
+      "pick": [
+        "R-blz"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bna",
+      "true": [
+        "R-cgr"
+      ],
+      "pick": [
+        "R-cgr"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bnq",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bns",
+      "true": [
+        "R-bof"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bny",
+      "true": [
+        "R-qh"
+      ],
+      "pick": [
+        "R-qh"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bof",
+      "true": [
+        "R-byg"
+      ],
+      "pick": [
+        "R-byg"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bok",
+      "true": [
+        "R-cdb"
+      ],
+      "pick": [
+        "R-cdb"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bps",
+      "true": [
+        "R-dcz"
+      ],
+      "pick": [
+        "R-dcz"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bqa",
+      "true": [
+        "R-vx"
+      ],
+      "pick": [
+        "R-vx"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bqr",
+      "true": [
+        "R-dgr"
+      ],
+      "pick": [
+        "R-dgr"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bqv",
+      "true": [
+        "R-cmh"
+      ],
+      "pick": [
+        "R-cmh"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-brb",
+      "true": [
+        "R-qn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-brh",
+      "true": [
+        "R-bde"
+      ],
+      "pick": [
+        "R-bde"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-brr",
+      "true": [
+        "R-cmp"
+      ],
+      "pick": [
+        "R-cmp"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-brz",
+      "true": [
+        "R-dgm"
+      ],
+      "pick": [
+        "R-dgm"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bsa",
+      "true": [
+        "R-cxx"
+      ],
+      "pick": [
+        "R-cxx"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bsk",
+      "true": [
+        "R-el"
+      ],
+      "pick": [
+        "R-el"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bsz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-btg",
+      "true": [
+        "R-gh"
+      ],
+      "pick": [
+        "R-gh"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-btt",
+      "true": [
+        "R-bxd"
+      ],
+      "pick": [
+        "R-bxd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bui",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-buj",
+      "true": [
+        "R-bdp"
+      ],
+      "pick": [
+        "R-bdp"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bul",
+      "true": [
+        "R-cuw"
+      ],
+      "pick": [
+        "R-cuw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-buv",
+      "true": [
+        "R-bij"
+      ],
+      "pick": [
+        "R-bij"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bvd",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bvl",
+      "true": [
+        "R-bcp"
+      ],
+      "pick": [
+        "R-bcp"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bvm",
+      "true": [
+        "R-fe"
+      ],
+      "pick": [
+        "R-fe"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bvq",
+      "true": [
+        "R-st"
+      ],
+      "pick": [
+        "R-st"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bvt",
+      "true": [
+        "R-om"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bwd",
+      "true": [
+        "R-sp"
+      ],
+      "pick": [
+        "R-sp"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bwf",
+      "true": [
+        "R-bgz"
+      ],
+      "pick": [
+        "R-bgz"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bwn",
+      "true": [
+        "R-cyf"
+      ],
+      "pick": [
+        "R-cyf"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bwy",
+      "true": [
+        "R-ddv"
+      ],
+      "pick": [
+        "R-ddv"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bxl",
+      "true": [
+        "R-wm"
+      ],
+      "pick": [
+        "R-wm"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bxp",
+      "true": [
+        "R-bqu"
+      ],
+      "pick": [
+        "R-bqu"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bxy",
+      "true": [
+        "R-bnq"
+      ],
+      "pick": [
+        "R-bnq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-byd",
+      "true": [
+        "R-cgm"
+      ],
+      "pick": [
+        "R-cgm"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-byy",
+      "true": [
+        "R-chn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bzk",
+      "true": [
+        "R-pf"
+      ],
+      "pick": [
+        "R-pf"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bzw",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-bzx",
+      "true": [
+        "R-bcf"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-can",
+      "true": [
+        "R-cho"
+      ],
+      "pick": [
+        "R-cho"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cap",
+      "true": [
+        "R-cai"
+      ],
+      "pick": [
+        "R-cai"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-caw",
+      "true": [
+        "R-ml"
+      ],
+      "pick": [
+        "R-ml"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cbb",
+      "true": [
+        "R-dbc"
+      ],
+      "pick": [
+        "R-dbc"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cbf",
+      "true": [
+        "R-dam"
+      ],
+      "pick": [
+        "R-dam"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cbg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cbn",
+      "true": [
+        "R-jl"
+      ],
+      "pick": [
+        "R-jl"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cbr",
+      "true": [
+        "R-bhw"
+      ],
+      "pick": [
+        "R-bhw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ccc",
+      "true": [
+        "R-bju"
+      ],
+      "pick": [
+        "R-bju"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ccp",
+      "true": [
+        "R-gx"
+      ],
+      "pick": [
+        "R-gx"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ccq",
+      "true": [
+        "R-cha"
+      ],
+      "pick": [
+        "R-cha"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cct",
+      "true": [
+        "R-buw"
+      ],
+      "pick": [
+        "R-buw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ccy",
+      "true": [
+        "R-ma"
+      ],
+      "pick": [
+        "R-ma"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cda",
+      "true": [
+        "R-bds"
+      ],
+      "pick": [
+        "R-bds"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cdv",
+      "true": [
+        "R-bnw"
+      ],
+      "pick": [
+        "R-bnw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ceh",
+      "true": [
+        "R-bnb"
+      ],
+      "pick": [
+        "R-bnb"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cel",
+      "true": [
+        "R-oy"
+      ],
+      "pick": [
+        "R-oy"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cem",
+      "true": [
+        "R-va"
+      ],
+      "pick": [
+        "R-va"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cex",
+      "true": [
+        "R-yj"
+      ],
+      "pick": [
+        "R-yj"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cfe",
+      "true": [
+        "R-eh"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cfi",
+      "true": [
+        "R-cfn"
+      ],
+      "pick": [
+        "R-cfn"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cfv",
+      "true": [
+        "R-bia"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cfx",
+      "true": [
+        "R-nq"
+      ],
+      "pick": [
+        "R-nq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cgh",
+      "true": [
+        "R-ez"
+      ],
+      "pick": [
+        "R-ez"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-chi",
+      "true": [
+        "R-bxo"
+      ],
+      "pick": [
+        "R-bxo"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-chp",
+      "true": [
+        "R-xz"
+      ],
+      "pick": [
+        "R-xz"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-chu",
+      "true": [
+        "R-cxt"
+      ],
+      "pick": [
+        "R-cxt"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-chy",
+      "true": [
+        "R-cyb"
+      ],
+      "pick": [
+        "R-cyb"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-chz",
+      "true": [
+        "R-dgj"
+      ],
+      "pick": [
+        "R-dgj"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cim",
+      "true": [
+        "R-cmd"
+      ],
+      "pick": [
+        "R-cmd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cin",
+      "true": [
+        "R-baw"
+      ],
+      "pick": [
+        "R-baw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cir",
+      "true": [
+        "R-bwq"
+      ],
+      "pick": [
+        "R-bwq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cis",
+      "true": [
+        "R-px"
+      ],
+      "pick": [
+        "R-px"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cjc",
+      "true": [
+        "R-gd"
+      ],
+      "pick": [
+        "R-gd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cje",
+      "true": [
+        "R-css"
+      ],
+      "pick": [
+        "R-css"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cjf",
+      "true": [
+        "R-dhc"
+      ],
+      "pick": [
+        "R-dhc"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cjq",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cjr",
+      "true": [
+        "R-cqo"
+      ],
+      "pick": [
+        "R-cqo"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ckn",
+      "true": [
+        "R-cou"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ckv",
+      "true": [
+        "R-djz"
+      ],
+      "pick": [
+        "R-djz"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-clc",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cld",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-clm",
+      "true": [
+        "R-dt"
+      ],
+      "pick": [
+        "R-dt"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-clq",
+      "true": [
+        "R-bom"
+      ],
+      "pick": [
+        "R-bom"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-clu",
+      "true": [
+        "R-cgw"
+      ],
+      "pick": [
+        "R-cgw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-clw",
+      "true": [
+        "R-bel"
+      ],
+      "pick": [
+        "R-bel"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cmv",
+      "true": [
+        "R-bjb"
+      ],
+      "pick": [
+        "R-bjb"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cnv",
+      "true": [
+        "R-ccq"
+      ],
+      "pick": [
+        "R-ccq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cnx",
+      "true": [
+        "R-uy"
+      ],
+      "pick": [
+        "R-uy"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cob",
+      "true": [
+        "R-ddj"
+      ],
+      "pick": [
+        "R-ddj"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cog",
+      "true": [
+        "R-bkq"
+      ],
+      "pick": [
+        "R-bkq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-col",
+      "true": [
+        "R-cno"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-coy",
+      "true": [
+        "R-xv"
+      ],
+      "pick": [
+        "R-xv"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cpa",
+      "true": [
+        "R-cju"
+      ],
+      "pick": [
+        "R-cju"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cpo",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cpr",
+      "true": [
+        "R-brt"
+      ],
+      "pick": [
+        "R-brt"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cqc",
+      "true": [
+        "R-cix"
+      ],
+      "pick": [
+        "R-cix"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cqd",
+      "true": [
+        "R-dat"
+      ],
+      "pick": [
+        "R-dat"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cqi",
+      "true": [
+        "R-bam"
+      ],
+      "pick": [
+        "R-dex"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-crg",
+      "true": [
+        "R-cjb"
+      ],
+      "pick": [
+        "R-cjb"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-crr",
+      "true": [
+        "R-wn"
+      ],
+      "pick": [
+        "R-wn"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-csb",
+      "true": [
+        "R-xb"
+      ],
+      "pick": [
+        "R-xb"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-csd",
+      "true": [
+        "R-cvx"
+      ],
+      "pick": [
+        "R-cvx"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ctg",
+      "true": [
+        "R-cdu"
+      ],
+      "pick": [
+        "R-cdu"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cto",
+      "true": [
+        "R-pu"
+      ],
+      "pick": [
+        "R-pu"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ctw",
+      "true": [
+        "R-bma"
+      ],
+      "pick": [
+        "R-bma"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cui",
+      "true": [
+        "R-cda"
+      ],
+      "pick": [
+        "R-cda"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cun",
+      "true": [
+        "R-cvt"
+      ],
+      "pick": [
+        "R-cvt"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cuy",
+      "true": [
+        "R-bin"
+      ],
+      "pick": [
+        "R-bin"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cvg",
+      "true": [
+        "R-yg"
+      ],
+      "pick": [
+        "R-yg"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cvi",
+      "true": [
+        "R-bar"
+      ],
+      "pick": [
+        "R-bar"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cvq",
+      "true": [
+        "R-blu"
+      ],
+      "pick": [
+        "R-blu"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cvu",
+      "true": [
+        "R-zs"
+      ],
+      "pick": [
+        "R-zs"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cvv",
+      "true": [
+        "R-bge"
+      ],
+      "pick": [
+        "R-bge"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cwb",
+      "true": [
+        "R-daj"
+      ],
+      "pick": [
+        "R-daj"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cwe",
+      "true": [
+        "R-kk"
+      ],
+      "pick": [
+        "R-kk"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cwl",
+      "true": [
+        "R-dca"
+      ],
+      "pick": [
+        "R-dca"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cwq",
+      "true": [
+        "R-bkg"
+      ],
+      "pick": [
+        "R-bkg"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cwr",
+      "true": [
+        "R-bqc"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cws",
+      "true": [
+        "R-bal"
+      ],
+      "pick": [
+        "R-bal"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cwx",
+      "true": [
+        "R-cgn"
+      ],
+      "pick": [
+        "R-cgn"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cxj",
+      "true": [
+        "R-blb"
+      ],
+      "pick": [
+        "R-blb"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cxy",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cya",
+      "true": [
+        "R-bip"
+      ],
+      "pick": [
+        "R-bip"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cye",
+      "true": [
+        "R-cer"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-cyw",
+      "true": [
+        "R-bhn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-czm",
+      "true": [
+        "R-dig"
+      ],
+      "pick": [
+        "R-dig"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-czn",
+      "true": [
+        "R-nk"
+      ],
+      "pick": [
+        "R-nk"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-czo",
+      "true": [
+        "R-cqx"
+      ],
+      "pick": [
+        "R-cqx"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dad",
+      "true": [
+        "R-cjm"
+      ],
+      "pick": [
+        "R-cjm"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dal",
+      "true": [
+        "R-us"
+      ],
+      "pick": [
+        "R-us"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dav",
+      "true": [
+        "R-bao"
+      ],
+      "pick": [
+        "R-bao"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-daz",
+      "true": [
+        "R-crh"
+      ],
+      "pick": [
+        "R-crh"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dbi",
+      "true": [
+        "R-btk"
+      ],
+      "pick": [
+        "R-btk"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dbm",
+      "true": [
+        "R-sf"
+      ],
+      "pick": [
+        "R-sf"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dbn",
+      "true": [
+        "R-ta"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dbs",
+      "true": [
+        "R-biz"
+      ],
+      "pick": [
+        "R-biz"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dcf",
+      "true": [
+        "R-byw"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dcj",
+      "true": [
+        "R-brz"
+      ],
+      "pick": [
+        "R-brz"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ddk",
+      "true": [
+        "R-cbm"
+      ],
+      "pick": [
+        "R-cbm"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-ddy",
+      "true": [
+        "R-cnv"
+      ],
+      "pick": [
+        "R-cnv"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dek",
+      "true": [
+        "R-bdq"
+      ],
+      "pick": [
+        "R-bdq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dep",
+      "true": [
+        "R-dag"
+      ],
+      "pick": [
+        "R-dag"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dgg",
+      "true": [
+        "R-cnw"
+      ],
+      "pick": [
+        "R-cnw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dgn",
+      "true": [
+        "R-cnx"
+      ],
+      "pick": [
+        "R-cnx"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dha",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dhb",
+      "true": [
+        "R-vq"
+      ],
+      "pick": [
+        "R-vq"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dhc",
+      "true": [
+        "R-cxp"
+      ],
+      "pick": [
+        "R-cxp"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dhv",
+      "true": [
+        "R-bcy"
+      ],
+      "pick": [
+        "R-bcy"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dia",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dig",
+      "true": [
+        "R-ckl"
+      ],
+      "pick": [
+        "R-ckl"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dih",
+      "true": [
+        "R-dhu"
+      ],
+      "pick": [
+        "R-dhu"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dil",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dim",
+      "true": [
+        "R-nc"
+      ],
+      "pick": [
+        "R-nc"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-diu",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dje",
+      "true": [
+        "R-cqs"
+      ],
+      "pick": [
+        "R-cqs"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-djg",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dlf",
+      "true": [
+        "R-na"
+      ],
+      "pick": [
+        "R-na"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dlg",
+      "true": [
+        "R-hf"
+      ],
+      "pick": [
+        "R-hf"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dlh",
+      "true": [
+        "R-byn"
+      ],
+      "pick": [
+        "R-byn"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dmd",
+      "true": [
+        "R-zd"
+      ],
+      "pick": [
+        "R-zd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dmf",
+      "true": [
+        "R-oh"
+      ],
+      "pick": [
+        "R-oh"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dml",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dna",
+      "true": [
+        "R-zo"
+      ],
+      "pick": [
+        "R-zo"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dns",
+      "true": [
+        "R-cat"
+      ],
+      "pick": [
+        "R-cat"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dog",
+      "true": [
+        "R-iw"
+      ],
+      "pick": [
+        "R-iw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dol",
+      "true": [
+        "R-bwx"
+      ],
+      "pick": [
+        "R-bwx"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dop",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dpa",
+      "true": [
+        "R-cts"
+      ],
+      "pick": [
+        "R-cts"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dpp",
+      "true": [
+        "R-bee"
+      ],
+      "pick": [
+        "R-bee"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dpx",
+      "true": [
+        "R-biw"
+      ],
+      "pick": [
+        "R-biw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dpy",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dqf",
+      "true": [
+        "R-dgn"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dqp",
+      "true": [
+        "R-clj"
+      ],
+      "pick": [
+        "R-clj"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dqv",
+      "true": [
+        "R-bga"
+      ],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dqw",
+      "true": [
+        "R-cgi"
+      ],
+      "pick": [
+        "R-cgi"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dre",
+      "true": [
+        "R-jy"
+      ],
+      "pick": [
+        "R-jy"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-drh",
+      "true": [
+        "R-dn"
+      ],
+      "pick": [
+        "R-dn"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dri",
+      "true": [
+        "R-bai"
+      ],
+      "pick": [
+        "R-bai"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-drk",
+      "true": [
+        "R-hw"
+      ],
+      "pick": [
+        "R-hw"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-drt",
+      "true": [
+        "R-btd"
+      ],
+      "pick": [
+        "R-btd"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dso",
+      "true": [
+        "R-rb"
+      ],
+      "pick": [
+        "R-rb"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dsz",
+      "true": [
+        "R-mi"
+      ],
+      "pick": [
+        "R-mi"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dtb",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dtz",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dui",
+      "true": [
+        "R-bil"
+      ],
+      "pick": [
+        "R-bil"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dvv",
+      "true": [
+        "R-yl"
+      ],
+      "pick": [
+        "R-yl"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dwc",
+      "true": [
+        "R-cna"
+      ],
+      "pick": [
+        "R-cna"
+      ],
+      "p": 0.9
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dwk",
+      "true": [],
+      "pick": [],
+      "p": null
+    },
+    {
+      "case": "leipzig-dblp-acm",
+      "id": "L-dwm",
+      "true": [
+        "R-bnp"
+      ],
+      "pick": [
+        "R-bnp"
+      ],
+      "p": 0.9
+    }
+  ]
+}

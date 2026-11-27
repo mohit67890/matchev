@@ -1,0 +1,39 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "wdc-cameras",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "commit": "f8c64a8-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "rotations": 4,
+    "tokens_per_question": 10961
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 194,
+    "shortlist_recall": 0.9072,
+    "accuracy": 0.2833,
+    "accuracy_with_match": 0.4381,
+    "accuracy_no_match": 0.0,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_matched_records": 0.0
+    },
+    "ece": 0.553,
+    "seconds_per_question": 6.523
+  }
+}

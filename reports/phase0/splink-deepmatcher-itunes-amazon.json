@@ -1,0 +1,58 @@
+{
+  "config": {
+    "dataset": "deepmatcher-itunes-amazon",
+    "source": {
+      "url": "http://pages.cs.wisc.edu/~anhai/data1/deepmatcher_data/Structured/iTunes-Amazon/itunes_amazon_exp_data.zip",
+      "sha256": "0fe437aa85a3bf97f494844f8f2ffab5f8e42a10492b8678ba1be45ea7c04af8",
+      "licence": "none stated by the authors; evaluation only, downloaded from the authors' server, not redistributed",
+      "attribution": "Mudgal et al.: Deep Learning for Entity Matching: A Design Space Exploration. SIGMOD 2018. https://github.com/anhaidgroup/deepmatcher/blob/master/Datasets.md",
+      "training_admitted": false,
+      "truth_note": "labelled pairs only: positives from train+valid+test; unlabelled pairs are assumed non-matches"
+    },
+    "baseline": "splink",
+    "blocking_k": 30,
+    "embed": null,
+    "commit": "0d82f3e-dirty",
+    "records": 62830
+  },
+  "metrics": {
+    "groups_truth": 120,
+    "groups_predicted": 5844,
+    "precision": 0.0043,
+    "recall": 0.2083,
+    "f1": 0.0084,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_truth_groups": 0.0
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.9614,
+    "per_family": {
+      "deepmatcher-itunes-amazon": {
+        "correct": 25,
+        "total": 120,
+        "accuracy": 0.2083
+      },
+      "deepmatcher-itunes-amazon-unmatched": {
+        "correct": 51111,
+        "total": 62578,
+        "accuracy": 0.8168
+      }
+    },
+    "blocking_recall": 1.0,
+    "candidates_per_record": 56.4,
+    "violations": 0,
+    "seconds_per_1k_records": 9.5707,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0,
+    "pairwise_test": {
+      "pairs": 109,
+      "precision": 0.7692,
+      "recall": 0.3704,
+      "f1": 0.5
+    }
+  },
+  "violation_examples": []
+}

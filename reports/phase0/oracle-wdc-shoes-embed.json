@@ -1,0 +1,58 @@
+{
+  "config": {
+    "dataset": "wdc-shoes",
+    "source": {
+      "url": "https://huggingface.co/datasets/wdc/products-2017/resolve/bee4f71ca1bcfc51eb8fc41d65720fb6f487df9d/shoes/test.json.gz",
+      "sha256": "cb5fb369bea226e8abc6d0fefcbbb74f4d4fb262774c6a9ecc3686d42c640683",
+      "licence": "none stated (Hugging Face card: unknown); evaluation only, downloaded from the source, not redistributed",
+      "attribution": "Primpeli, Peeters, Bizer: The WDC training dataset and gold standard for large-scale product matching. WWW 2019 Companion. LSPC v2 (2017), https://huggingface.co/datasets/wdc/products-2017",
+      "training_admitted": false,
+      "truth_note": "the hand-checked test pairs only; unlabelled pairs are assumed non-matches"
+    },
+    "baseline": "oracle",
+    "blocking_k": 30,
+    "embed": "BAAI/bge-small-en-v1.5",
+    "commit": "0d82f3e-dirty",
+    "records": 1272
+  },
+  "metrics": {
+    "groups_truth": 213,
+    "groups_predicted": 213,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auto_accept_at_99_precision": {
+      "threshold": 1.0,
+      "share_of_truth_groups": 1.0
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.0,
+    "per_family": {
+      "wdc-shoes": {
+        "correct": 213,
+        "total": 213,
+        "accuracy": 1.0
+      },
+      "wdc-shoes-unmatched": {
+        "correct": 760,
+        "total": 760,
+        "accuracy": 1.0
+      }
+    },
+    "blocking_recall": 0.9264,
+    "candidates_per_record": 77.9,
+    "violations": 0,
+    "seconds_per_1k_records": 34.7377,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0,
+    "pairwise_test": {
+      "pairs": 1099,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "violation_examples": []
+}

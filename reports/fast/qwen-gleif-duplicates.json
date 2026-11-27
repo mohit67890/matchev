@@ -1,0 +1,39 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "gleif-duplicates",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "commit": "71a1f5b",
+    "model": {
+      "repo": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "licence": "Apache-2.0"
+    },
+    "rotations": 4,
+    "tokens_per_question": 15669
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 165,
+    "shortlist_recall": 0.9636,
+    "accuracy": 0.39,
+    "accuracy_with_match": 0.7091,
+    "accuracy_no_match": 0.0,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.8842150002152179,
+      "share_of_matched_records": 0.1273
+    },
+    "ece": 0.0812,
+    "seconds_per_question": 4.242
+  }
+}

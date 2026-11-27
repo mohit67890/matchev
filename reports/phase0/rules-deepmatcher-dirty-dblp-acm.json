@@ -1,0 +1,58 @@
+{
+  "config": {
+    "dataset": "deepmatcher-dirty-dblp-acm",
+    "source": {
+      "url": "http://pages.cs.wisc.edu/~anhai/data1/deepmatcher_data/Dirty/DBLP-ACM/dirty_dblp_acm_exp_data.zip",
+      "sha256": "835c2dc4b38397b46a536de72a7d8ed9c499d9134dda7ee863d48a547de6dc2e",
+      "licence": "none stated by the authors; evaluation only, downloaded from the authors' server, not redistributed",
+      "attribution": "Mudgal et al.: Deep Learning for Entity Matching: A Design Space Exploration. SIGMOD 2018. https://github.com/anhaidgroup/deepmatcher/blob/master/Datasets.md",
+      "training_admitted": false,
+      "truth_note": "labelled pairs only: positives from train+valid+test; unlabelled pairs are assumed non-matches"
+    },
+    "baseline": "rules",
+    "blocking_k": 30,
+    "embed": null,
+    "commit": "0d82f3e-dirty",
+    "records": 4910
+  },
+  "metrics": {
+    "groups_truth": 2220,
+    "groups_predicted": 82,
+    "precision": 0.9756,
+    "recall": 0.036,
+    "f1": 0.0695,
+    "auto_accept_at_99_precision": {
+      "threshold": null,
+      "share_of_truth_groups": 0.0
+    },
+    "explanation_accuracy": null,
+    "explanation_type_accuracy": null,
+    "explanation_groups": 0,
+    "ece": 0.0756,
+    "per_family": {
+      "deepmatcher-dirty-dblp-acm": {
+        "correct": 80,
+        "total": 2220,
+        "accuracy": 0.036
+      },
+      "deepmatcher-dirty-dblp-acm-unmatched": {
+        "correct": 470,
+        "total": 470,
+        "accuracy": 1.0
+      }
+    },
+    "blocking_recall": 1.0,
+    "candidates_per_record": 66.3,
+    "violations": 0,
+    "seconds_per_1k_records": 0.6354,
+    "cost_usd": 0.0,
+    "usd_per_1k_records": 0.0,
+    "pairwise_test": {
+      "pairs": 2473,
+      "precision": 1.0,
+      "recall": 0.0315,
+      "f1": 0.0611
+    }
+  },
+  "violation_examples": []
+}

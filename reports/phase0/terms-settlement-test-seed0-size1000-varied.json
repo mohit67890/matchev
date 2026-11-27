@@ -1,0 +1,121 @@
+{
+  "config": {
+    "kind": "settlement",
+    "split": "test",
+    "cases": 1,
+    "seed": 0,
+    "baseline": "terms",
+    "blocking_k": 30,
+    "embed": null,
+    "size": 1000,
+    "generator": "gen-0.2.0+varied.1",
+    "heldout_families": [
+      "abbrev",
+      "early_discount",
+      "late_discount",
+      "parent_payer",
+      "sibling"
+    ],
+    "commit": "653fea2",
+    "records": 2750
+  },
+  "metrics": {
+    "groups_truth": 929,
+    "groups_predicted": 901,
+    "precision": 0.9822,
+    "recall": 0.9526,
+    "f1": 0.9672,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.92,
+      "share_of_truth_groups": 0.7858
+    },
+    "explanation_accuracy": 0.9891,
+    "explanation_type_accuracy": 0.9891,
+    "explanation_groups": 366,
+    "ece": 0.0403,
+    "per_family": {
+      "bank_fee": {
+        "correct": 84,
+        "total": 84,
+        "accuracy": 1.0
+      },
+      "combo": {
+        "correct": 70,
+        "total": 81,
+        "accuracy": 0.8642
+      },
+      "early_discount": {
+        "correct": 82,
+        "total": 83,
+        "accuracy": 0.988
+      },
+      "exact": {
+        "correct": 74,
+        "total": 74,
+        "accuracy": 1.0
+      },
+      "fx": {
+        "correct": 68,
+        "total": 68,
+        "accuracy": 1.0
+      },
+      "late_discount": {
+        "correct": 77,
+        "total": 77,
+        "accuracy": 1.0
+      },
+      "multi_invoice": {
+        "correct": 94,
+        "total": 94,
+        "accuracy": 1.0
+      },
+      "open_invoice": {
+        "correct": 243,
+        "total": 250,
+        "accuracy": 0.972
+      },
+      "parent_payer": {
+        "correct": 60,
+        "total": 60,
+        "accuracy": 1.0
+      },
+      "partial": {
+        "correct": 49,
+        "total": 81,
+        "accuracy": 0.6049
+      },
+      "ref_typo": {
+        "correct": 77,
+        "total": 77,
+        "accuracy": 1.0
+      },
+      "twin": {
+        "correct": 174,
+        "total": 176,
+        "accuracy": 0.9886
+      },
+      "unapplied": {
+        "correct": 69,
+        "total": 71,
+        "accuracy": 0.9718
+      },
+      "withholding": {
+        "correct": 62,
+        "total": 62,
+        "accuracy": 1.0
+      }
+    },
+    "blocking_recall": 1.0,
+    "candidates_per_record": 63.5,
+    "violations": 0,
+    "seconds_per_1k_records": 0.7297,
+    "cost_usd": 0.0,
+    "proposal_recall": {
+      "n": 23,
+      "groups": 929,
+      "recall": 1.0,
+      "recall_with_explanation": 0.9957
+    }
+  },
+  "violation_examples": []
+}

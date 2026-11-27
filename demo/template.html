@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matchev: business scenarios</title>
+<style>
+  @font-face { font-family: "Plex Sans"; src: url(fonts/PlexSans-Regular.ttf); font-weight: 400; }
+  @font-face { font-family: "Plex Sans"; src: url(fonts/PlexSans-Medium.ttf); font-weight: 500; }
+  @font-face { font-family: "Plex Sans"; src: url(fonts/PlexSans-SemiBold.ttf); font-weight: 600; }
+  @font-face { font-family: "Plex Mono"; src: url(fonts/IBMPlexMono-Regular.ttf); font-weight: 400; }
+  @font-face { font-family: "Plex Mono"; src: url(fonts/IBMPlexMono-Medium.ttf); font-weight: 500; }
+  @font-face { font-family: "Serif Display"; src: url(fonts/SourceSerifDisplay-SemiBold.ttf); font-weight: 600; }
+  :root { --ink:#111111; --muted:#6B6B67; --line:#E2E2DD; --bg:#F5F5F2; --card:#FFFFFF; --track:#ECECE8; --flip:#FFF1B8;
+          --ok:#1f7a4d; --okbg:#e8f4ee; --bad:#b3261e; --badbg:#fbeae9; --hold:#8a5a00; --holdbg:#fdf3e1; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#EDEDEA; --muted:#8E8E89; --line:#2A2A28; --bg:#111213; --card:#18191A; --track:#222321; --flip:#4a3d0c;
+            --ok:#5fcf95; --okbg:#12301f; --bad:#f2837a; --badbg:#3a1614; --hold:#e5b04a; --holdbg:#352808; }
+    .logo-light { display:none; } }
+  @media (prefers-color-scheme: light) { .logo-dark { display:none; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 "Plex Sans", system-ui, sans-serif; color:var(--ink); background:var(--bg); }
+  header, main { max-width:1180px; margin:0 auto; padding:0 24px; }
+  header { padding-top:40px; }
+  h1 { margin:0 0 10px; } h1 svg { height:44px; width:auto; display:block; }
+  .lede { color:var(--muted); max-width:760px; margin:0 0 20px; }
+  .controls { display:flex; flex-wrap:wrap; gap:18px; align-items:center; padding:14px 16px; background:var(--card);
+              border:1px solid var(--line); border-radius:10px; position:sticky; top:8px; z-index:2; }
+  .controls label { font-size:13px; color:var(--muted); display:flex; gap:8px; align-items:center; }
+  select, input[type=range] { font:inherit; }
+  .score { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:18px 0 8px; }
+  .tile { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .tile b { font-size:22px; display:block; }
+  .tile span { color:var(--muted); font-size:13px; }
+  section.sc { background:var(--card); border:1px solid var(--line); border-radius:12px; margin:22px 0; padding:22px 24px; }
+  .kicker { font:500 11.5px "Plex Mono", monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  h2 { margin:2px 0 6px; font:600 24px/1.2 "Serif Display", Georgia, serif; letter-spacing:-.01em; }
+  .problem { color:var(--muted); max-width:820px; margin:0 0 14px; }
+  .tabs { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 14px; }
+  .tabs button { font:inherit; font-size:13px; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:5px 12px; cursor:pointer; }
+  .tabs button.on { background:var(--ink); color:var(--card); border-color:var(--ink); }
+  .sets { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:14px; margin-bottom:14px; }
+  table { border-collapse:collapse; width:100%; font-size:12.5px; }
+  th { text-align:left; font-weight:600; color:var(--muted); border-bottom:1px solid var(--line); padding:4px 6px; }
+  td { border-bottom:1px solid #f0f1f3; padding:4px 6px; vertical-align:top; }
+  td.flip { background:var(--flip); font-weight:600; }
+  .setname { font-size:12px; font-weight:600; margin:0 0 4px; }
+  .expect { background:var(--track); border-radius:8px; padding:10px 12px; font-size:13.5px; margin-bottom:14px; }
+  .answers { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:820px) { .answers { grid-template-columns:1fr; } }
+  .ans { border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .ans h3 { margin:0 0 8px; font-size:14px; display:flex; justify-content:space-between; gap:8px; }
+  .verdict { font-size:12px; padding:2px 8px; border-radius:999px; font-weight:600; }
+  .v-right { background:var(--okbg); color:var(--ok); } .v-miss { background:var(--badbg); color:var(--bad); } .v-na { background:var(--track); color:var(--muted); }
+  .g { border-top:1px solid #f0f1f3; padding:7px 0; font-size:13.5px; }
+  .g:first-of-type { border-top:0; }
+  .ids { font-weight:600; }
+  .meta { color:var(--muted); font-size:12.5px; }
+  .route { float:right; font-size:11.5px; font-weight:600; padding:1px 8px; border-radius:6px; margin-left:8px; }
+  .r-post { background:var(--okbg); color:var(--ok); } .r-wrong { background:var(--badbg); color:var(--bad); } .r-person { background:var(--holdbg); color:var(--hold); }
+  .none { color:var(--muted); font-size:13px; }
+  footer { color:var(--muted); font-size:12.5px; max-width:1180px; margin:30px auto 50px; padding:0 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1 aria-label="matchev"><!--LOGO--></h1>
+  <div class="kicker">Business scenarios</div>
+  <p class="lede">Five matching jobs that software companies hand to people today. Each runs through Matchev (one model:
+    four exact layers and one learned layer) and through code alone. Flip one field and see the answer change. The
+    expected answers were written before any run, and every result is shown, misses included.</p>
+  <div class="controls">
+    <label>Left <select id="left"></select></label>
+    <label>Right <select id="right"></select></label>
+    <label>Your app auto-posts when p ≥ <input id="t" type="range" min="0.5" max="0.99" step="0.01" value="0.95"> <b id="tv">0.95</b></label>
+  </div>
+  <div class="score" id="score"></div>
+</header>
+<main id="main"></main>
+<footer id="foot"></footer>
+<script>
+const DATA = /*DATA*/null;
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const money = x => Number(x).toLocaleString('en-IN', {maximumFractionDigits: 2});
+const NAMES = {code: 'Code alone (match() without the model)', rules: 'Rules baseline', splink: 'Splink', jev: 'Matchev layers + Jev 1.14 as the judge', 'claude-haiku-5-5': 'Matchev layers + Haiku 5.5 as the judge', 'claude-sonnet-5-5': 'Matchev layers + Sonnet 5.5 as the judge', 'first-adapter': 'Matchev, first adapter (26 Nov)'};
+const name = r => NAMES[r.tag] || `Matchev (${r.tag})`;
+const state = {variant: {}};
+
+function variants(sc) {
+  return [{label: 'As written', edits: [], expect: sc.expect}, ...sc.flips.map(f => ({label: f.label, edits: f.edits, expect: f.expect}))];
+}
+function result(rep, sc, label) { return rep.results.find(r => r.scenario === sc.id && r.variant === label); }
+const key = ids => [...ids].sort().join('|');
+
+function route(g, expect, t) {
+  const right = expect.groups.some(e => key(e) === key(g.ids));
+  if (g.p < t) return ['r-person', 'To a person'];
+  return right ? ['r-post', 'Auto-posted'] : ['r-wrong', 'Auto-posted, wrong'];
+}
+
+function explain(g) {
+  const parts = (g.adjustments || []).map(a => `${a.type.replace(/_/g, ' ')}${a.amount != null ? ' ' + money(a.amount) : ''}${a.on ? ' on ' + a.on : ''}${a.field ? ' (' + a.field + ')' : ''}`);
+  for (const [id, x] of Object.entries(g.open || {})) parts.push(`${money(x)} left open on ${id}`);
+  return parts.join(' · ');
+}
+
+function answerHTML(rep, sc, v, t) {
+  const r = result(rep, sc, v.label);
+  if (!r) return `<div class="ans"><h3>${esc(name(rep))}</h3><p class="none">Not run.</p></div>`;
+  if (r.right === null) return `<div class="ans"><h3>${esc(name(rep))}<span class="verdict v-na">no answer</span></h3><p class="none">${esc(r.no_answer)}</p></div>`;
+  const gs = r.groups.length ? r.groups.map(g => {
+    const [cls, txt] = route(g, v.expect, t);
+    const ex = explain(g);
+    return `<div class="g"><span class="route ${cls}">${txt}</span><span class="ids">${g.ids.map(esc).join(' + ')}</span>
+      <span class="meta"> · p ${g.p.toFixed(2)}</span>${ex ? `<div class="meta">${esc(ex)}</div>` : ''}</div>`;
+  }).join('') : '<p class="none">No groups: every record goes to a person.</p>';
+  return `<div class="ans"><h3>${esc(name(rep))}<span class="verdict ${r.right ? 'v-right' : 'v-miss'}">${r.right ? 'right' : 'miss'}</span></h3>${gs}</div>`;
+}
+
+function tables(sc, v) {
+  const req = JSON.parse(JSON.stringify(sc.request));
+  const flipped = new Set();
+  for (const [set, id, field, value] of v.edits) { req.sets[set].find(x => x.id === id)[field] = value; flipped.add(`${set}/${id}/${field}`); }
+  return Object.entries(req.sets).map(([set, rows]) => {
+    const cols = [...new Set(rows.flatMap(Object.keys))];
+    return `<div><p class="setname">${esc(set)}</p><table><tr>${cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${rows.map(row =>
+      `<tr>${cols.map(c => `<td class="${flipped.has(`${set}/${row.id}/${c}`) ? 'flip' : ''}">${esc(row[c] ?? '—')}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  }).join('');
+}
+
+function render() {
+  const t = Number($('#t').value); $('#tv').textContent = t.toFixed(2);
+  const L = DATA.reports[$('#left').selectedIndex], R = DATA.reports[$('#right').selectedIndex];
+  $('#score').innerHTML = [L, R].map(rep => {
+    let post = 0, wrong = 0, person = 0;
+    for (const sc of DATA.scenarios) for (const v of variants(sc)) {
+      const r = result(rep, sc, v.label); if (!r || r.right === null) continue;
+      const got = new Set(r.groups.filter(g => g.p >= t).map(g => key(g.ids)));
+      for (const g of r.groups) if (g.p >= t) (v.expect.groups.some(e => key(e) === key(g.ids)) ? post++ : wrong++);
+      person += v.expect.groups.filter(e => !got.has(key(e))).length;
+    }
+    return `<div class="tile"><span>${esc(name(rep))}</span><b>${rep.right} of ${rep.total} right</b>
+      <span>at p ≥ ${t.toFixed(2)}: ${post} auto-posted correctly, <b style="display:inline;font-size:inherit;color:var(--bad)">${wrong} wrong</b>, ${person} to a person</span></div>`;
+  }).join('');
+  $('#main').innerHTML = DATA.scenarios.map(sc => {
+    const vs = variants(sc), v = vs[state.variant[sc.id] || 0];
+    return `<section class="sc"><div class="kicker">${esc(sc.who)}</div><h2>${esc(sc.title)}</h2><p class="problem">${esc(sc.problem)}</p>
+      <div class="tabs">${vs.map((x, i) => `<button data-sc="${sc.id}" data-i="${i}" class="${x === v ? 'on' : ''}">${esc(x.label)}</button>`).join('')}</div>
+      <div class="sets">${tables(sc, v)}</div>
+      <div class="expect"><b>A careful analyst:</b> ${v.expect.groups.length ? v.expect.groups.map(g => esc(g.join(' + '))).join('; ') : 'no groups'}. ${esc(v.expect.why)}</div>
+      <div class="answers">${answerHTML(L, sc, v, t)}${answerHTML(R, sc, v, t)}</div></section>`;
+  }).join('');
+  $('#foot').innerHTML = DATA.reports.map(r => `${esc(name(r))}: run ${esc(r.created_ist)}, scenarios file sha256 ${esc(r.scenarios_sha256.slice(0, 12))}…`).join('<br>') +
+    '<br>Records and companies are invented; product names are real catalogue items. "Right" means the groups at p ≥ 0.5 are exactly the expected ones, with the expected adjustment types.';
+}
+
+function init() {
+  const order = r => (NAMES[r.tag] ? 1 : 0);
+  DATA.reports.sort((a, b) => order(a) - order(b));
+  for (const id of ['left', 'right']) $('#' + id).innerHTML = DATA.reports.map(r => `<option>${esc(name(r))}</option>`).join('');
+  const code = DATA.reports.findIndex(r => r.tag === 'code');
+  $('#right').selectedIndex = code >= 0 && DATA.reports.length > 1 ? code : 0;
+  for (const id of ['left', 'right', 't']) $('#' + id).addEventListener('input', render);
+  document.addEventListener('click', e => { const b = e.target.closest('.tabs button'); if (b) { state.variant[b.dataset.sc] = Number(b.dataset.i); render(); } });
+  render();
+}
+init();
+</script>
+</body>
+</html>

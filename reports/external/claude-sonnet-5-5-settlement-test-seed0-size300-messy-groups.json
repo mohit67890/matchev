@@ -1,0 +1,3215 @@
+{
+ "config": {
+  "chooser": "claude-sonnet-5-5",
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "eval_set": "settlement-test-seed0-size300-messy-groups",
+  "file": "data/fast/eval.jsonl.gz",
+  "questions": 300,
+  "usd_so_far": 3.4761
+ },
+ "metrics": {
+  "questions": 300,
+  "with_match": 269,
+  "shortlist_recall": 0.9888,
+  "accuracy": 0.9633,
+  "accuracy_with_match": 0.9628,
+  "accuracy_no_match": 0.9677,
+  "auto_accept_at_99_precision": {
+   "threshold": 0.82,
+   "share_of_matched_records": 0.7732
+  },
+  "at_fixed_p": {
+   "0.95": {
+    "coverage": 0.1896,
+    "precision": 1.0
+   },
+   "0.99": {
+    "coverage": 0.0,
+    "precision": null
+   }
+  },
+  "ece": 0.1003,
+  "unreadable_or_failed": 0
+ },
+ "questions": [
+  {
+   "id": "PAY-375",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1666  open:"
+   ],
+   "pick": [
+    "INV-1666  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-537",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1873  open:"
+   ],
+   "pick": [
+    "INV-1873  open:"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-559",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1896|INV-1897 bank_fee@=17.63,withholding_tax@INV-1896=2311.30,withholding_tax@INV-1897=720.00 open:"
+   ],
+   "pick": [
+    "INV-1896|INV-1897 bank_fee@=17.63,withholding_tax@INV-1896=2311.30,withholding_tax@INV-1897=720.00 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-611",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1963|INV-1964|INV-1965 bank_fee@=11.74,withholding_tax@INV-1963=11832.50,withholding_tax@INV-1964=16550.00,withholding_tax@INV-1965=9950.00 open:"
+   ],
+   "pick": [
+    "INV-1963|INV-1964|INV-1965 bank_fee@=11.74,withholding_tax@INV-1963=11832.50,withholding_tax@INV-1964=16550.00,withholding_tax@INV-1965=9950.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-372",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1663  open:"
+   ],
+   "pick": [
+    "INV-1663  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-574",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1914  open:"
+   ],
+   "pick": [
+    "INV-1914  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-582",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1925|INV-1926 bank_fee@=19.78,withholding_tax@INV-1925=3518.00,withholding_tax@INV-1926=1680.30 open:"
+   ],
+   "pick": [
+    "INV-1925|INV-1926 bank_fee@=19.78,withholding_tax@INV-1925=3518.00,withholding_tax@INV-1926=1680.30 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-489",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1808 withholding_tax@INV-1808=163.00 open:"
+   ],
+   "pick": [
+    "INV-1808 withholding_tax@INV-1808=163.00 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-453",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1764  open:"
+   ],
+   "pick": [
+    "INV-1764  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-502",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1826 bank_fee@=1.03 open:"
+   ],
+   "pick": [
+    "INV-1826 bank_fee@=1.03 open:"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "PAY-533",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1863  open:"
+   ],
+   "pick": [
+    "INV-1863  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-407",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1701  open:"
+   ],
+   "pick": [
+    "INV-1701  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-382",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1671 early_payment_discount@INV-1671=920.40 open:"
+   ],
+   "pick": [
+    "INV-1671 early_payment_discount@INV-1671=920.40 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-418",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1718  open:"
+   ],
+   "pick": [
+    "INV-1718  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-360",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1648 fx_difference@=-220.46 open:"
+   ],
+   "pick": [
+    "INV-1648 fx_difference@=-220.46 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-543",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1881  open:"
+   ],
+   "pick": [
+    "INV-1881  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-421",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1722  open:"
+   ],
+   "pick": [
+    "INV-1722  open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-531",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1861  open:"
+   ],
+   "pick": [
+    "INV-1861  open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-615",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1969 fx_difference@=1232.96 open:"
+   ],
+   "pick": [
+    "INV-1969 fx_difference@=1232.96 open:"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "PAY-409",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1706  open:"
+   ],
+   "pick": [
+    "INV-1706  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-448",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1757  open:"
+   ],
+   "pick": [
+    "INV-1757  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-647",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-2005 early_payment_discount@INV-2005=37.17 open:"
+   ],
+   "pick": [
+    "INV-2005 early_payment_discount@INV-2005=37.17 open:"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-444",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1752|INV-1753 bank_fee@=6.36,withholding_tax@INV-1752=16940.00,withholding_tax@INV-1753=11938.00 open:"
+   ],
+   "pick": [
+    "INV-1752|INV-1753 bank_fee@=6.36,withholding_tax@INV-1752=16940.00,withholding_tax@INV-1753=11938.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-371",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1661  open:"
+   ],
+   "pick": [
+    "INV-1661  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-612",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1966 fx_difference@=1365.89 open:"
+   ],
+   "pick": [
+    "INV-1966 fx_difference@=1365.89 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-648",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-2006  open:"
+   ],
+   "pick": [
+    "INV-2006  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-618",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1972 early_payment_discount@INV-1972=3339.40 open:"
+   ],
+   "pick": [
+    "INV-1972 early_payment_discount@INV-1972=3339.40 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-426",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1727  open:"
+   ],
+   "pick": [
+    "INV-1727  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-530",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-404",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "PAY-367",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1655  open:INV-1655=244993.00"
+   ],
+   "pick": [
+    "INV-1838 fx_difference@=579.60 open:"
+   ],
+   "p": 0.62
+  },
+  {
+   "id": "PAY-577",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1917 fx_difference@=-673.26 open:"
+   ],
+   "pick": [
+    "INV-1917 fx_difference@=-673.26 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-363",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-630",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1985|INV-1986  open:"
+   ],
+   "pick": [
+    "INV-1985|INV-1986  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-538",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1874 fx_difference@=-47.38 open:"
+   ],
+   "pick": [
+    "INV-1874 fx_difference@=-47.38 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-414",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1712|INV-1713|INV-1714 bank_fee@=2.56,withholding_tax@INV-1712=12440.50,withholding_tax@INV-1713=21370.00,withholding_tax@INV-1714=18610.00 open:"
+   ],
+   "pick": [
+    "INV-1712|INV-1713|INV-1714 bank_fee@=2.56,withholding_tax@INV-1712=12440.50,withholding_tax@INV-1713=21370.00,withholding_tax@INV-1714=18610.00 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-514",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1840|INV-1841|INV-1842  open:"
+   ],
+   "pick": [
+    "INV-1840|INV-1841|INV-1842  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-470",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1785  open:INV-1785=4129.17"
+   ],
+   "pick": [
+    "INV-1785  open:INV-1785=4129.17"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-540",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1876  open:"
+   ],
+   "pick": [
+    "INV-1876  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-415",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1715 early_payment_discount@INV-1715=10443.00 open:"
+   ],
+   "pick": [
+    "INV-1715 early_payment_discount@INV-1715=10443.00 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-420",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1721  open:INV-1721=109032.00"
+   ],
+   "pick": [
+    "INV-1721  open:INV-1721=109032.00"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-603",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1954  open:INV-1954=7572.76"
+   ],
+   "pick": [
+    "INV-1954  open:INV-1954=7572.76"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-475",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1790  open:INV-1790=111805.00"
+   ],
+   "pick": [
+    "INV-1790  open:INV-1790=111805.00"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-386",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-551",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1889  open:"
+   ],
+   "pick": [
+    "INV-1889  open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-553",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1890  open:INV-1890=1931.66"
+   ],
+   "pick": [
+    "INV-1890  open:INV-1890=1931.66"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-401",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1696  open:"
+   ],
+   "pick": [
+    "INV-1696  open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-399",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1693|INV-1694  open:"
+   ],
+   "pick": [
+    "INV-1693|INV-1694  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-564",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1904 withholding_tax@INV-1904=22949.00 open:"
+   ],
+   "pick": [
+    "INV-1904 withholding_tax@INV-1904=22949.00 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-464",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1778  open:"
+   ],
+   "pick": [
+    "INV-1778  open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-471",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1786  open:"
+   ],
+   "pick": [
+    "INV-1786  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-483",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1802 bank_fee@=15.51 open:"
+   ],
+   "pick": [
+    "INV-1802 bank_fee@=15.51 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-641",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1999 fx_difference@=13.86 open:"
+   ],
+   "pick": [
+    "INV-1999 bank_fee@=13.86 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-609",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1961|INV-1962  open:"
+   ],
+   "pick": [
+    "INV-1961|INV-1962  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-506",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1832  open:"
+   ],
+   "pick": [
+    "INV-1832  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-370",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1658|INV-1659|INV-1660  open:"
+   ],
+   "pick": [
+    "INV-1658|INV-1659|INV-1660  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-474",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1789 early_payment_discount@INV-1789=3044.40 open:"
+   ],
+   "pick": [
+    "INV-1789 early_payment_discount@INV-1789=3044.40 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-429",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1729|INV-1730|INV-1731 bank_fee@=6.65,withholding_tax@INV-1729=1915.50,withholding_tax@INV-1730=10811.30,withholding_tax@INV-1731=2800.00 open:"
+   ],
+   "pick": [
+    "INV-1729|INV-1730|INV-1731 bank_fee@=6.65,withholding_tax@INV-1729=1915.50,withholding_tax@INV-1730=10811.30,withholding_tax@INV-1731=2800.00 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-412",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1710 bank_fee@=2.81 open:"
+   ],
+   "pick": [
+    "INV-1710 bank_fee@=2.81 open:"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "PAY-487",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1806  open:INV-1806=15730.62"
+   ],
+   "pick": [
+    "INV-1806  open:INV-1806=15730.62"
+   ],
+   "p": 0.2
+  },
+  {
+   "id": "PAY-563",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1903  open:"
+   ],
+   "pick": [
+    "INV-1903  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-503",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1827|INV-1828  open:"
+   ],
+   "pick": [
+    "INV-1827|INV-1828  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-433",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1736  open:"
+   ],
+   "pick": [
+    "INV-1736  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-547",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1885 bank_fee@=9.06 open:"
+   ],
+   "pick": [
+    "INV-1885 bank_fee@=9.06 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-400",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1695 fx_difference@=-346.12 open:"
+   ],
+   "pick": [
+    "INV-1695 fx_difference@=-346.12 open:"
+   ],
+   "p": 0.55
+  },
+  {
+   "id": "PAY-395",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1689  open:"
+   ],
+   "pick": [
+    "INV-1689  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-428",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-598",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1947|INV-1948 bank_fee@=6.67,withholding_tax@INV-1947=5340.00,withholding_tax@INV-1948=5095.06 open:"
+   ],
+   "pick": [
+    "INV-1947|INV-1948 bank_fee@=6.67,withholding_tax@INV-1947=5340.00,withholding_tax@INV-1948=5095.06 open:"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "PAY-485",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1804 withholding_tax@INV-1804=30790.00 open:"
+   ],
+   "pick": [
+    "INV-1804 withholding_tax@INV-1804=30790.00 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-652",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.85
+  },
+  {
+   "id": "PAY-552",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-545",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1884  open:INV-1884=5817.00"
+   ],
+   "pick": [
+    "INV-1884  open:INV-1884=5817.00"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-362",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1651 withholding_tax@INV-1651=21150.00 open:"
+   ],
+   "pick": [
+    "INV-1651 withholding_tax@INV-1651=21150.00 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-440",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1746  open:"
+   ],
+   "pick": [
+    "INV-1746  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-590",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1939  open:INV-1939=1463.20"
+   ],
+   "pick": [
+    "INV-1939  open:INV-1939=1463.20"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-536",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1871|INV-1872 bank_fee@=22.05,withholding_tax@INV-1871=3580.00,withholding_tax@INV-1872=3400.00 open:"
+   ],
+   "pick": [
+    "INV-1871|INV-1872 bank_fee@=22.05,withholding_tax@INV-1871=3580.00,withholding_tax@INV-1872=3400.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-583",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1927  open:"
+   ],
+   "pick": [
+    "INV-1927  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-619",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1973  open:"
+   ],
+   "pick": [
+    "INV-1973  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-491",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1810  open:"
+   ],
+   "pick": [
+    "INV-1810  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-439",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1745  open:"
+   ],
+   "pick": [
+    "INV-1745  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-572",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1912 bank_fee@=6.77 open:"
+   ],
+   "pick": [
+    "INV-1912 bank_fee@=6.77 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-629",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1984  open:"
+   ],
+   "pick": [
+    "INV-1984  open:"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-649",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-2007 fx_difference@=-465.22 open:"
+   ],
+   "pick": [
+    "INV-2007 fx_difference@=-465.22 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-380",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1670  open:"
+   ],
+   "pick": [
+    "INV-1670  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-602",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1953  open:INV-1953=151.04"
+   ],
+   "pick": [
+    "INV-1953  open:INV-1953=151.04"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-519",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1849  open:"
+   ],
+   "pick": [
+    "INV-1849  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-549",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1887  open:"
+   ],
+   "pick": [
+    "INV-1887  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-595",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "PAY-606",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-566",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-622",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1976 fx_difference@=226.60 open:"
+   ],
+   "pick": [
+    "INV-1976 fx_difference@=226.60 open:"
+   ],
+   "p": 0.62
+  },
+  {
+   "id": "PAY-467",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1782 early_payment_discount@INV-1782=2234.92 open:"
+   ],
+   "pick": [
+    "INV-1782 early_payment_discount@INV-1782=2234.92 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-355",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1636|INV-1637|INV-1638 bank_fee@=2.38,withholding_tax@INV-1636=7960.00,withholding_tax@INV-1637=5860.00,withholding_tax@INV-1638=4207.00 open:"
+   ],
+   "pick": [
+    "INV-1636|INV-1637|INV-1638 bank_fee@=2.38,withholding_tax@INV-1636=7960.00,withholding_tax@INV-1637=5860.00,withholding_tax@INV-1638=4207.00 open:"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "PAY-600",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1951 bank_fee@=18.13 open:"
+   ],
+   "pick": [
+    "INV-1951 bank_fee@=18.13 open:"
+   ],
+   "p": 0.7
+  },
+  {
+   "id": "PAY-620",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1975  open:INV-1975=2737.60"
+   ],
+   "pick": [
+    "INV-1975  open:INV-1975=2737.60"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-515",
+   "case": "settlement-test-0-0",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-520",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1850  open:"
+   ],
+   "pick": [
+    "INV-1850  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-446",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1755  open:INV-1755=192208.00"
+   ],
+   "pick": [
+    "INV-1718  open:INV-1718=88958.00"
+   ],
+   "p": 0.2
+  },
+  {
+   "id": "PAY-498",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1818|INV-1819|INV-1820  open:"
+   ],
+   "pick": [
+    "INV-1818|INV-1819|INV-1820  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-571",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1911  open:"
+   ],
+   "pick": [
+    "INV-1911  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-438",
+   "case": "settlement-test-0-0",
+   "true": [
+    "INV-1744  open:INV-1744=2790.93"
+   ],
+   "pick": [
+    "INV-1744  open:INV-1744=2790.93"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-949",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2187  open:INV-2187=96996.00"
+   ],
+   "pick": [
+    "INV-1990  open:INV-1990=402785.92"
+   ],
+   "p": 0.15
+  },
+  {
+   "id": "PAY-1029",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2288  open:"
+   ],
+   "pick": [
+    "INV-2288  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-1028",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2285|INV-2286|INV-2287 bank_fee@=208.37,withholding_tax@INV-2285=13700.00,withholding_tax@INV-2286=27570.00,withholding_tax@INV-2287=25840.00 open:"
+   ],
+   "pick": [
+    "INV-2285|INV-2286|INV-2287 bank_fee@=208.37,withholding_tax@INV-2285=13700.00,withholding_tax@INV-2286=27570.00,withholding_tax@INV-2287=25840.00 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-957",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2195  open:"
+   ],
+   "pick": [
+    "INV-2195  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1050",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2314 bank_fee@=184.71 open:"
+   ],
+   "pick": [
+    "INV-2314 bank_fee@=184.71 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-895",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2118  open:"
+   ],
+   "pick": [
+    "INV-2118  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-841",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2052 fx_difference@=188.71 open:"
+   ],
+   "pick": [
+    "INV-2052 bank_fee@=188.71 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-993",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-1004",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2249  open:"
+   ],
+   "pick": [
+    "INV-2249  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-914",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2142  open:INV-2142=12071.40"
+   ],
+   "pick": [
+    "INV-2240 fx_difference@=-928.66 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-1060",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2325 early_payment_discount@INV-2325=1215.99 open:"
+   ],
+   "pick": [
+    "INV-2325 early_payment_discount@INV-2325=1215.99 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-1035",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2295  open:"
+   ],
+   "pick": [
+    "INV-2295  open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-945",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2180  open:"
+   ],
+   "pick": [
+    "INV-2180  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-778",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1979  open:INV-1979=5484.38"
+   ],
+   "pick": [
+    "INV-1979  open:INV-1979=5484.38"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-780",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1981 withholding_tax@INV-1981=817.83 open:"
+   ],
+   "pick": [
+    "INV-1981 withholding_tax@INV-1981=817.83 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-928",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2160  open:"
+   ],
+   "pick": [
+    "INV-2160  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1075",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2339 bank_fee@=221.24 open:"
+   ],
+   "pick": [
+    "INV-2339 bank_fee@=221.24 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-838",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2049 early_payment_discount@INV-2049=6315.36 open:"
+   ],
+   "pick": [
+    "INV-2049 early_payment_discount@INV-2049=6315.36 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-1048",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2311|INV-2312  open:"
+   ],
+   "pick": [
+    "INV-2311|INV-2312  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1072",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-868",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2082  open:INV-2082=216647.04"
+   ],
+   "pick": [
+    "INV-2109 fx_difference@=-410.42 open:"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "PAY-795",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1994  open:INV-1994=1570.98"
+   ],
+   "pick": [
+    "INV-1994  open:INV-1994=1570.98"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "PAY-1019",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2269|INV-2270  open:"
+   ],
+   "pick": [
+    "INV-2269|INV-2270  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1064",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2329  open:"
+   ],
+   "pick": [
+    "INV-2329  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-1018",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2268  open:"
+   ],
+   "pick": [
+    "INV-2268  open:"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-811",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2013  open:"
+   ],
+   "pick": [
+    "INV-2013  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-861",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2075|INV-2076 bank_fee@=73.51,withholding_tax@INV-2075=969.74,withholding_tax@INV-2076=1976.10 open:"
+   ],
+   "pick": [
+    "INV-2075|INV-2076 bank_fee@=73.51,withholding_tax@INV-2075=969.74,withholding_tax@INV-2076=1976.10 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-1038",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2299  open:INV-2299=6726.00"
+   ],
+   "pick": [
+    "INV-2299  open:INV-2299=6726.00"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-1012",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2260 early_payment_discount@INV-2260=1798.67 open:"
+   ],
+   "pick": [
+    "INV-2260 early_payment_discount@INV-2260=1798.67 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-800",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-854",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1009",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2256 early_payment_discount@INV-2256=8782.74 open:"
+   ],
+   "pick": [
+    "INV-2256 early_payment_discount@INV-2256=8782.74 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-790",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1055",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2322  open:INV-2322=30693.00"
+   ],
+   "pick": [
+    "INV-2322  open:INV-2322=30693.00"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-912",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.6
+  },
+  {
+   "id": "PAY-965",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2204 bank_fee@=202.47 open:"
+   ],
+   "pick": [
+    "INV-2204 bank_fee@=202.47 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-996",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2242  open:INV-2242=24872.40"
+   ],
+   "pick": [
+    "INV-2242  open:INV-2242=24872.40"
+   ],
+   "p": 0.85
+  },
+  {
+   "id": "PAY-809",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2011 fx_difference@=391.62 open:"
+   ],
+   "pick": [
+    "INV-2011 fx_difference@=391.62 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-1056",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-913",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2140|INV-2141 bank_fee@=196.76,withholding_tax@INV-2140=1000.00,withholding_tax@INV-2141=1780.00 open:"
+   ],
+   "pick": [
+    "INV-2140|INV-2141 bank_fee@=196.76,withholding_tax@INV-2140=1000.00,withholding_tax@INV-2141=1780.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-885",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2106  open:"
+   ],
+   "pick": [
+    "INV-2106  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-785",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1985 fx_difference@=317.37 open:"
+   ],
+   "pick": [
+    "INV-1985 fx_difference@=317.37 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-1066",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-857",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2069|INV-2070|INV-2071 bank_fee@=174.98,withholding_tax@INV-2069=7790.00,withholding_tax@INV-2070=6122.00,withholding_tax@INV-2071=7512.96 open:"
+   ],
+   "pick": [
+    "INV-2069|INV-2070|INV-2071 bank_fee@=174.98,withholding_tax@INV-2069=7790.00,withholding_tax@INV-2070=6122.00,withholding_tax@INV-2071=7512.96 open:"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-1016",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2266|INV-2267 bank_fee@=243.99,withholding_tax@INV-2266=3143.40,withholding_tax@INV-2267=7795.72 open:"
+   ],
+   "pick": [
+    "INV-2266|INV-2267 bank_fee@=243.99,withholding_tax@INV-2266=3143.40,withholding_tax@INV-2267=7795.72 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-906",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2131  open:"
+   ],
+   "pick": [
+    "INV-2131  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-897",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2120 withholding_tax@INV-2120=5650.00 open:"
+   ],
+   "pick": [
+    "INV-2120 withholding_tax@INV-2120=5650.00 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-791",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1990 withholding_tax@INV-1990=3961.44 open:"
+   ],
+   "pick": [
+    "INV-1990 withholding_tax@INV-1990=3961.44 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-964",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2202|INV-2203 bank_fee@=213.39,withholding_tax@INV-2202=5740.00,withholding_tax@INV-2203=1722.54 open:"
+   ],
+   "pick": [
+    "INV-2202|INV-2203 bank_fee@=213.39,withholding_tax@INV-2202=5740.00,withholding_tax@INV-2203=1722.54 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-896",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2119  open:"
+   ],
+   "pick": [
+    "INV-2119  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-947",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2183  open:"
+   ],
+   "pick": [
+    "INV-2183  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-816",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2019  open:"
+   ],
+   "pick": [
+    "INV-2019  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-779",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1980  open:"
+   ],
+   "pick": [
+    "INV-1980  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1071",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2335|INV-2336 bank_fee@=40.77,withholding_tax@INV-2335=1109.62,withholding_tax@INV-2336=942.00 open:"
+   ],
+   "pick": [
+    "INV-2335|INV-2336 bank_fee@=40.77,withholding_tax@INV-2335=1109.62,withholding_tax@INV-2336=942.00 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-833",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2043 early_payment_discount@INV-2043=4604.12 open:"
+   ],
+   "pick": [
+    "INV-2043 early_payment_discount@INV-2043=4604.12 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-850",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2061  open:INV-2061=2912.12"
+   ],
+   "pick": [
+    "INV-2061  open:INV-2061=2912.12"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-883",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2102|INV-2103|INV-2104 bank_fee@=56.64,withholding_tax@INV-2102=17332.50,withholding_tax@INV-2103=18366.10,withholding_tax@INV-2104=5900.00 open:"
+   ],
+   "pick": [
+    "INV-2102|INV-2103|INV-2104 bank_fee@=56.64,withholding_tax@INV-2102=17332.50,withholding_tax@INV-2103=18366.10,withholding_tax@INV-2104=5900.00 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-1033",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2293 bank_fee@=220.05 open:"
+   ],
+   "pick": [
+    "INV-2293 bank_fee@=220.05 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-1037",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2297  open:"
+   ],
+   "pick": [
+    "INV-2297  open:"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-1043",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2303  open:INV-2303=50154.20"
+   ],
+   "pick": [
+    "INV-2303  open:INV-2303=50154.20"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-872",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2088|INV-2089|INV-2090  open:"
+   ],
+   "pick": [
+    "INV-2088|INV-2089|INV-2090  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-933",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2164 withholding_tax@INV-2164=364.10 open:"
+   ],
+   "pick": [
+    "INV-2164 withholding_tax@INV-2164=364.10 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-808",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2010  open:"
+   ],
+   "pick": [
+    "INV-2010  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-776",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1975|INV-1976|INV-1977 bank_fee@=197.44,withholding_tax@INV-1975=608.20,withholding_tax@INV-1976=11080.00,withholding_tax@INV-1977=7101.75 open:"
+   ],
+   "pick": [
+    "INV-1975|INV-1976|INV-1977 bank_fee@=197.44,withholding_tax@INV-1975=608.20,withholding_tax@INV-1976=11080.00,withholding_tax@INV-1977=7101.75 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-979",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2222  open:INV-2222=63221.60"
+   ],
+   "pick": [
+    "INV-2222  open:INV-2222=63221.60"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-874",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2092  open:"
+   ],
+   "pick": [
+    "INV-2092  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-860",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2074  open:"
+   ],
+   "pick": [
+    "INV-2074  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-954",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2192  open:"
+   ],
+   "pick": [
+    "INV-2192  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-890",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2113 fx_difference@=170.85 open:"
+   ],
+   "pick": [
+    "INV-2113 bank_fee@=170.85 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-1014",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2264 bank_fee@=175.08 open:"
+   ],
+   "pick": [
+    "INV-2264 bank_fee@=175.08 open:"
+   ],
+   "p": 0.6
+  },
+  {
+   "id": "PAY-1024",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2279  open:INV-2279=436.36"
+   ],
+   "pick": [
+    "INV-2279  open:INV-2279=436.36"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-823",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2031|INV-2032|INV-2033 bank_fee@=65.08,withholding_tax@INV-2031=5020.00,withholding_tax@INV-2032=4100.00,withholding_tax@INV-2033=4805.48 open:"
+   ],
+   "pick": [
+    "INV-2031|INV-2032|INV-2033 bank_fee@=65.08,withholding_tax@INV-2031=5020.00,withholding_tax@INV-2032=4100.00,withholding_tax@INV-2033=4805.48 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-999",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2245 withholding_tax@INV-2245=1299.84 open:"
+   ],
+   "pick": [
+    "INV-2245 withholding_tax@INV-2245=1299.84 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-806",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2008 withholding_tax@INV-2008=1779.80 open:"
+   ],
+   "pick": [
+    "INV-2008 withholding_tax@INV-2008=1779.80 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1058",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-858",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2072  open:INV-2072=42980.00"
+   ],
+   "pick": [
+    "INV-2030|INV-2170 fx_difference@=358.40 open:"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "PAY-909",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2135  open:INV-2135=151005.40"
+   ],
+   "pick": [
+    "INV-2135  open:INV-2135=151005.40"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-888",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2109|INV-2110|INV-2111  open:"
+   ],
+   "pick": [
+    "INV-2109|INV-2110|INV-2111  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-927",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2157|INV-2158|INV-2159 bank_fee@=17.62,withholding_tax@INV-2157=6560.00,withholding_tax@INV-2158=759.32,withholding_tax@INV-2159=5820.00 open:"
+   ],
+   "pick": [
+    "INV-2157|INV-2158|INV-2159 bank_fee@=17.62,withholding_tax@INV-2157=6560.00,withholding_tax@INV-2158=759.32,withholding_tax@INV-2159=5820.00 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-893",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2116 withholding_tax@INV-2116=696.00 open:"
+   ],
+   "pick": [
+    "INV-2116 withholding_tax@INV-2116=696.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1030",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2289  open:INV-2289=6386.16"
+   ],
+   "pick": [
+    "INV-2289  open:INV-2289=6386.16"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-802",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2002 bank_fee@=248.80 open:"
+   ],
+   "pick": [
+    "INV-2002 bank_fee@=248.80 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-1062",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2327  open:INV-2327=12825.77"
+   ],
+   "pick": [
+    "INV-2064  open:INV-2064=10534.21"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "PAY-873",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2091  open:INV-2091=8160.88"
+   ],
+   "pick": [
+    "INV-2091  open:INV-2091=8160.88"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-783",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1983  open:"
+   ],
+   "pick": [
+    "INV-1983  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-911",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2137|INV-2138|INV-2139  open:"
+   ],
+   "pick": [
+    "INV-2137|INV-2138|INV-2139  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-878",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2095 withholding_tax@INV-2095=2730.90 open:"
+   ],
+   "pick": [
+    "INV-2095 withholding_tax@INV-2095=2730.90 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-963",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-822",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2028|INV-2029|INV-2030 bank_fee@=103.46,withholding_tax@INV-2028=1099.90,withholding_tax@INV-2029=2656.96,withholding_tax@INV-2030=663.00 open:"
+   ],
+   "pick": [
+    "INV-2028|INV-2029|INV-2030 bank_fee@=103.46,withholding_tax@INV-2028=1099.90,withholding_tax@INV-2029=2656.96,withholding_tax@INV-2030=663.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-813",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2016  open:INV-2016=53811.38"
+   ],
+   "pick": [
+    "INV-2016  open:INV-2016=53811.38"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-985",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2231  open:"
+   ],
+   "pick": [
+    "INV-2231  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-792",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1991  open:INV-1991=2094.58"
+   ],
+   "pick": [
+    "INV-1991  open:INV-1991=2094.58"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-894",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2117  open:INV-2117=2243.45"
+   ],
+   "pick": [
+    "INV-2117  open:INV-2117=2243.45"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-1044",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2304|INV-2305|INV-2306  open:"
+   ],
+   "pick": [
+    "INV-2304|INV-2305|INV-2306  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-801",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2001 early_payment_discount@INV-2001=3377.16 open:"
+   ],
+   "pick": [
+    "INV-2001 early_payment_discount@INV-2001=3377.16 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-986",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2232 withholding_tax@INV-2232=16679.50 open:"
+   ],
+   "pick": [
+    "INV-2232 withholding_tax@INV-2232=16679.50 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-992",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2239 bank_fee@=141.28 open:"
+   ],
+   "pick": [
+    "INV-2239 bank_fee@=141.28 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-794",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-1993  open:"
+   ],
+   "pick": [
+    "INV-1993  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-827",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2037 early_payment_discount@INV-2037=2420.75 open:"
+   ],
+   "pick": [
+    "INV-2037 early_payment_discount@INV-2037=2420.75 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-1045",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2307  open:INV-2307=3628.50"
+   ],
+   "pick": [
+    "INV-2307  open:INV-2307=3628.50"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-781",
+   "case": "settlement-test-0-1",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-847",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2058  open:"
+   ],
+   "pick": [
+    "INV-2058  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-974",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2215 bank_fee@=95.40 open:"
+   ],
+   "pick": [
+    "INV-2215 bank_fee@=95.40 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-997",
+   "case": "settlement-test-0-1",
+   "true": [
+    "INV-2243  open:"
+   ],
+   "pick": [
+    "INV-2243  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-186",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3459 early_payment_discount@INV-3459=3023.16 open:"
+   ],
+   "pick": [
+    "INV-3459 early_payment_discount@INV-3459=3023.16 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-164",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3430  open:INV-3430=6324.91"
+   ],
+   "pick": [
+    "INV-3430  open:INV-3430=6324.91"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-278",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3566 early_payment_discount@INV-3566=1715.85 open:"
+   ],
+   "pick": [
+    "INV-3566 early_payment_discount@INV-3566=1715.85 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-144",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3400 withholding_tax@INV-3400=844.98 open:"
+   ],
+   "pick": [
+    "INV-3400 withholding_tax@INV-3400=844.98 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-319",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3612 early_payment_discount@INV-3612=3413.33 open:"
+   ],
+   "pick": [
+    "INV-3612 early_payment_discount@INV-3612=3413.33 open:"
+   ],
+   "p": 0.82
+  },
+  {
+   "id": "PAY-30",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3258 fx_difference@=733.82 open:"
+   ],
+   "pick": [
+    "INV-3258 fx_difference@=733.82 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-93",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3337  open:"
+   ],
+   "pick": [
+    "INV-3337  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-133",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3388 withholding_tax@INV-3388=11887.00 open:"
+   ],
+   "pick": [
+    "INV-3388 withholding_tax@INV-3388=11887.00 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-238",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3515|INV-3516 bank_fee@=26.33,withholding_tax@INV-3515=5210.00,withholding_tax@INV-3516=434.74 open:"
+   ],
+   "pick": [
+    "INV-3515|INV-3516 bank_fee@=26.33,withholding_tax@INV-3515=5210.00,withholding_tax@INV-3516=434.74 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-232",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3508 fx_difference@=-2267.80 open:"
+   ],
+   "pick": [
+    "INV-3508 fx_difference@=-2267.80 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-166",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3433|INV-3434  open:"
+   ],
+   "pick": [
+    "INV-3433|INV-3434  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-244",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3523 bank_fee@=21.91 open:"
+   ],
+   "pick": [
+    "INV-3523 bank_fee@=21.91 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-35",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3262  open:"
+   ],
+   "pick": [
+    "INV-3262  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-221",
+   "case": "settlement-test-0-2",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-274",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3562  open:INV-3562=671.65"
+   ],
+   "pick": [
+    "INV-3562  open:INV-3562=671.65"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-44",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3273  open:"
+   ],
+   "pick": [
+    "INV-3273  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-311",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3603 bank_fee@=11.82 open:"
+   ],
+   "pick": [
+    "INV-3603 bank_fee@=11.82 open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-273",
+   "case": "settlement-test-0-2",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-77",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3315|INV-3316|INV-3317  open:"
+   ],
+   "pick": [
+    "INV-3315|INV-3316|INV-3317  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-136",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3393  open:"
+   ],
+   "pick": [
+    "INV-3393  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-212",
+   "case": "settlement-test-0-2",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-255",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3539|INV-3540 bank_fee@=21.14,withholding_tax@INV-3539=3774.00,withholding_tax@INV-3540=6757.00 open:"
+   ],
+   "pick": [
+    "INV-3539|INV-3540 bank_fee@=21.14,withholding_tax@INV-3539=3774.00,withholding_tax@INV-3540=6757.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-71",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3308 withholding_tax@INV-3308=4446.25 open:"
+   ],
+   "pick": [
+    "INV-3308 withholding_tax@INV-3308=4446.25 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-272",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3561 withholding_tax@INV-3561=3557.40 open:"
+   ],
+   "pick": [
+    "INV-3561 withholding_tax@INV-3561=3557.40 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-284",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3573|INV-3574  open:"
+   ],
+   "pick": [
+    "INV-3573|INV-3574  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-303",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3597  open:INV-3597=125222.00"
+   ],
+   "pick": [
+    "INV-3597  open:INV-3597=125222.00"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-293",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3586 early_payment_discount@INV-3586=5462.45 open:"
+   ],
+   "pick": [
+    "INV-3586 early_payment_discount@INV-3586=5462.45 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-239",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3517  open:"
+   ],
+   "pick": [
+    "INV-3517  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-32",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3259 early_payment_discount@INV-3259=4331.72 open:"
+   ],
+   "pick": [
+    "INV-3259 early_payment_discount@INV-3259=4331.72 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-173",
+   "case": "settlement-test-0-2",
+   "true": [],
+   "pick": [],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-161",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3426  open:"
+   ],
+   "pick": [
+    "INV-3426  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-145",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3401|INV-3402|INV-3403 bank_fee@=47.28,withholding_tax@INV-3401=7780.00,withholding_tax@INV-3402=6381.02,withholding_tax@INV-3403=2853.44 open:"
+   ],
+   "pick": [
+    "INV-3401|INV-3402|INV-3403 bank_fee@=47.28,withholding_tax@INV-3401=7780.00,withholding_tax@INV-3402=6381.02,withholding_tax@INV-3403=2853.44 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-209",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3482  open:"
+   ],
+   "pick": [
+    "INV-3482  open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-157",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3419  open:INV-3419=3628.50"
+   ],
+   "pick": [
+    "INV-3419  open:INV-3419=3628.50"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-254",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3537|INV-3538 bank_fee@=27.48,withholding_tax@INV-3537=3000.00,withholding_tax@INV-3538=1950.00 open:"
+   ],
+   "pick": [
+    "INV-3537|INV-3538 bank_fee@=27.48,withholding_tax@INV-3537=3000.00,withholding_tax@INV-3538=1950.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-146",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3404  open:"
+   ],
+   "pick": [
+    "INV-3404  open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-81",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3321|INV-3322|INV-3323  open:"
+   ],
+   "pick": [
+    "INV-3321|INV-3322|INV-3323  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-279",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3567  open:"
+   ],
+   "pick": [
+    "INV-3567  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-124",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3380 withholding_tax@INV-3380=11600.00 open:"
+   ],
+   "pick": [
+    "INV-3380 withholding_tax@INV-3380=11600.00 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-199",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3473 bank_fee@=28.37 open:"
+   ],
+   "pick": [
+    "INV-3473 bank_fee@=28.37 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-252",
+   "case": "settlement-test-0-2",
+   "true": [],
+   "pick": [
+    "INV-3330 fx_difference@=-219.00 open:"
+   ],
+   "p": 0.4
+  },
+  {
+   "id": "PAY-297",
+   "case": "settlement-test-0-2",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-196",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3469  open:"
+   ],
+   "pick": [
+    "INV-3469  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-148",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3406  open:"
+   ],
+   "pick": [
+    "INV-3406  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-78",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3318 early_payment_discount@INV-3318=2112.20 open:"
+   ],
+   "pick": [
+    "INV-3318 early_payment_discount@INV-3318=2112.20 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-177",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3446  open:INV-3446=28270.00"
+   ],
+   "pick": [
+    "INV-3446  open:INV-3446=28270.00"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-61",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3295  open:"
+   ],
+   "pick": [
+    "INV-3295  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-240",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3518  open:"
+   ],
+   "pick": [
+    "INV-3518  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-210",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3483  open:"
+   ],
+   "pick": [
+    "INV-3483  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-192",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3465 withholding_tax@INV-3465=3555.06 open:"
+   ],
+   "pick": [
+    "INV-3465 withholding_tax@INV-3465=3555.06 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-118",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3374  open:INV-3374=13790.07"
+   ],
+   "pick": [
+    "INV-3374  open:INV-3374=13790.07"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-295",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3589  open:INV-3589=153070.00"
+   ],
+   "pick": [
+    "INV-3589  open:INV-3589=153070.00"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-320",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3613  open:"
+   ],
+   "pick": [
+    "INV-3613  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-213",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3485  open:"
+   ],
+   "pick": [
+    "INV-3485  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-298",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3591 withholding_tax@INV-3591=13966.40 open:"
+   ],
+   "pick": [
+    "INV-3591 withholding_tax@INV-3591=13966.40 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-58",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3292  open:"
+   ],
+   "pick": [
+    "INV-3292  open:"
+   ],
+   "p": 0.82
+  },
+  {
+   "id": "PAY-53",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3286|INV-3287 bank_fee@=44.06,withholding_tax@INV-3286=430.00,withholding_tax@INV-3287=1651.76 open:"
+   ],
+   "pick": [
+    "INV-3286|INV-3287 bank_fee@=44.06,withholding_tax@INV-3286=430.00,withholding_tax@INV-3287=1651.76 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-66",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3301|INV-3302|INV-3303  open:"
+   ],
+   "pick": [
+    "INV-3301|INV-3302|INV-3303  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-96",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3343|INV-3344  open:"
+   ],
+   "pick": [
+    "INV-3343|INV-3344  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-243",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3522 fx_difference@=-2791.68 open:"
+   ],
+   "pick": [
+    "INV-3522 fx_difference@=-2791.68 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-288",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3578 early_payment_discount@INV-3578=743.40 open:"
+   ],
+   "pick": [
+    "INV-3578 early_payment_discount@INV-3578=743.40 open:"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-128",
+   "case": "settlement-test-0-2",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-242",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3521 early_payment_discount@INV-3521=9381.00 open:"
+   ],
+   "pick": [
+    "INV-3521 early_payment_discount@INV-3521=9381.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-299",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3592 early_payment_discount@INV-3592=11158.08 open:"
+   ],
+   "pick": [
+    "INV-3592 early_payment_discount@INV-3592=11158.08 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-220",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3496  open:"
+   ],
+   "pick": [
+    "INV-3496  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-54",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3288  open:"
+   ],
+   "pick": [
+    "INV-3288  open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-29",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3256  open:"
+   ],
+   "pick": [
+    "INV-3256  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-23",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3247  open:"
+   ],
+   "pick": [
+    "INV-3247  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-302",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3594|INV-3595|INV-3596  open:"
+   ],
+   "pick": [
+    "INV-3594|INV-3595|INV-3596  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-257",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3543  open:"
+   ],
+   "pick": [
+    "INV-3543  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-41",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3269  open:"
+   ],
+   "pick": [
+    "INV-3269  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-105",
+   "case": "settlement-test-0-2",
+   "true": [],
+   "pick": [],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-225",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3501  open:"
+   ],
+   "pick": [
+    "INV-3501  open:"
+   ],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-300",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3593  open:INV-3593=134388.50"
+   ],
+   "pick": [
+    "INV-3593  open:INV-3593=134388.50"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "PAY-50",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3281|INV-3282 bank_fee@=13.81,withholding_tax@INV-3281=2212.87,withholding_tax@INV-3282=1770.00 open:"
+   ],
+   "pick": [
+    "INV-3281|INV-3282 bank_fee@=13.81,withholding_tax@INV-3281=2212.87,withholding_tax@INV-3282=1770.00 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-187",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3460 early_payment_discount@INV-3460=201.60 open:"
+   ],
+   "pick": [
+    "INV-3460 early_payment_discount@INV-3460=201.60 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-129",
+   "case": "settlement-test-0-2",
+   "true": [],
+   "pick": [],
+   "p": 0.8
+  },
+  {
+   "id": "PAY-219",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3495 bank_fee@=4.72 open:"
+   ],
+   "pick": [
+    "INV-3495 bank_fee@=4.72 open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-104",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3357  open:INV-3357=1404.20"
+   ],
+   "pick": [
+    "INV-3357  open:INV-3357=1404.20"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-171",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3439  open:"
+   ],
+   "pick": [
+    "INV-3439  open:"
+   ],
+   "p": 0.88
+  },
+  {
+   "id": "PAY-123",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3379  open:"
+   ],
+   "pick": [
+    "INV-3379  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-109",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3362  open:INV-3362=31482.00"
+   ],
+   "pick": [
+    "INV-3362  open:INV-3362=31482.00"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-156",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3418 early_payment_discount@INV-3418=8779.20 open:"
+   ],
+   "pick": [
+    "INV-3418 early_payment_discount@INV-3418=8779.20 open:"
+   ],
+   "p": 0.95
+  },
+  {
+   "id": "PAY-40",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3268  open:INV-3268=100958.80"
+   ],
+   "pick": [
+    "INV-3268  open:INV-3268=100958.80"
+   ],
+   "p": 0.3
+  },
+  {
+   "id": "PAY-149",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3407|INV-3408|INV-3409  open:"
+   ],
+   "pick": [
+    "INV-3407|INV-3408|INV-3409  open:"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-169",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3437 withholding_tax@INV-3437=3907.00 open:"
+   ],
+   "pick": [
+    "INV-3437 withholding_tax@INV-3437=3907.00 open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-143",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3399  open:"
+   ],
+   "pick": [
+    "INV-3399  open:"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-102",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3353|INV-3354|INV-3355  open:"
+   ],
+   "pick": [
+    "INV-3353|INV-3354|INV-3355  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-83",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3325|INV-3326 bank_fee@=44.66,withholding_tax@INV-3325=13738.50,withholding_tax@INV-3326=5355.30 open:"
+   ],
+   "pick": [
+    "INV-3325|INV-3326 bank_fee@=44.66,withholding_tax@INV-3325=13738.50,withholding_tax@INV-3326=5355.30 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-24",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3248  open:"
+   ],
+   "pick": [
+    "INV-3248  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-260",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3546 withholding_tax@INV-3546=3560.00 open:"
+   ],
+   "pick": [
+    "INV-3546 withholding_tax@INV-3546=3560.00 open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-246",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3525  open:"
+   ],
+   "pick": [
+    "INV-3525  open:"
+   ],
+   "p": 0.93
+  },
+  {
+   "id": "PAY-251",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3533|INV-3534|INV-3535  open:"
+   ],
+   "pick": [
+    "INV-3533|INV-3534|INV-3535  open:"
+   ],
+   "p": 0.96
+  },
+  {
+   "id": "PAY-281",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3569  open:INV-3569=156477.20"
+   ],
+   "pick": [
+    "INV-3569  open:INV-3569=156477.20"
+   ],
+   "p": 0.9
+  },
+  {
+   "id": "PAY-99",
+   "case": "settlement-test-0-2",
+   "true": [
+    "INV-3349 early_payment_discount@INV-3349=3483.36 open:"
+   ],
+   "pick": [
+    "INV-3349 early_payment_discount@INV-3349=3483.36 open:"
+   ],
+   "p": 0.95
+  }
+ ]
+}

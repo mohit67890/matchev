@@ -1,0 +1,2392 @@
+{
+  "config": {
+    "chooser": "qwen",
+    "dataset": "deepmatcher-fodors-zagat",
+    "kind": null,
+    "split": "test",
+    "cases": 50,
+    "varied": false,
+    "messy": false,
+    "groups": false,
+    "size": null,
+    "real_names": false,
+    "seed": 0,
+    "sampled": 300,
+    "options": 23,
+    "blocking_k": 30,
+    "embed": null,
+    "generator": null,
+    "from_file": "data/fast/eval.jsonl.gz",
+    "commit": "77fd3d7-dirty",
+    "model": {
+      "repo": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "licence": "Apache-2.0"
+    },
+    "backend": "torch",
+    "adapter": "/workspace/out/train/best",
+    "temperature": 1.3133,
+    "rotations": 1,
+    "tokens_per_question": 1870
+  },
+  "metrics": {
+    "questions": 300,
+    "with_match": 58,
+    "shortlist_recall": 1.0,
+    "accuracy": 0.99,
+    "accuracy_with_match": 0.9828,
+    "accuracy_no_match": 0.9917,
+    "auto_accept_at_99_precision": {
+      "threshold": 0.9477963878475971,
+      "share_of_matched_records": 0.931
+    },
+    "at_fixed_p": {
+      "0.95": {
+        "coverage": 0.9138,
+        "precision": 1.0
+      },
+      "0.99": {
+        "coverage": 0.1034,
+        "precision": 1.0
+      }
+    },
+    "ece": 0.0294,
+    "seconds_per_question": 0.136
+  },
+  "questions": [
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-a",
+      "true": [],
+      "pick": [],
+      "p": 0.9837406362998126
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-b",
+      "true": [],
+      "pick": [],
+      "p": 0.9769523969029944
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-d",
+      "true": [],
+      "pick": [],
+      "p": 0.9774784990644928
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-e",
+      "true": [],
+      "pick": [],
+      "p": 0.9801771176601476
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-j",
+      "true": [],
+      "pick": [],
+      "p": 0.9769866568823752
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-k",
+      "true": [],
+      "pick": [],
+      "p": 0.9767481918967438
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-l",
+      "true": [],
+      "pick": [],
+      "p": 0.9712770813552247
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-m",
+      "true": [],
+      "pick": [],
+      "p": 0.9694921934798534
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-o",
+      "true": [],
+      "pick": [],
+      "p": 0.9749463885112626
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-p",
+      "true": [],
+      "pick": [],
+      "p": 0.9629989536119025
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-q",
+      "true": [
+        "R-cd"
+      ],
+      "pick": [
+        "R-cd"
+      ],
+      "p": 0.9823735551693696
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-r",
+      "true": [
+        "R-kv"
+      ],
+      "pick": [
+        "R-kv"
+      ],
+      "p": 0.9886793940704434
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-s",
+      "true": [],
+      "pick": [],
+      "p": 0.9752726904253296
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-t",
+      "true": [],
+      "pick": [],
+      "p": 0.9808170923062088
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-v",
+      "true": [
+        "R-a"
+      ],
+      "pick": [
+        "R-a"
+      ],
+      "p": 0.9717708518760118
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-x",
+      "true": [],
+      "pick": [],
+      "p": 0.9797856057883187
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-y",
+      "true": [],
+      "pick": [],
+      "p": 0.9769648928317191
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-z",
+      "true": [],
+      "pick": [],
+      "p": 0.9749210960409035
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bd",
+      "true": [],
+      "pick": [],
+      "p": 0.9709548207651874
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-be",
+      "true": [],
+      "pick": [],
+      "p": 0.9673491073934116
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bi",
+      "true": [],
+      "pick": [],
+      "p": 0.9814307311184777
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bj",
+      "true": [
+        "R-ja"
+      ],
+      "pick": [],
+      "p": 0.5461857649785233
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bl",
+      "true": [],
+      "pick": [],
+      "p": 0.9808289954272248
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bn",
+      "true": [],
+      "pick": [],
+      "p": 0.9744101739483911
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bo",
+      "true": [],
+      "pick": [],
+      "p": 0.976832329619934
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bq",
+      "true": [
+        "R-ew"
+      ],
+      "pick": [
+        "R-ew"
+      ],
+      "p": 0.979376437136662
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bs",
+      "true": [
+        "R-je"
+      ],
+      "pick": [
+        "R-je"
+      ],
+      "p": 0.9780519463966008
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bt",
+      "true": [],
+      "pick": [],
+      "p": 0.982135406671017
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bv",
+      "true": [],
+      "pick": [],
+      "p": 0.973602277536628
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-by",
+      "true": [],
+      "pick": [],
+      "p": 0.9753253439631452
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-bz",
+      "true": [],
+      "pick": [],
+      "p": 0.9796829285300598
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cc",
+      "true": [],
+      "pick": [],
+      "p": 0.9771221895074464
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cd",
+      "true": [],
+      "pick": [],
+      "p": 0.9786807972539783
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cf",
+      "true": [],
+      "pick": [],
+      "p": 0.9790750482864404
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cg",
+      "true": [
+        "R-ji"
+      ],
+      "pick": [
+        "R-ji"
+      ],
+      "p": 0.9905870849666872
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ch",
+      "true": [
+        "R-mh"
+      ],
+      "pick": [
+        "R-mh"
+      ],
+      "p": 0.9906596342467278
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ci",
+      "true": [],
+      "pick": [],
+      "p": 0.9690701223651738
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cj",
+      "true": [],
+      "pick": [],
+      "p": 0.981967136013946
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ck",
+      "true": [],
+      "pick": [],
+      "p": 0.9701656458052291
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cl",
+      "true": [],
+      "pick": [],
+      "p": 0.9793594463001427
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cm",
+      "true": [
+        "R-eq"
+      ],
+      "pick": [
+        "R-eq"
+      ],
+      "p": 0.9734765430079496
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cp",
+      "true": [],
+      "pick": [],
+      "p": 0.981197544397425
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cq",
+      "true": [],
+      "pick": [],
+      "p": 0.9802926535844662
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cr",
+      "true": [
+        "R-fb"
+      ],
+      "pick": [
+        "R-fb"
+      ],
+      "p": 0.9873847736822556
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cs",
+      "true": [],
+      "pick": [],
+      "p": 0.9795946168497528
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cv",
+      "true": [
+        "R-m"
+      ],
+      "pick": [
+        "R-m"
+      ],
+      "p": 0.9705527048480705
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cy",
+      "true": [],
+      "pick": [],
+      "p": 0.9846156594192556
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-cz",
+      "true": [],
+      "pick": [],
+      "p": 0.9729730629601991
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dd",
+      "true": [],
+      "pick": [],
+      "p": 0.9846122254470546
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dg",
+      "true": [],
+      "pick": [],
+      "p": 0.9766670684588888
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dh",
+      "true": [],
+      "pick": [],
+      "p": 0.9764414720647024
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dk",
+      "true": [],
+      "pick": [],
+      "p": 0.9850258349517904
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dl",
+      "true": [
+        "R-eu"
+      ],
+      "pick": [
+        "R-eu"
+      ],
+      "p": 0.9901055490256346
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dm",
+      "true": [],
+      "pick": [],
+      "p": 0.9858273132961454
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dp",
+      "true": [],
+      "pick": [],
+      "p": 0.9861763789513516
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dq",
+      "true": [
+        "R-lp"
+      ],
+      "pick": [
+        "R-lp"
+      ],
+      "p": 0.9851265487194555
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dr",
+      "true": [],
+      "pick": [],
+      "p": 0.9828749871728049
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ds",
+      "true": [
+        "R-jx"
+      ],
+      "pick": [
+        "R-jx"
+      ],
+      "p": 0.9921745409926708
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-dx",
+      "true": [],
+      "pick": [],
+      "p": 0.9845750235442524
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-eb",
+      "true": [],
+      "pick": [],
+      "p": 0.9836168319533403
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ed",
+      "true": [],
+      "pick": [],
+      "p": 0.9728985592596948
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ee",
+      "true": [
+        "R-bp"
+      ],
+      "pick": [
+        "R-bp"
+      ],
+      "p": 0.984942892982828
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-em",
+      "true": [],
+      "pick": [],
+      "p": 0.9747718936402342
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-eo",
+      "true": [
+        "R-gg"
+      ],
+      "pick": [
+        "R-gg"
+      ],
+      "p": 0.9865326483242223
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-er",
+      "true": [],
+      "pick": [],
+      "p": 0.9825769679352198
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-es",
+      "true": [],
+      "pick": [],
+      "p": 0.9818756083159547
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-et",
+      "true": [
+        "R-mk"
+      ],
+      "pick": [
+        "R-mk"
+      ],
+      "p": 0.97537002024934
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ev",
+      "true": [],
+      "pick": [],
+      "p": 0.9487282156685297
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ey",
+      "true": [],
+      "pick": [],
+      "p": 0.9761251138326806
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ez",
+      "true": [
+        "R-jv"
+      ],
+      "pick": [
+        "R-jv"
+      ],
+      "p": 0.9812248182866619
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fa",
+      "true": [],
+      "pick": [],
+      "p": 0.9693110725544632
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fb",
+      "true": [],
+      "pick": [],
+      "p": 0.9758405637293087
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ff",
+      "true": [],
+      "pick": [],
+      "p": 0.9772228630484171
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fg",
+      "true": [],
+      "pick": [],
+      "p": 0.9723758194821159
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fi",
+      "true": [],
+      "pick": [],
+      "p": 0.97880467641682
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fj",
+      "true": [],
+      "pick": [],
+      "p": 0.9745984164048649
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fl",
+      "true": [],
+      "pick": [],
+      "p": 0.9856477036242183
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fn",
+      "true": [],
+      "pick": [],
+      "p": 0.9752631358069782
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fo",
+      "true": [],
+      "pick": [],
+      "p": 0.9765896106685339
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fq",
+      "true": [],
+      "pick": [],
+      "p": 0.978669260151103
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fs",
+      "true": [],
+      "pick": [],
+      "p": 0.9734714148196917
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fu",
+      "true": [],
+      "pick": [],
+      "p": 0.9768004500224556
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fx",
+      "true": [
+        "R-la"
+      ],
+      "pick": [
+        "R-la"
+      ],
+      "p": 0.9888400177861904
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fy",
+      "true": [],
+      "pick": [],
+      "p": 0.97314719301699
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-fz",
+      "true": [],
+      "pick": [],
+      "p": 0.9803823306714948
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ga",
+      "true": [],
+      "pick": [],
+      "p": 0.9785556806201309
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gd",
+      "true": [],
+      "pick": [],
+      "p": 0.9810695872537148
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ge",
+      "true": [
+        "R-lc"
+      ],
+      "pick": [
+        "R-lc"
+      ],
+      "p": 0.9865288561110521
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gf",
+      "true": [],
+      "pick": [],
+      "p": 0.9797151033023535
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gg",
+      "true": [],
+      "pick": [],
+      "p": 0.9773008336328506
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gh",
+      "true": [],
+      "pick": [],
+      "p": 0.9761376841792357
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gl",
+      "true": [],
+      "pick": [],
+      "p": 0.9741737261845338
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gm",
+      "true": [],
+      "pick": [],
+      "p": 0.97823918329467
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-go",
+      "true": [],
+      "pick": [],
+      "p": 0.9773742122574389
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gq",
+      "true": [],
+      "pick": [],
+      "p": 0.9565649749759296
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gs",
+      "true": [],
+      "pick": [],
+      "p": 0.9830801494152688
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gt",
+      "true": [
+        "R-hn"
+      ],
+      "pick": [
+        "R-hn"
+      ],
+      "p": 0.9861216020465133
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gv",
+      "true": [],
+      "pick": [],
+      "p": 0.9722556616878202
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gw",
+      "true": [
+        "R-dp"
+      ],
+      "pick": [
+        "R-dp"
+      ],
+      "p": 0.9896498373966403
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-gz",
+      "true": [],
+      "pick": [],
+      "p": 0.9741863772757381
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ha",
+      "true": [
+        "R-mm"
+      ],
+      "pick": [
+        "R-mm"
+      ],
+      "p": 0.9690193927143772
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hb",
+      "true": [],
+      "pick": [],
+      "p": 0.974614581522364
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hc",
+      "true": [],
+      "pick": [],
+      "p": 0.9759123652171077
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hd",
+      "true": [],
+      "pick": [],
+      "p": 0.9723700988550203
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hi",
+      "true": [],
+      "pick": [],
+      "p": 0.9791190061571642
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hl",
+      "true": [],
+      "pick": [],
+      "p": 0.9782439469359089
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hm",
+      "true": [],
+      "pick": [],
+      "p": 0.9813162596945098
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ho",
+      "true": [],
+      "pick": [],
+      "p": 0.9692011639165898
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hp",
+      "true": [],
+      "pick": [],
+      "p": 0.9800998414700453
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hq",
+      "true": [],
+      "pick": [],
+      "p": 0.979662679699708
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hs",
+      "true": [
+        "R-eo"
+      ],
+      "pick": [
+        "R-eo"
+      ],
+      "p": 0.9859885329541793
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hx",
+      "true": [],
+      "pick": [],
+      "p": 0.9777048202246451
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hy",
+      "true": [],
+      "pick": [],
+      "p": 0.9819113182047234
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-hz",
+      "true": [],
+      "pick": [],
+      "p": 0.9715950606518402
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ic",
+      "true": [],
+      "pick": [],
+      "p": 0.9818910376092458
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-if",
+      "true": [],
+      "pick": [],
+      "p": 0.9716135296637619
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ig",
+      "true": [],
+      "pick": [],
+      "p": 0.9773764356620991
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ih",
+      "true": [],
+      "pick": [],
+      "p": 0.9783997533392658
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ij",
+      "true": [],
+      "pick": [],
+      "p": 0.9826301322251738
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-il",
+      "true": [],
+      "pick": [],
+      "p": 0.977031528232659
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-in",
+      "true": [],
+      "pick": [],
+      "p": 0.9744436088438093
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-io",
+      "true": [],
+      "pick": [],
+      "p": 0.980168731836802
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ir",
+      "true": [],
+      "pick": [],
+      "p": 0.9811334578787866
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-is",
+      "true": [],
+      "pick": [],
+      "p": 0.9707813735049987
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-it",
+      "true": [],
+      "pick": [],
+      "p": 0.9767382197341066
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-iu",
+      "true": [
+        "R-dz"
+      ],
+      "pick": [
+        "R-dz"
+      ],
+      "p": 0.9743657104720522
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ix",
+      "true": [],
+      "pick": [],
+      "p": 0.9800677002969786
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-iy",
+      "true": [],
+      "pick": [],
+      "p": 0.941574009321854
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-iz",
+      "true": [],
+      "pick": [],
+      "p": 0.9784308919045716
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jb",
+      "true": [],
+      "pick": [],
+      "p": 0.9751845991173719
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jd",
+      "true": [],
+      "pick": [],
+      "p": 0.976340562673184
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-je",
+      "true": [],
+      "pick": [],
+      "p": 0.9703066917524185
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jf",
+      "true": [],
+      "pick": [],
+      "p": 0.9722306271254723
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jh",
+      "true": [
+        "R-ig"
+      ],
+      "pick": [
+        "R-ig"
+      ],
+      "p": 0.984384529818561
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ji",
+      "true": [],
+      "pick": [],
+      "p": 0.9818434037471231
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jj",
+      "true": [],
+      "pick": [],
+      "p": 0.983014549481885
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jk",
+      "true": [],
+      "pick": [],
+      "p": 0.9797912625637524
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jn",
+      "true": [],
+      "pick": [],
+      "p": 0.982486619550643
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jp",
+      "true": [],
+      "pick": [],
+      "p": 0.978109550238299
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jr",
+      "true": [],
+      "pick": [],
+      "p": 0.9793938779030935
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-js",
+      "true": [],
+      "pick": [],
+      "p": 0.9812957330264469
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jt",
+      "true": [],
+      "pick": [
+        "R-ea"
+      ],
+      "p": 0.575744883942008
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jw",
+      "true": [],
+      "pick": [],
+      "p": 0.9755400672851658
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jx",
+      "true": [],
+      "pick": [],
+      "p": 0.9736527994808494
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jy",
+      "true": [],
+      "pick": [],
+      "p": 0.9838352960029143
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-jz",
+      "true": [],
+      "pick": [],
+      "p": 0.9814386525589149
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ka",
+      "true": [],
+      "pick": [],
+      "p": 0.9820577220524455
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kd",
+      "true": [
+        "R-dl"
+      ],
+      "pick": [
+        "R-dl"
+      ],
+      "p": 0.9785444029765358
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kg",
+      "true": [],
+      "pick": [],
+      "p": 0.9778291818259065
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kh",
+      "true": [],
+      "pick": [],
+      "p": 0.9787019781829109
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ko",
+      "true": [],
+      "pick": [],
+      "p": 0.9768130664790774
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kp",
+      "true": [
+        "R-hf"
+      ],
+      "pick": [
+        "R-hf"
+      ],
+      "p": 0.9872291521272696
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kq",
+      "true": [],
+      "pick": [],
+      "p": 0.9786958384666037
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ks",
+      "true": [],
+      "pick": [],
+      "p": 0.9777254318027134
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kt",
+      "true": [
+        "R-kd"
+      ],
+      "pick": [
+        "R-kd"
+      ],
+      "p": 0.8492962570191398
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ku",
+      "true": [
+        "R-bo"
+      ],
+      "pick": [
+        "R-bo"
+      ],
+      "p": 0.9699033014673074
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kv",
+      "true": [],
+      "pick": [],
+      "p": 0.9783719926867294
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kw",
+      "true": [
+        "R-z"
+      ],
+      "pick": [
+        "R-z"
+      ],
+      "p": 0.9890887344476262
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kx",
+      "true": [],
+      "pick": [],
+      "p": 0.7879182733830937
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-kz",
+      "true": [],
+      "pick": [],
+      "p": 0.9798012093463953
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lg",
+      "true": [
+        "R-id"
+      ],
+      "pick": [
+        "R-id"
+      ],
+      "p": 0.9731175270787142
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lh",
+      "true": [],
+      "pick": [],
+      "p": 0.9716106371302927
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-li",
+      "true": [],
+      "pick": [],
+      "p": 0.9844663943581183
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lj",
+      "true": [],
+      "pick": [],
+      "p": 0.9738791338858405
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lk",
+      "true": [
+        "R-bn"
+      ],
+      "pick": [
+        "R-bn"
+      ],
+      "p": 0.9621706231409075
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lp",
+      "true": [],
+      "pick": [],
+      "p": 0.9721056398880403
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lq",
+      "true": [],
+      "pick": [],
+      "p": 0.9815277585581912
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lr",
+      "true": [],
+      "pick": [],
+      "p": 0.9832227091892345
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ls",
+      "true": [
+        "R-kn"
+      ],
+      "pick": [
+        "R-kn"
+      ],
+      "p": 0.9826714099395247
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lw",
+      "true": [],
+      "pick": [],
+      "p": 0.977103093884865
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lx",
+      "true": [],
+      "pick": [],
+      "p": 0.9826653019679545
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ly",
+      "true": [],
+      "pick": [],
+      "p": 0.983468115677319
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-lz",
+      "true": [],
+      "pick": [],
+      "p": 0.9783757615428345
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-md",
+      "true": [
+        "R-s"
+      ],
+      "pick": [
+        "R-s"
+      ],
+      "p": 0.9792252876636552
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-mh",
+      "true": [],
+      "pick": [],
+      "p": 0.9759252897594307
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-mi",
+      "true": [],
+      "pick": [],
+      "p": 0.9761784606986044
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-mj",
+      "true": [
+        "R-bm"
+      ],
+      "pick": [
+        "R-bm"
+      ],
+      "p": 0.9782883863144877
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-mo",
+      "true": [],
+      "pick": [],
+      "p": 0.977406044654003
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-mr",
+      "true": [],
+      "pick": [],
+      "p": 0.9800000249860814
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ms",
+      "true": [],
+      "pick": [],
+      "p": 0.9813206930141247
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-mt",
+      "true": [],
+      "pick": [],
+      "p": 0.9788519372599576
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-mu",
+      "true": [],
+      "pick": [],
+      "p": 0.9828722532172456
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-mv",
+      "true": [],
+      "pick": [],
+      "p": 0.9811228034009135
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-mx",
+      "true": [],
+      "pick": [],
+      "p": 0.9696262647581099
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-my",
+      "true": [],
+      "pick": [],
+      "p": 0.9686330562244798
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-na",
+      "true": [],
+      "pick": [],
+      "p": 0.983635708420779
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nc",
+      "true": [],
+      "pick": [],
+      "p": 0.9809226583853993
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ne",
+      "true": [],
+      "pick": [],
+      "p": 0.9803445520615401
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nf",
+      "true": [],
+      "pick": [],
+      "p": 0.9743891483866612
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ng",
+      "true": [],
+      "pick": [],
+      "p": 0.9763230161611359
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ni",
+      "true": [
+        "R-u"
+      ],
+      "pick": [
+        "R-u"
+      ],
+      "p": 0.9477963878475971
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nj",
+      "true": [],
+      "pick": [],
+      "p": 0.9557918921552588
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nk",
+      "true": [],
+      "pick": [],
+      "p": 0.9678625211366195
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nl",
+      "true": [
+        "R-if"
+      ],
+      "pick": [
+        "R-if"
+      ],
+      "p": 0.9853704691190323
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nn",
+      "true": [],
+      "pick": [],
+      "p": 0.978637082689699
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-np",
+      "true": [],
+      "pick": [],
+      "p": 0.9725468900387441
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nq",
+      "true": [],
+      "pick": [],
+      "p": 0.9802864727477043
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nr",
+      "true": [],
+      "pick": [],
+      "p": 0.9827134395001179
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ns",
+      "true": [],
+      "pick": [],
+      "p": 0.9802077135712624
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nt",
+      "true": [],
+      "pick": [],
+      "p": 0.9702081910638909
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nu",
+      "true": [],
+      "pick": [],
+      "p": 0.971324601159513
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nw",
+      "true": [],
+      "pick": [],
+      "p": 0.9718635098789776
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nx",
+      "true": [],
+      "pick": [],
+      "p": 0.9814874650374226
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ny",
+      "true": [],
+      "pick": [],
+      "p": 0.9764827731399895
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-nz",
+      "true": [
+        "R-cn"
+      ],
+      "pick": [
+        "R-cn"
+      ],
+      "p": 0.9873296972293075
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-oa",
+      "true": [],
+      "pick": [],
+      "p": 0.9702700657398103
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ob",
+      "true": [
+        "R-ii"
+      ],
+      "pick": [
+        "R-ii"
+      ],
+      "p": 0.9869671140832841
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-oc",
+      "true": [],
+      "pick": [],
+      "p": 0.9716636429253277
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-od",
+      "true": [],
+      "pick": [],
+      "p": 0.9773023177459991
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-oe",
+      "true": [],
+      "pick": [],
+      "p": 0.9779373815292373
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-of",
+      "true": [],
+      "pick": [],
+      "p": 0.974270495483006
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-oh",
+      "true": [],
+      "pick": [
+        "R-lr"
+      ],
+      "p": 0.8762383239220818
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-oj",
+      "true": [],
+      "pick": [],
+      "p": 0.9736238783291556
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ol",
+      "true": [],
+      "pick": [],
+      "p": 0.9733341939807921
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-om",
+      "true": [],
+      "pick": [],
+      "p": 0.9690791551916104
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-on",
+      "true": [
+        "R-ka"
+      ],
+      "pick": [
+        "R-ka"
+      ],
+      "p": 0.9717170031560723
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-op",
+      "true": [],
+      "pick": [],
+      "p": 0.9666562035745269
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-os",
+      "true": [],
+      "pick": [],
+      "p": 0.9746071137716725
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ou",
+      "true": [],
+      "pick": [],
+      "p": 0.9774788096737963
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ox",
+      "true": [],
+      "pick": [],
+      "p": 0.9694280371541673
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pb",
+      "true": [],
+      "pick": [],
+      "p": 0.9811459968299747
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pc",
+      "true": [],
+      "pick": [],
+      "p": 0.9782999294600234
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pe",
+      "true": [],
+      "pick": [],
+      "p": 0.9297633044738176
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pf",
+      "true": [],
+      "pick": [],
+      "p": 0.9746247568657076
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pg",
+      "true": [
+        "R-dv"
+      ],
+      "pick": [
+        "R-dv"
+      ],
+      "p": 0.793914101851513
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ph",
+      "true": [
+        "R-kr"
+      ],
+      "pick": [
+        "R-kr"
+      ],
+      "p": 0.9738629365062588
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pi",
+      "true": [],
+      "pick": [],
+      "p": 0.9739761812017609
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pj",
+      "true": [],
+      "pick": [],
+      "p": 0.9236779167190582
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pk",
+      "true": [],
+      "pick": [],
+      "p": 0.9769661542707235
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pm",
+      "true": [],
+      "pick": [],
+      "p": 0.943153053009396
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pn",
+      "true": [],
+      "pick": [],
+      "p": 0.976112389582117
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-po",
+      "true": [],
+      "pick": [],
+      "p": 0.9731648138123733
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pr",
+      "true": [],
+      "pick": [],
+      "p": 0.9833122706591261
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ps",
+      "true": [],
+      "pick": [],
+      "p": 0.9791680585190551
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pt",
+      "true": [
+        "R-ev"
+      ],
+      "pick": [
+        "R-ev"
+      ],
+      "p": 0.9816213071502572
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pu",
+      "true": [],
+      "pick": [],
+      "p": 0.9722368452556933
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-pw",
+      "true": [
+        "R-do"
+      ],
+      "pick": [
+        "R-do"
+      ],
+      "p": 0.9693715914205504
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-py",
+      "true": [],
+      "pick": [],
+      "p": 0.9787260511572992
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qc",
+      "true": [
+        "R-ll"
+      ],
+      "pick": [
+        "R-ll"
+      ],
+      "p": 0.9848534463222622
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qd",
+      "true": [],
+      "pick": [],
+      "p": 0.9816812739522403
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qf",
+      "true": [],
+      "pick": [],
+      "p": 0.9602188052910468
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qg",
+      "true": [],
+      "pick": [],
+      "p": 0.9820156525465911
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qh",
+      "true": [
+        "R-jt"
+      ],
+      "pick": [
+        "R-jt"
+      ],
+      "p": 0.9572699350577489
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qk",
+      "true": [],
+      "pick": [],
+      "p": 0.9731977145928598
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qm",
+      "true": [],
+      "pick": [],
+      "p": 0.9672026549734775
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qn",
+      "true": [],
+      "pick": [],
+      "p": 0.9850388740819183
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qo",
+      "true": [],
+      "pick": [],
+      "p": 0.9802378231535587
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qs",
+      "true": [],
+      "pick": [],
+      "p": 0.9818336344855025
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qv",
+      "true": [
+        "R-r"
+      ],
+      "pick": [
+        "R-r"
+      ],
+      "p": 0.8731360697444992
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qw",
+      "true": [],
+      "pick": [],
+      "p": 0.97016652030385
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qx",
+      "true": [],
+      "pick": [],
+      "p": 0.9825422013750345
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qy",
+      "true": [
+        "R-lk"
+      ],
+      "pick": [
+        "R-lk"
+      ],
+      "p": 0.9832438169689336
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-qz",
+      "true": [],
+      "pick": [],
+      "p": 0.9797251088804438
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rb",
+      "true": [],
+      "pick": [],
+      "p": 0.9787101824355116
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rc",
+      "true": [
+        "R-jj"
+      ],
+      "pick": [
+        "R-jj"
+      ],
+      "p": 0.9771787033154705
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-re",
+      "true": [],
+      "pick": [],
+      "p": 0.9655165749535488
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rf",
+      "true": [
+        "R-ce"
+      ],
+      "pick": [
+        "R-ce"
+      ],
+      "p": 0.9805329574080923
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rg",
+      "true": [],
+      "pick": [],
+      "p": 0.9737035669448295
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rh",
+      "true": [],
+      "pick": [],
+      "p": 0.9460017534944601
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ri",
+      "true": [],
+      "pick": [],
+      "p": 0.9760366221641196
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rk",
+      "true": [],
+      "pick": [],
+      "p": 0.9820183556211552
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ro",
+      "true": [],
+      "pick": [],
+      "p": 0.9802411538802155
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rq",
+      "true": [],
+      "pick": [],
+      "p": 0.9757135015410405
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rs",
+      "true": [],
+      "pick": [],
+      "p": 0.973437866980939
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ru",
+      "true": [],
+      "pick": [],
+      "p": 0.89946019530751
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rv",
+      "true": [],
+      "pick": [],
+      "p": 0.9799702152670873
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ry",
+      "true": [],
+      "pick": [],
+      "p": 0.9606101427771985
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-rz",
+      "true": [],
+      "pick": [],
+      "p": 0.981426563029455
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sb",
+      "true": [],
+      "pick": [],
+      "p": 0.9756140041839763
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sc",
+      "true": [],
+      "pick": [],
+      "p": 0.9855536810439796
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sd",
+      "true": [],
+      "pick": [],
+      "p": 0.9797706462411488
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sf",
+      "true": [],
+      "pick": [],
+      "p": 0.9827033177847271
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-si",
+      "true": [],
+      "pick": [],
+      "p": 0.9757030693802238
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sk",
+      "true": [],
+      "pick": [],
+      "p": 0.9767837470481325
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sl",
+      "true": [],
+      "pick": [],
+      "p": 0.9764936792345679
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sn",
+      "true": [],
+      "pick": [],
+      "p": 0.9839391237405763
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sq",
+      "true": [
+        "R-ic"
+      ],
+      "pick": [
+        "R-ic"
+      ],
+      "p": 0.9753117450746834
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sr",
+      "true": [],
+      "pick": [],
+      "p": 0.9783141809322159
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ss",
+      "true": [],
+      "pick": [],
+      "p": 0.9739778991560839
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-su",
+      "true": [],
+      "pick": [],
+      "p": 0.9663247945680782
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sy",
+      "true": [],
+      "pick": [],
+      "p": 0.9852222647509983
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-sz",
+      "true": [],
+      "pick": [],
+      "p": 0.9791510874072739
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ta",
+      "true": [],
+      "pick": [],
+      "p": 0.9814859940012575
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-tb",
+      "true": [],
+      "pick": [],
+      "p": 0.9757926866513854
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-td",
+      "true": [
+        "R-fs"
+      ],
+      "pick": [
+        "R-fs"
+      ],
+      "p": 0.9918048803092645
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-tg",
+      "true": [
+        "R-dd"
+      ],
+      "pick": [
+        "R-dd"
+      ],
+      "p": 0.9855248210062513
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-tj",
+      "true": [],
+      "pick": [],
+      "p": 0.9789783083268425
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-tm",
+      "true": [
+        "R-ky"
+      ],
+      "pick": [
+        "R-ky"
+      ],
+      "p": 0.9867071334509088
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-tr",
+      "true": [],
+      "pick": [],
+      "p": 0.9795427482509571
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-tu",
+      "true": [
+        "R-hk"
+      ],
+      "pick": [
+        "R-hk"
+      ],
+      "p": 0.9921792049487961
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-tv",
+      "true": [
+        "R-f"
+      ],
+      "pick": [
+        "R-f"
+      ],
+      "p": 0.966615297847217
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ty",
+      "true": [
+        "R-gx"
+      ],
+      "pick": [
+        "R-gx"
+      ],
+      "p": 0.9835438000071322
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-tz",
+      "true": [],
+      "pick": [],
+      "p": 0.9730703945745294
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ub",
+      "true": [],
+      "pick": [],
+      "p": 0.9230006153231345
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-uc",
+      "true": [],
+      "pick": [],
+      "p": 0.981581985878252
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ud",
+      "true": [],
+      "pick": [],
+      "p": 0.9781332981932381
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ue",
+      "true": [],
+      "pick": [],
+      "p": 0.9719067460663421
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ug",
+      "true": [],
+      "pick": [],
+      "p": 0.9804194904267879
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-uh",
+      "true": [],
+      "pick": [],
+      "p": 0.979577184159408
+    },
+    {
+      "case": "deepmatcher-fodors-zagat",
+      "id": "L-ui",
+      "true": [],
+      "pick": [],
+      "p": 0.9846998045299227
+    }
+  ]
+}
