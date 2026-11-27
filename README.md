@@ -17,7 +17,7 @@ One forward pass per record, a calibrated <code>p</code>, and nothing unchecked 
 <p align="center">Built by <b>Mohit Garg</b>. I build matching and decision systems for finance, operations and back-office teams:<br>
 cash application, bank reconciliation, vendor and catalogue clean-up, onboarding checks. <a href="https://mohitgarg.ai"><b>Work with me → mohitgarg.ai</b></a></p>
 
-<p align="center"><a href="https://mohit67890.github.io/matchev/"><b>Business scenarios</b></a> · <a href="#one-request-groups-and-the-reasons">Example</a> · <a href="#how-it-works-one-model-five-layers">How it works</a> · <a href="#speed-and-cost-at-volume">Speed and cost</a> · <a href="#checked-not-cherry-picked">Checked examples</a> · <a href="#results">Results</a> · <a href="#quickstart">Quickstart</a> · <a href="docs/api.md">API</a> · <a href="docs/recipes.md">Recipes</a></p>
+<p align="center"><a href="https://mohit67890.github.io/matchev/"><b>Business scenarios</b></a> · <a href="#one-request-groups-and-the-reasons">Example</a> · <a href="#built-for-the-matching-work-teams-still-do-by-hand">Use cases</a> · <a href="#how-it-works-one-model-five-layers">How it works</a> · <a href="#speed-and-cost-at-volume">Speed and cost</a> · <a href="#checked-not-cherry-picked">Checked examples</a> · <a href="#results">Results</a> · <a href="#quickstart">Quickstart</a> · <a href="docs/api.md">API</a> · <a href="docs/recipes.md">Recipes</a></p>
 
 ## One request, groups and the reasons
 
@@ -89,6 +89,121 @@ invoice at all.
 Code alone finds the same two groups and the same explanations, at p 0.80 and 0.77: right, but too unsure to post. The learned
 layer reads what the arithmetic can't (the parent company behind the payer, "part" in the reference) and is sure. Every total
 balances exactly, checked by code before the response leaves; a response that breaks a guarantee is never returned.
+
+## Built for the matching work teams still do by hand
+
+The easy matches (same amount, same reference, same name) are solved. What still lands in someone's queue are the exceptions: a
+payment that covers two invoices less tax, a supplier that renamed itself, a feed that lists the wrong size. Matchev is built for
+those, inside the software that does this work.
+
+| Team | What gets matched | The exceptions it reads | In 0.1 |
+|---|---|---|---|
+| **Accounts receivable** | customer payments ↔ open invoices | part payments, one payment for several invoices, tax withheld at source, bank charges, a parent company paying | [checked](#cash-application) |
+| **Accounting and treasury** | bank and card statement lines ↔ ledger entries | payouts covering several days of sales, processor fees netted, transfers with or without an invoice number | [checked](#bank-and-card-reconciliation) |
+| **Procurement and master data** | vendors ↔ vendors, customers ↔ customers | spelling variants, renamed companies, a parent that is not the subsidiary, two firms with one name | [checked](#vendor-and-customer-clean-up); GLEIF duplicate registrations 0.930 |
+| **Marketplaces and e-commerce** | a supplier's feed ↔ your catalogue | titles written differently, missing part numbers, the wrong size or colour | [checked](#product-catalogue-mapping) |
+| **Fintech, lending and onboarding** | applicants ↔ a company register | renamed companies, look-alike names, firms not in the register | [checked](#business-onboarding-kyb); GLEIF to Companies House 0.990 |
+| **Accounts payable** | purchase orders ↔ goods receipts ↔ invoices | short deliveries, price and quantity differences | [recipe](docs/recipes.md#three-way-match-po-goods-receipt-invoice); not yet measured |
+| **Group finance** | one entity's ledger ↔ another's | FX differences, timing | [recipe](docs/recipes.md#intercompany-reconciliation); not yet measured |
+| **Compliance** | customers ↔ watchlists | transliteration, aliases | [recipe](docs/recipes.md#kyc-or-watchlist-screening); not yet measured, and every group should go to a person |
+| **Logistics, insurance, payroll** | freight bills ↔ shipments, claims ↔ policies, payroll ↔ timesheets | surcharges, consolidated bills, part periods | the request format supports them; not yet measured |
+
+Not matching: ranking or recommendation (jobs to candidates, products to shoppers), which have no single right answer to check.
+
+Below, the five checked use cases with what `matchev-0.1` actually returned. Each was also run with one field flipped; the expected
+answers were written before any model ran. Records and companies are invented; product names are real catalogue items.
+
+### Cash application
+
+*Accounting and ERP software, B2B payment platforms.* Customers pay late, in part, for several invoices at once, from a parent
+company's account, with tax deducted at source and a bank charge taken out.
+
+- **PAY-9**, ₹1,61,975 from ACME HOLDINGS LTD → **INV-101 + INV-102**, invoiced to its subsidiary: withholding tax ₹10,000 and ₹5,000,
+  bank fee ₹25. p 0.9996.
+- **PAY-14**, ₹50,000, reference "INV-103 part" → **INV-103**, with ₹9,000 left open. p 0.9998.
+- **PAY-15** from GAMMA LLP has no invoice: it goes to a person.
+
+Your app posts both groups, books the tax and the fee, and leaves ₹9,000 open on INV-103. Flipped: paid in full, no open amount
+(right); reference left blank, PAY-9 goes to a person (safe; code alone found the group, at p 0.78); unknown payer, **it still applies
+the payment because the sums fit (p 0.999)**, so keep a payer check in your code. **2 of 4.**
+
+### Bank and card reconciliation
+
+*Accounting software, payment processors, treasury tools.* The card processor pays out two days of sales in one deposit, less its
+fee. Transfers name an invoice, sometimes, and two invoices for the same customer and amount differ only in their number.
+
+- **B-1**, €1,940.50 "CARD SETTLEMENT ACME SHOP" → **L-1 + L-2**, two days of card sales: bank fee €59.50 (2.98%, inside the 3% you
+  allowed). p 0.9974.
+- **B-2**, €300 "TRF FROM ORION LTD INV 77" → **L-3**, invoice 77, not the identical €300 invoice 78. p 0.9999.
+
+Flipped: the transfer names 78, so L-4 (right); no fee, so no fee adjustment (right); the invoice number gone, it leans to 78 at
+p 0.78, below a 0.95 bar, so a person picks (code alone posted it to the wrong invoice at p 0.97). **3 of 4.**
+
+### Vendor and customer clean-up
+
+*ERP and procurement software, spend analytics, data quality tools.* The same supplier is entered twice and gets paid twice.
+
+- **V-1 + V-2**: Acme Pvt Ltd and ACME PRIVATE LIMITED, one GSTIN, each difference named: *renamed* (name) and *moved* (address).
+  p 1.00.
+- **V-4 + V-5**: Zenith Logistics ("formerly Orbit Freight") and Orbit Freight Pvt Ltd, one GSTIN. p 1.00.
+- Kept apart: Acme Holdings, the parent with its own GSTIN, and two "Orion Traders" in different cities.
+
+Flipped: the renamed vendor loses its GSTIN, still joined from the note and the address; the two Orion Traders at one address with
+no GSTIN, joined. **3 of 3.**
+
+### Product catalogue mapping
+
+*Marketplaces, e-commerce platforms, price-intelligence tools.* A supplier's feed has to land on your catalogue, where the wrong
+size or colour is a different product.
+
+- The mouse and the charger, by part number. p 0.999.
+- "Samsung 980 PRO 2TB", no part number → the **2TB** listing, not the 1TB one beside it. p 0.97.
+- "Apple USB-C to Lightning Cable (1 m)" → no match: the catalogue only has the 2 m cable.
+
+Flipped: the supplier lists 1TB, so the 1TB item; the cable is 2 m, so matched; no part number and "pale grey", so the pale grey
+mouse, which only the colour tells apart (code alone finds nothing). **4 of 4.**
+
+### Business onboarding (KYB)
+
+*Fintechs, B2B marketplaces, lenders, onboarding providers.* Before onboarding a business, confirm which registered company it is.
+
+- Lumen Analytics Ltd → LUMEN ANALYTICS LIMITED at the same address, not the dissolved look-alike LUMEN ANALYTICA in Leeds.
+  p 0.9998.
+- Bluefin Data Ltd → SEAGULL DATA LIMITED, whose previous name was Bluefin Data. p 0.9999.
+- Heron Bikes Ltd in York → not in the register; Heron Bicycle Imports in Cardiff is another company.
+
+Flipped: the applicant gives the look-alike's Leeds address, it hesitates (p 0.57) and a person decides; the register has no
+previous name, **it onboards on the address alone (p 0.999)**. **1 of 3**: keep a person on onboarding decisions.
+
+## Running it in your product
+
+Send each batch (a day's payments against open invoices, a supplier feed against the catalogue), post what is sure, queue the rest
+for a person, and send their decisions back with the next batch. Nothing is retrained.
+
+```python
+import json, urllib.request
+
+def match(request):
+    req = urllib.request.Request("http://localhost:8080/v1/match", json.dumps(request).encode(),
+                                 {"Content-Type": "application/json"})
+    return json.load(urllib.request.urlopen(req))
+
+answer = match(request)["answers"]["cash"]
+for group in answer["groups"]:
+    if group["p"] >= 0.95:
+        post(group)       # apply the payment, book each adjustment, leave any open amount on the invoice
+    else:
+        review(group)     # a person sees the group, its explanation and its alternatives
+for record in answer["unmatched"]["from"]:
+    review(record)        # e.g. {"id": "PAY-15", "reason": "no_match"}
+
+# next batch: what the reviewer decided goes back in the request
+request["matches"]["cash"]["confirmed"] = approved      # groups a person approved, sent back as returned
+request["matches"]["cash"]["rejected"] = turned_down    # pairs never to group again, e.g. {"from": ["PAY-9"], "to": ["INV-102"]}
+```
+
+`post`, `review`, `approved` and `turned_down` are your application's. Confirmed groups come back unchanged; rejected pairs never
+appear together again.
 
 ## How it works: one model, five layers
 
@@ -179,13 +294,8 @@ Five business tasks, each with one-field flips (blank the reference, change the 
 18 variants in all. The answer a careful analyst would give was written down before any model ran, and every result is kept, misses
 included (`python -m matchev.scenarios`; flip them yourself on the [scenarios page](https://mohit67890.github.io/matchev/)).
 
-| Task | Who needs it | `matchev-0.1` |
-|---|---|---|
-| **Cash application**: payments against invoices, with tax withheld, fees, part payments and parent companies | accounting and ERP software, B2B payments | 2 / 4 |
-| **Bank reconciliation**: one card payout for two days of sales less the fee; transfers that name an invoice, or don't | accounting software, payment processors, treasury tools | 3 / 4 |
-| **Vendor master clean-up**: spelling variants, a renamed supplier, a parent that is not the subsidiary, two firms with one name | ERP and procurement software, data quality tools | 3 / 3 |
-| **Product catalogue mapping**: titles written differently, part numbers missing, the wrong size or colour is a different item | marketplaces, e-commerce, price intelligence | 4 / 4 |
-| **Business onboarding (KYB)**: which registered company is this applicant; renamed companies, look-alikes, firms not in the register | fintechs, lenders, onboarding providers | 1 / 3 |
+Per task, `matchev-0.1` got 2 of 4 (cash application), 3 of 4 (bank), 3 of 3 (vendors), 4 of 4 (catalogue) and 1 of 3
+(onboarding); the write-ups are [above](#built-for-the-matching-work-teams-still-do-by-hand).
 
 The same 18 variants, through every system, with the auto-post bar at p ≥ 0.95 (38 correct groups in all):
 
@@ -202,19 +312,6 @@ Matchev posts almost everything that is right; Sonnet and Haiku make no wrong po
 misses worth knowing: Matchev applied a payment from an unknown payer to Acme's invoices because the sums fit (p 0.999), and
 onboarded an applicant onto a renamed company on the address alone (p 0.999). Records and companies in the scenarios are invented;
 product names are real catalogue items.
-
-## Where it fits
-
-| Business case | Kind | In 0.1 |
-|---|---|---|
-| Cash application, bank and card reconciliation | settlement: totals balance after allowed adjustments | yes |
-| Customer, vendor and CRM dedupe | identity: the same real-world thing | yes |
-| Product and SKU catalogue mapping | identity | yes |
-| Business onboarding against a company register | identity | yes |
-| Three-way match (PO, goods receipt, invoice), intercompany, freight bills to shipments | settlement | the contract supports them; not yet measured |
-| KYC and watchlist screening | identity | not yet measured |
-
-Not matching: ranking or recommendation (jobs to candidates, products to shoppers), which have no single right answer to check.
 
 ## Results
 

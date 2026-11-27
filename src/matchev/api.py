@@ -63,11 +63,17 @@ def _confirmed(s, v):
             groups.append({"ids": sorted(ref["ids"]), "p": 1.0, "adjustments": [], "alternatives": []})
             used |= {("from", i) for i in ref["ids"]}
             continue
-        g = {"from": sorted(ref["from"]), "to": sorted(ref["to"]), "p": 1.0, "adjustments": [], "alternatives": []}
-        if s["balance"]:
+        g = {"from": sorted(ref["from"]), "to": sorted(ref["to"]), "p": 1.0, "adjustments": ref["adjustments"], "alternatives": []}
+        if s["balance"]:   # kept as given: the difference is explained by the adjustments and open amounts it came back with
             ft, tt = s["types"]
-            g |= {"open": {}, "residual": float(sum(amount(dst[t], s["balance"]["to"], tt) for t in ref["to"])
-                                                - sum(amount(src[f], s["balance"]["from"], ft) for f in ref["from"]))}
+            residual = (sum(amount(dst[t], s["balance"]["to"], tt) for t in ref["to"])
+                        - sum(amount(src[f], s["balance"]["from"], ft) for f in ref["from"])
+                        - sum(Decimal(str(a.get("amount", 0))) for a in ref["adjustments"])
+                        - sum(Decimal(str(x)) for x in ref["open"].values()))
+            if abs(residual) > s["tolerance"]:
+                raise RequestError(f"matches.{s['id']}.confirmed: {g['from']} with {g['to']} leaves {float(residual)} "
+                                   "unexplained; send the group back with the `adjustments` and `open` it was returned with")
+            g |= {"open": ref["open"], "residual": float(residual)}
         groups.append(g)
         used |= {("from", i) for i in ref["from"]} | {("to", i) for i in ref["to"]}
     return groups, used
@@ -154,6 +160,8 @@ def serve(chooser, port):
                 self._send(200, match(req, chooser))
             except (RequestError, json.JSONDecodeError) as e:
                 self._send(400, {"detail": str(e)})
+            except RuntimeError as e:   # a response that failed the checker is never sent; say so instead of hanging up
+                self._send(500, {"detail": str(e)})
 
         def _send(self, code, body):
             data = json.dumps(body, default=lambda x: float(x) if isinstance(x, Decimal) else str(x)).encode()

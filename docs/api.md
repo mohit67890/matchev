@@ -207,7 +207,7 @@ How the groups balance:
 | `adjustments` | none | Map of name → allowed explanation for a difference. Only these names appear in answers. **Amount** form (needs `balance`): `instructions`, at least one limit (`max` in balance units, or `max_pct` with `of` a field), `per` (`group`, `to` or `from`; default `group`), `sign` (`deduct`, `add` or `either`; default `deduct`). **Field** form: a string, or `{ "instructions": ..., "field": ... }`, for a non-numeric difference such as a rename. An amount adjustment with no limit is a request error, so a difference can never be explained away without a bound. |
 | `allow_partial` | `false` | A group may leave part of a `to` record unpaid, returned as `open` (between 0 and the record's amount). The record is still in only one group; several payments toward one invoice form one group. Next time, send the invoice with its remaining amount. |
 | `tolerance` | `0` | Largest unexplained residual for a group to count as balanced. |
-| `confirmed` | none | Groups a person approved, as `{ "from": [...], "to": [...] }` (or `{ "ids": [...] }` for a dedupe). Returned unchanged; their records are not reused. |
+| `confirmed` | none | Groups a person approved, as `{ "from": [...], "to": [...] }` (or `{ "ids": [...] }` for a dedupe); with a `balance`, send them back as returned, with their `adjustments` and `open`, so the difference stays explained. Returned unchanged; their records are not reused. A confirmed group that does not balance is a request error. |
 | `rejected` | none | Pairs a person turned down, same form. Those records never appear in one group. With `confirmed`, corrections take effect on the next call, with no training. |
 
 **Optional** (top level)

@@ -60,3 +60,17 @@ def test_confirmed_groups_are_kept_and_rejected_pairs_never_return(chooser):
     groups = match(req, chooser)["answers"]["cash"]["groups"]
     assert {"from": ["PAY-2"], "to": ["INV-103"]}.items() <= next(g for g in groups if g["from"] == ["PAY-2"]).items()
     assert not any(g["from"] == ["PAY-1"] and "INV-101" in g["to"] for g in groups)
+
+
+def test_a_confirmed_part_payment_is_kept_with_its_open_amount():
+    """A reviewer approves a group as returned (here a part payment, 9,000 left open); the next call keeps it as given,
+    and the same group sent back without its open amount is a typed request error, never a crash."""
+    from matchev.contract import RequestError
+    req = copy.deepcopy(FULL_REQ)
+    group = next(g for g in match(copy.deepcopy(req))["answers"]["cash"]["groups"] if g["from"] == ["PAY-14"])
+    req["matches"]["cash"]["confirmed"] = [group]
+    kept = match(copy.deepcopy(req))["answers"]["cash"]["groups"]
+    assert any(g["from"] == ["PAY-14"] and g["open"] == group["open"] and g["p"] == 1.0 for g in kept)
+    req["matches"]["cash"]["confirmed"] = [{"from": ["PAY-14"], "to": ["INV-103"]}]
+    with pytest.raises(RequestError, match="unexplained"):
+        match(copy.deepcopy(req))

@@ -178,6 +178,9 @@ def _group_ref(g, spec, sets, where):
             if rid not in sets[set_name]:
                 raise RequestError(f"{where}: unknown id {rid!r} in `{set_name}`")
         out[key] = set(ids)
+    if not isinstance(g.get("adjustments", []), list) or not isinstance(g.get("open", {}), dict):
+        raise RequestError(f"{where}: `adjustments` must be a list and `open` an object")
+    out["adjustments"], out["open"] = g.get("adjustments") or [], g.get("open") or {}   # used by `confirmed` only
     return out
 
 
